@@ -47,8 +47,8 @@ level 2 and further level of granularity of the European
 Interoperability Reference Architecture. For the sake of simplification,
 the term European Interoperability Reference Architecture, EIRA, covers
 also eGovERA. When appropriate in this document eGovERA aspects of the
-specification will be explicited. EIRA and eGovERA provide a coherent,
-architecture-driven and model-based approach sypporting the
+specification will be made explicit. EIRA and eGovERA provide a coherent,
+architecture-driven and model-based approach supporting the
 implementation life-cycle of interoperable, high-quality digital public
 services.
 
@@ -64,11 +64,11 @@ Architecture, eGovERA included. It provides:
 - A clear description of the roles, use cases, and value proposition of
   each reference architecture.
 
-- A detailed presentation of the interoperability views, building
-  blocks, architecture patterns, and modelling conventions.
+- A detailed presentation of the interoperability :doc:`views <reference-architecture-views-viewpoints>`, :doc:`building
+  blocks <architecture-building-blocks-abbs>`, :doc:`architecture patterns <architecture-patterns-case-studies>`, and modelling conventions.
 
-Guidance for conformance, governance, quality assurance, and lifecycle
-management of digital public service solutions.
+- Guidance for :doc:`conformance <validation-conformance-compliance-testing>`, :doc:`governance <governance-lifecycle>`, quality assurance, and lifecycle
+  management of digital public service solutions.
 
 Scope
 -----
@@ -149,14 +149,14 @@ The Reference Architecture aligns with, and draws inspiration from:
 Document Conventions and Terminology
 -------------------------------------
 
-- Normative Text: MUST, MUST NOT, SHOULD, SHOULD NOT, MAY (RFC 2119).
+- Normative Text: MUST, MUST NOT, SHOULD, SHOULD NOT, MAY (:ref:`RFC 2119 <normative-references>`).
 
 - Non-Normative Text: Guidance and recommendations (not binding).
 
 - Reference Architecture (RA): A standardised architectural framework.
 
-- Architecture Building Block (ABB): Abstract, reusable element.
+- :doc:`Architecture Building Block (ABB) <architecture-building-blocks-abbs>`: Abstract, reusable element.
 
-- Solution Building Block (SBB): Concrete implementation of ABBs.
+- :doc:`Solution Building Block (SBB) <solution-building-blocks-sbbs>`: Concrete implementation of ABBs.
 
 - Interoperability Views: Legal, Organisational, Semantic, Technical.

@@ -1,42 +1,136 @@
+.. role:: tile-no
+
 EIRA & eGovERA Specification
 ========================================
 
-Welcome to the comprehensive documentation for the European Interoperability Reference Architecture (EIRA) 
-and the eGovernment European Reference Architecture (eGovERA). This documentation provides detailed guidance 
-on designing and implementing interoperable digital public services across the European public sector.
+.. container:: eira-hero
 
-**Quick Navigation:**
+   .. container:: eira-kicker
+
+      Reference Architecture Specification
+
+   .. container:: eira-lead
+
+      Welcome to the comprehensive documentation for the European Interoperability Reference Architecture (EIRA) and the eGovernment European Reference Architecture (eGovERA).
+
+   This documentation provides detailed guidance on designing and implementing
+   interoperable digital public services across the European public sector.
+
+.. rubric:: Getting started
+   :class: eira-group group-start
+
+.. grid:: 1 1 2 2
+   :gutter: 2
+   :class-container: eira-tiles
+
+   .. grid-item-card:: :tile-no:`1` Introduction
+      :link: introduction
+      :link-type: doc
+      :class-card: eira-tile tile-start
+      :shadow: none
+
+      Purpose of this Specification · Scope · Target Audience
+
+   .. grid-item-card:: :tile-no:`2` Conceptual Foundations
+      :link: conceptual-foundations
+      :link-type: doc
+      :class-card: eira-tile tile-start
+      :shadow: none
+
+      Use cases for the Reference Architectures · Unit of analysis
+
+.. rubric:: Architecture & design
+   :class: eira-group group-design
+
+.. grid:: 1 1 2 2
+   :gutter: 2
+   :class-container: eira-tiles
+
+   .. grid-item-card:: :tile-no:`3` Architecture Building Blocks
+      :link: architecture-building-blocks-abbs
+      :link-type: doc
+      :class-card: eira-tile tile-design
+      :shadow: none
+
+      Definition and role of Architecture Building Blocks
+
+   .. grid-item-card:: :tile-no:`4` Views & Viewpoints
+      :link: reference-architecture-views-viewpoints
+      :link-type: doc
+      :class-card: eira-tile tile-design
+      :shadow: none
+
+      Views · Viewpoints
+
+   .. grid-item-card:: :tile-no:`5` Patterns & Case Studies
+      :link: architecture-patterns-case-studies
+      :link-type: doc
+      :class-card: eira-tile tile-design
+      :shadow: none
+
+      Architecture patterns · Case studies
+
+   .. grid-item-card:: :tile-no:`6` Solution Building Blocks
+      :link: solution-building-blocks-sbbs
+      :link-type: doc
+      :class-card: eira-tile tile-design
+      :shadow: none
+
+      SBBs as COTS, OSS or complete solutions
+
+.. rubric:: Implementation & governance
+   :class: eira-group group-gov
+
+.. grid:: 1 1 2 2
+   :gutter: 2
+   :class-container: eira-tiles
+
+   .. grid-item-card:: :tile-no:`7` Governance & Lifecycle
+      :link: governance-lifecycle
+      :link-type: doc
+      :class-card: eira-tile tile-gov
+      :shadow: none
+
+      Semantic versioning Scheme · Community feedback mechanisms
+
+   .. grid-item-card:: :tile-no:`8` Validation & Conformance
+      :link: validation-conformance-compliance-testing
+      :link-type: doc
+      :class-card: eira-tile tile-gov
+      :shadow: none
+
+      Conformance Levels · Compliance Profiles
+
+.. rubric:: Additional resources
+   :class: eira-group group-ref
+
+.. grid:: 1 1 2 2
+   :gutter: 2
+   :class-container: eira-tiles
+
+   .. grid-item-card:: :tile-no:`A` Appendices
+      :link: appendices
+      :link-type: doc
+      :class-card: eira-tile tile-ref
+      :shadow: none
+
+      Glossary of ABBs · Abbreviations list · Normative References
 
 .. toctree::
-   :maxdepth: 2
+   :hidden:
    :numbered:
-   :caption: Getting Started
 
    introduction
    conceptual-foundations
-
-.. toctree::
-   :maxdepth: 2
-   :numbered:
-   :caption: Architecture & Design
-
    architecture-building-blocks-abbs
    reference-architecture-views-viewpoints
    architecture-patterns-case-studies
    solution-building-blocks-sbbs
-
-.. toctree::
-   :maxdepth: 2
-   :numbered:
-   :caption: Implementation & Governance
-
    governance-lifecycle
    validation-conformance-compliance-testing
 
 .. toctree::
-   :maxdepth: 1
+   :hidden:
    :caption: Additional Resources
 
    appendices
-
-

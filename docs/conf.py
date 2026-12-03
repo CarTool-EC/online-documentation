@@ -2,7 +2,7 @@
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
 
 project = 'Reference Architecture Specification: EIRA & eGovERA'
-copyright = '© Copyright 2026, European Commission, DIGIT'
+copyright = '2026, European Commission, DIGIT'
 html_show_sphinx = False
 author = 'Interoperability Architecture Solutions Action'
 release = '1.0.0'
@@ -14,6 +14,16 @@ version = '7.0.0'
 
 extensions = ['sphinx.ext.autosectionlabel',
     'sphinx.ext.githubpages',"sphinx_design"]
+
+# Keep automatic section labels unique: prefix with the page name and
+# only label chapters and main sections
+autosectionlabel_prefix_document = True
+autosectionlabel_maxdepth = 2
+
+# Number figures automatically across the whole specification
+numfig = True
+numfig_secnum_depth = 0
+numfig_format = {'figure': 'Figure %s'}
 
 templates_path = ['_templates']
 exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store']
@@ -35,7 +45,7 @@ html_theme_options = {
     'prev_next_buttons_location': 'bottom',
     'style_external_links': True,
     'vcs_pageview_mode': '',
-    'style_nav_header_background': '#2980B9',
+    'style_nav_header_background': '#1F6696',
     # Toc options
     'collapse_navigation': True,
     'sticky_navigation': True,

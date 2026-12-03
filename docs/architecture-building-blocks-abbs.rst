@@ -29,12 +29,11 @@ technology neutrality whilst providing clear guidance on what must be
 achieved to ensure interoperability.
 
 The role of ABBs is key in both phases, analysis and design of digital
-public services. During the Analysis use case (as described in Section
-2.5), ABBs provide a structured framework for identifying and
+public services. During the Analysis use case (as described in :ref:`Use cases for the Reference Architectures <use-cases>`), ABBs provide a structured framework for identifying and
 documenting interoperability requirements. Architects examine which ABBs
 are relevant to their digital public service and document them as
 requirements that the solution must satisfy. In turn, during the Design
-use case, ABBs become the specifications that Solution Building Blocks
+use case, ABBs become the specifications that :doc:`Solution Building Blocks <solution-building-blocks-sbbs>`
 must fulfil. Each selected SBB must demonstrably address one or more
 ABBs, ensuring traceability between requirements and implementation
 decisions. This dual role ensures continuity between analysis and design
@@ -71,8 +70,10 @@ the role of ABBs and their characteristics.
    :height: 1.41199in
    :align: center
 
-The image above represents the API enablers, which are is a grouping
-that referes to a coherent set of application-level building blocks that
+   API enablers
+
+The image above represents the API enablers, which are a grouping
+that refers to a coherent set of application-level building blocks that
 support the design, exposure, discovery, registration, and cataloguing
 of (open) software interfaces (APIs). Below some examples of the ABBs in
 the grouping:
@@ -182,7 +183,7 @@ ensure solutions address all critical dimensions of the interoperability
 challenge whilst maintaining flexibility in implementation approaches.
 
 Following the same logic as in previous section, find below an example
-from the Technical Application view that shows specific relationships
+from the :ref:`Technical Application view <application-view>` that shows specific relationships
 between application components and interfaces.
 
 This is an illustrative example of an **assignment relationship**, a
@@ -190,7 +191,7 @@ Digital Solution Architecture Building Block is assigned one or more
 Interfaces, such as a Human Interface and a Machine-to-Machine
 Interface.
 
-The assignment relationship **expresses that the Digital Solution is**
+The assignment relationship **expresses that the Digital Solution is
 responsible for exposing functionality through these interfaces**. Each
 interface represents a distinct interaction channel—human-facing or
 system-to-system—through which the capabilities of the Digital Solution

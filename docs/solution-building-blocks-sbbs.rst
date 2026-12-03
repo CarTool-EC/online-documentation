@@ -1,9 +1,9 @@
 Solution Building Blocks (SBBs)
 ===============================
 
-This section aims explain and describe what are the Solution Building
+This section aims to explain and describe what are the Solution Building
 Blocks (SBBs), which is the purpose and the relationship with other
-relevant aspects such as Architecture Building Blocks or specifications.
+relevant aspects such as :doc:`Architecture Building Blocks <architecture-building-blocks-abbs>` or specifications.
 
 What are Solution Building Block in the EIRA
 --------------------------------------------

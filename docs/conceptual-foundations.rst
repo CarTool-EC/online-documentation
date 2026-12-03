@@ -1,6 +1,12 @@
 Conceptual Foundations
 ======================
 
+.. contents:: On this page
+   :local:
+   :depth: 1
+   :class: eira-toc
+   :backlinks: none
+
 The European Interoperability Reference Architecture, EIRA©
 -----------------------------------------------------------
 
@@ -89,11 +95,11 @@ Unit of analysis
 
 The unit of analysis for both the European Interoperability Reference
 Architecture (EIRA) and the eGovernment European Reference Architecture
-(eGovERA) is **an European public administration Interoperable Solution
+(eGovERA) is **a European public administration Interoperable Solution**
 encompassing an interoperability enabling legal solution component, an
 interoperability enabling organizational/governance solution component,
 an interoperable semantic solution component, an Interoperable digital
-solution component (Digital Public Service** Included), and an
+solution component (Digital Public Service Included), and an
 interoperability enabling technical infrastructure solution component.
 As defined by the European Commission, Digital Public Services refers to
 the use of technologies to provide and deliver services at all
@@ -105,7 +111,7 @@ interoperability considerations are addressed holistically, encompassing
 the complete service delivery context rather than focusing narrowly on
 isolated solution components.
 
-An **European public administration Interoperable Solution** represents
+A **European public administration Interoperable Solution** represents
 the end-to-end capability through which a public administration fulfils
 a public policy objective using digital means. This encompasses not
 merely the technological systems involved, but the entire service
@@ -124,6 +130,8 @@ the common pitfall of addressing technical interoperability in isolation
 whilst neglecting equally critical legal, organisational, or semantic
 considerations** that determine whether services can genuinely operate
 effectively across borders and organisational boundaries.
+
+.. _use-cases:
 
 Use cases for the Reference Architectures
 -----------------------------------------
@@ -173,6 +181,8 @@ relevant during analysis becomes a design requirement that must be
 satisfied through appropriate SBB selection during design. The
 relationship and lifecycle is defined in the Solution Architecture
 Framework (SAF).
+
+.. _architecture-principles:
 
 The role of Architecture Principles
 -----------------------------------
@@ -252,13 +262,13 @@ of TOGAF's building block concept:
 This distinction, fundamental to TOGAF's Architecture Development
 Method, enables the separation of "what" must be achieved from "how" it
 will be achieved, supporting both technology neutrality and practical
-implementation guidance. Detailed explanations of ABBs and SBBs,
+implementation guidance. Detailed explanations of :doc:`ABBs <architecture-building-blocks-abbs>` and :doc:`SBBs <solution-building-blocks-sbbs>`,
 including their types, relationships, and application, are provided in
 subsequent sections.
 
 As already mentioned, the other key aspects and concepts are views and
-viewpoints. These concepts are further discussed and described later in
-the document. However, find below a high-level overview of both
+viewpoints. These concepts are further discussed and described :doc:`later in
+the document <reference-architecture-views-viewpoints>`. However, find below a high-level overview of both
 concepts:
 
 - **Views:** In alignment with both TOGAF and ArchiMate, views provide
@@ -311,7 +321,7 @@ application.
    :height: 5.41199in
    :align: center
 
-   Figure 1 EIRA Ontology View
+   EIRA Ontology View
 
 This ontological foundation is essential for maintaining EIRA as a
 coherent, well-defined architecture rather than an ad hoc collection of
@@ -332,7 +342,7 @@ are requirements), and the definition of these concepts and all related
 ones, are key, as they influence and guide the design and documentation
 of digital public solutions.
 
-Analysis of an **European public administration Interoperable Solution**
+Analysis of a **European public administration Interoperable Solution**
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 The **analysis phase** in the EIRA Ontology View defines the conceptual
@@ -353,8 +363,8 @@ enablers and architecture building blocks. The resulting set of digital
 solution requirements provides the basis for architectural decisions
 taken during the design phase.
 
-Design of a **European public administration Interoperable Solution** or Documentation of a existing European public administration Interoperable Solution
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Design of a **European public administration Interoperable Solution** or Documentation of an existing European public administration Interoperable Solution
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 The **design and documentation phase** in the EIRA Ontology View defines
 the conceptual elements used to specify, structure, and document an
@@ -386,8 +396,6 @@ and proper implementation are essential conditions for enabling
 effective interoperable operation across organisational and
 jurisdictional boundaries.
 
-.. _purpose-and-nature-1:
-
 Purpose and Nature
 ~~~~~~~~~~~~~~~~~~
 
@@ -409,10 +417,10 @@ other architectural aspects are addressed.
    :height: 5.41199in
    :align: center
 
-   Figure 2 Key Interoperability Enablers
+   Key Interoperability Enablers
 
 This viewpoint organises key interoperability enablers according to the
-three interoperability dimensions: Structural, Behavioural, and
+:ref:`three interoperability dimensions <interoperability-dimensions>`: Structural, Behavioural, and
 Governance. Structural enablers address the compositional aspects of
 interoperable solutions, focusing on how components are organised and
 shared. Behavioural enablers address the dynamic aspects of
@@ -429,7 +437,7 @@ The RA and related standards and specifications (ArchiMate©, PAAF)
 
 This Reference Architecture developed by the European Commission to
 support public administrations on achieving interoperability, and to do
-so, the RA is tidily related several standards, specifications, and
+so, the RA is tightly related to several standards, specifications, and
 frameworks widely adopted for the development of Enterprise
 Architectures and Solution Architectures. These are:
 
@@ -523,7 +531,7 @@ entire spectrum of service delivery.
    :height: 8.41199in
    :align: center
 
-   Figure 3 Alignment between PAAF and EIRA
+   Alignment between PAAF and EIRA
 
 The strategic alignment between PAAF and EIRA bridges the critical gap
 between enterprise-level strategic planning and solution-level

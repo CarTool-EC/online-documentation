@@ -1,6 +1,12 @@
 Governance & Lifecycle
 ======================
 
+.. contents:: On this page
+   :local:
+   :depth: 1
+   :class: eira-toc
+   :backlinks: none
+
 This section describes how the Reference Architecture is governed,
 maintained, and evolved through defined governance and lifecycle
 mechanisms. The evolution of the Reference Architecture follows a
@@ -44,11 +50,11 @@ steps:
   and the urgency of the requests, these are analysed with two
   objectives:
 
-  - 1) to develop a detailed understanding of the proposed modifications
-    and their impact on the Reference Architecture;
+  1) to develop a detailed understanding of the proposed modifications
+     and their impact on the Reference Architecture;
 
-  - 2) to determine the type of release required (major, minor, or
-    bug/patch).
+  2) to determine the type of release required (major, minor, or
+     bug/patch).
 
 - **Change requests implementation:** Following the analysis and
   approval, the identified changes are implemented in the Reference
@@ -64,14 +70,14 @@ steps:
    :height: 2.41199in
    :align: center
 
-   Figure 6: Change Management Process Overview
+   Change Management Process Overview
 
 Semantic versioning Scheme
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 As introduced when describing the change management process, changes to
 the Reference Architecture are categorised into three types in alignment
-with the `semantic versioning schema <https://semver.org/>`_: major, minor.
+with the `semantic versioning schema <https://semver.org/>`_: major, minor, patch.
 
 There are three types of changes that are considered in the change
 management process:
@@ -111,13 +117,13 @@ specification is integrated within that lifecycle.
    :height: 4.41199in
    :align: center
 
-   Figure 7: Specification Lifecycle timeline
+   Specification Lifecycle timeline
 
 The specification is designed to support a sustainable lifecycle while
 remaining aligned with the latest changes to the Reference Architecture.
 To achieve this, the document deliberately minimises dependencies on
-volatile elements, such as exhaustive lists of Architecture Building
-Blocks (ABBs) or Solution Building Blocks (SBBs). These elements are
+volatile elements, such as exhaustive lists of :ref:`Architecture Building
+Blocks (ABBs) <glossary-of-abbs>` or Solution Building Blocks (SBBs). These elements are
 instead maintained as living resources in GitHub and on the
 Interoperable Europe Portal.
 
@@ -150,7 +156,8 @@ solutions.
 
 Through the `general collection for the action <https://interoperable-europe.ec.europa.eu/collection/interoperability-architecture-solutions>`_ and the specific solution
 for the Reference Architecture, users can contact the EC functional
-mailbox to provide feedback. This channel enables users to submit
+mailbox (`DIGIT-EIRA@ec.europa.eu <mailto:DIGIT-EIRA@ec.europa.eu>`__)
+to provide feedback. This channel enables users to submit
 comments, suggestions, and requests for improvement related to the
 Reference Architecture and its release components.
 
@@ -162,8 +169,9 @@ architecture solutions are stored, managed, and published. These
 repositories constitute the authoritative source for the content
 published on the Interoperable Europe Portal.
 
-Users can provide feedback directly through these repositories by creating issues. As all release components of the EIRA
-and eGovERA are publicly available. All feedback received through GitLab
+All release components of EIRA and eGovERA are publicly available. Users
+can therefore provide feedback directly in both the EIRA and the eGovERA
+repositories by creating work items (issues). All feedback received through GitLab
 is processed in accordance with the change management process described
 earlier in this specification. Regardless of the outcome of the analysis
 (whether a change request leads to implementation or is rejected) users
@@ -173,13 +181,22 @@ How to Provide Feedback
 ~~~~~~~~~~~~~~~~~~~~~~~
 
 Users are encouraged to share comments, questions, suggestions, and
-change requests on this specification. Feedback can be provided in
-either of the following ways:
+change requests on the Reference Architecture and on this specification.
+Changes can be proposed in either of the following ways:
 
-- **Opening an issue** in the `GitLab space <https://code.europa.eu/eira>`_
-  of the Interoperable Architecture Solutions action.
-- **Sending the request by email** to the functional mailbox
-  `DIGIT-EIRA@ec.europa.eu <mailto:DIGIT-EIRA@ec.europa.eu>`_.
+- **Creating a work item (issue)** in the GitLab repository that the
+  proposal relates to. Users need to sign in to create one.
+
+  - EIRA: `EIRA repository <https://code.europa.eu/eira/eira/-/work_items>`__
+  - eGovERA:
+    `Business Agnostic <https://code.europa.eu/eira/egovera-ba/-/work_items>`__,
+    `Customs <https://code.europa.eu/eira/egovera-custom/-/work_items>`__,
+    `Health <https://code.europa.eu/eira/egovera-health/-/work_items>`__ and
+    `Tax <https://code.europa.eu/eira/egovera-tax/-/work_items>`__
+    repositories
+
+- **Writing an email** to the functional mailbox
+  `DIGIT-EIRA@ec.europa.eu <mailto:DIGIT-EIRA@ec.europa.eu>`__.
 
 All feedback received through these channels is analysed in accordance
 with the change management process described in this chapter.

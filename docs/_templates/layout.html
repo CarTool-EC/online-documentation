@@ -6,3 +6,8 @@
   <div class="sidebar-version">v{{ version }}</div>
   {%- endif %}
 {%- endblock %}
+
+{%- block footer %}
+  {{ super() }}
+  <a class="eira-top" href="#" aria-label="Back to top" title="Back to top">&#8593;</a>
+{%- endblock %}
