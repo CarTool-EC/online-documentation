@@ -136,7 +136,7 @@ div.body {
 footer, footer p { color:#595959; }
 .rst-content code.literal { color:#a32020; }
 
-/* ===== Readability: headings, page contents, back to top, viewpoint tables ===== */
+/* ===== Readability: headings, page contents, back to top ===== */
 .rst-content h1{font-size:2rem;margin-bottom:1.5rem}
 .rst-content h2{font-size:1.5rem;margin-top:3rem}
 .rst-content h3{font-size:1.2rem;margin-top:2.25rem}
@@ -149,12 +149,8 @@ html{scroll-behavior:smooth}
 .eira-top{position:fixed;right:.6rem;bottom:1.5rem;width:40px;height:40px;line-height:40px;text-align:center;background:#011E2E;color:#fff!important;border-radius:20px;font-size:18px;z-index:50}
 .eira-top:focus-visible{outline:3px solid #FFD617}
 @media print{.eira-top{display:none}}
-.rst-content table.eira-vp td,.rst-content table.eira-vp th{vertical-align:top;line-height:1.6}
-.rst-content table.eira-vp p{font-size:15px;line-height:1.6}
 
 @media (max-width:1180px){.eira-top{position:static;display:block;margin:1rem auto}}
-.rst-content table.eira-vp td p,.rst-content table.eira-vp th p{font-size:15px!important;line-height:1.6!important}
-.rst-content table.eira-vp th{text-align:left!important}
 
 /* Diagrams: show that a click opens the full-size image */
 .rst-content figure a.image-reference { position:relative; display:inline-block; padding-top:40px; cursor:zoom-in; }

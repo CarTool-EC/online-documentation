@@ -132,9 +132,8 @@ created to ensure the alignment with major changes (a major version) as
 defined above in section `Semantic versioning
 Scheme <#semantic-versioning-scheme>`__.
 
-In addition, the specification is published and maintained online and is
-made available in downloadable formats (e.g. PDF and DOCX) to support
-reuse, consultation, and offline access.
+In addition, the specification is published and maintained online to
+support reuse and consultation.
 
 Community feedback mechanisms
 -----------------------------

@@ -46,6 +46,13 @@ only patterns**, but rather, **examples**:
   federated identity, single sign-on, and attribute exchange across
   administrations.
 
+  .. figure:: ./images/media/egovera-identification-access-enablers.png
+     :width: 100%
+     :align: center
+     :alt: eGovERA Identification and Access Enablers. Building blocks such as Authentication, Identity Management, Authorization and Access Management, with the solutions that realise them, such as OpenID Connect, eIDAS-Node, EU Login and OAuth 2.0.
+
+     Identification and Access Enablers (eGovERA)
+
 - **Cross-Domain Data Exchange.** This pattern supports the controlled
   exchange of data between heterogeneous systems and organisations (e.g.
   European Commission institutions and systems, Member States, etc). It
@@ -55,6 +62,13 @@ only patterns**, but rather, **examples**:
   platforms, and common service layers facilitating secure and
   standard-based data sharing.
 
+  .. figure:: ./images/media/egovera-data-exchange-enablers.png
+     :width: 100%
+     :align: center
+     :alt: eGovERA Data Exchange Enablers. The Data Exchange building block is realised by eDelivery and Domibus and realises the Data Exchange business service. Messaging solutions are shown separately.
+
+     Data Exchange Enablers (eGovERA)
+
 - **Data Spaces and Data Sharing Ecosystems.** Data space patterns
   address multi-stakeholder data sharing scenarios based on common
   governance, semantic alignment, and technical interoperability. EIRA
@@ -62,6 +76,13 @@ only patterns**, but rather, **examples**:
   management, semantic assets, and trust services. eGovERA documents
   operational data space solutions that realise these Enablers in
   specific policy contexts.
+
+  .. figure:: ./images/media/eira-dataspaces-enablers-viewpoint.png
+     :width: 100%
+     :align: center
+     :alt: EIRA Dataspaces Enablers viewpoint. A Data Space with its connectors in the centre, linked to groups for registry, catalogue, contract negotiation, monitoring, identity, trust, vocabulary, integration and analytics.
+
+     Dataspaces Enablers viewpoint (EIRA)
 
 As already mentioned, these are a few examples that the reference
 architectures are covering, but a wider range is covered within the

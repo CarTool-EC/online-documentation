@@ -66,6 +66,13 @@ The Legal view includes instruments such as:
 
 EIRA provides several viewpoints that offer a more focused and detailed lens on the legal building blocks as well as how they are combined with the remaining views in EIRA.
 
+.. figure:: ./images/media/eira-legal-view.png
+   :width: 100%
+   :align: center
+   :alt: EIRA Legal view. Legal governance content on the left, legal functional content on the right, and the elements shared by all views in the middle.
+
+   Legal view
+
 Organisational view
 ~~~~~~~~~~~~~~~~~~~
 
@@ -78,6 +85,13 @@ This view models:
 - **Business Information** representing the critical data assets that flow through business processes
 
 Organisational interoperability addresses alignment of business processes, information lifecycles, and administrative procedures across organizational boundaries, enabling different entities to work together effectively even when they have different internal structures and mandates.
+
+.. figure:: ./images/media/eira-organisational-view.png
+   :width: 100%
+   :align: center
+   :alt: EIRA Organisational view. Organisational governance content on the left, organisational functional content on the right, and the elements shared by all views in the middle.
+
+   Organisational view
 
 Semantic view
 ~~~~~~~~~~~~~
@@ -95,6 +109,13 @@ Interoperability is achieved through:
 These enable different systems to understand the information they exchange regardless of differences in internal representations. 
 
 To address Semantic Governance, this view includes elements defining policies for the security and privacy of the information and to govern Master Data, Open Data – including compliance with the FAIR principles: Findable, Accessible, Interoperable, and Reusable – and Portability.
+
+.. figure:: ./images/media/eira-semantic-view.png
+   :width: 100%
+   :align: center
+   :alt: EIRA Semantic view. Semantic governance content on the left, semantic functional content on the right, and the elements shared by all views in the middle.
+
+   Semantic view
 
 Technical view, Application and Infrastructure
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -122,6 +143,13 @@ This layer also includes the platform enablers typically offered as shared servi
 - Data Exchange services
 - other application layer capabilities such as Data Management (ETL, persistence, virtualisation, quality, publication, metadata management, e archiving), Analytics/AI, Translation, Schedule/Agenda Management, and Dataspace Enablers.
 
+.. figure:: ./images/media/eira-technical-application-view.png
+   :width: 100%
+   :align: center
+   :alt: EIRA Technical view, application. Technical governance content on the left. On the right, the Interoperable Digital Solution above the Shared Platform and its groups of enablers.
+
+   Technical view - application
+
 Infrastructure view
 ^^^^^^^^^^^^^^^^^^^
 
@@ -137,6 +165,13 @@ Infrastructure interoperability ensures that applications can communicate and ex
 
 These elements support application-level interoperability through infrastructure capabilities, identify infrastructure dependencies and constraints, plan for scalability, resilience, and performance.
 
+.. figure:: ./images/media/eira-technical-infrastructure-view.png
+   :width: 100%
+   :align: center
+   :alt: EIRA Technical view, infrastructure. Technical governance content on the left. On the right, groups of infrastructure enablers inside a Hosting Facility, above facilities and Wide Area Networking.
+
+   Technical view - infrastructure
+
 Viewpoints
 ----------
 
@@ -149,40 +184,64 @@ Interoperability Dimensions viewpoints
 
 These viewpoints are used to describe the three interoperability dimensions and how the different architecture building blocks that enable the different Interoperability Dimensions (Governance, Structural, and Behavioural).
 
-.. list-table::
-   :header-rows: 1
-   :stub-columns: 1
-   :widths: 25 75
-   :class: eira-vp
+The **Interoperability Structural viewpoint** models the compositional architecture of digital public services, focusing on the components and building blocks that form the structural foundation of interoperable solutions. This viewpoint presents Architecture Building Blocks organised according to their role in the overall system structure, emphasising reusability and component sharing as key principles of interoperability by design.
 
-   * - Viewpoint
-     - Purpose
-   * - Interoperability Structural viewpoint
-     - Models the compositional architecture of digital public services, focusing on the components and building blocks that form the structural foundation of interoperable solutions. This viewpoint presents Architecture Building Blocks organised according to their role in the overall system structure, emphasising reusability and component sharing as key principles of interoperability by design.
-   * - Interoperability Behavioural viewpoint
-     - Models the dynamic aspects of digital public services, focusing on how :doc:`Architecture Building Blocks <architecture-building-blocks-abbs>` interact through the exchange of data, information, and knowledge with their environment.
-   * - Interoperability Governance viewpoint
-     - Models the interoperability coordination and governance across organisations and domains, focusing on the decisions and structures to ensure the compliance of all participants with the established frameworks and policies. It features the instruments needed to plan, implement and monitor interoperability efforts without diving into operational details.
+.. figure:: ./images/media/eira-structural-viewpoint.png
+   :width: 100%
+   :align: center
+   :alt: EIRA Interoperability Structural viewpoint. Building blocks grouped in the Legal, Organisational, Semantic, Technical Application and Technical Infrastructure views.
+
+   Interoperability Structural viewpoint
+
+The **Interoperability Behavioural viewpoint** models the dynamic aspects of digital public services, focusing on how :doc:`Architecture Building Blocks <architecture-building-blocks-abbs>` interact through the exchange of data, information, and knowledge with their environment.
+
+.. figure:: ./images/media/eira-behavioural-viewpoint.png
+   :width: 100%
+   :align: center
+   :alt: EIRA Interoperability Behavioural viewpoint. Building blocks grouped in the Legal, Organisational, Semantic, Technical Application and Technical Infrastructure views.
+
+   Interoperability Behavioural viewpoint
+
+The **Interoperability Governance viewpoint** models the interoperability coordination and governance across organisations and domains, focusing on the decisions and structures to ensure the compliance of all participants with the established frameworks and policies. It features the instruments needed to plan, implement and monitor interoperability efforts without diving into operational details.
+
+.. figure:: ./images/media/eira-governance-viewpoint.png
+   :width: 100%
+   :align: center
+   :alt: EIRA Interoperability Governance viewpoint. Building blocks grouped in Legal, Organisational, Semantic and Technical Governance content.
+
+   Interoperability Governance viewpoint
 
 Other viewpoints defined in EIRA
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Apart from the viewpoints mentioned above, the Reference Architecture defines additional sets of viewpoints, which are focused on providing additional information on key aspects such as Privacy or Security, as well as, providing the high-level definition of the main elements and its relationships in the design of a solution.
 
-.. list-table::
-   :header-rows: 1
-   :stub-columns: 1
-   :widths: 25 75
-   :class: eira-vp
+The **Interoperability Privacy viewpoint** is dedicated to the privacy aspect of interoperability by introducing privacy into the architecture ensuring that any solution respects the data protection obligations. Here are highlighted the ABBs relevant to designing and evaluating that an architecture complies with the privacy principles and legal requirements such as the General Data Protection Regulation (GDPR). This is crucial for public services to enforce the confidentiality, authenticity, integrity and non-repudiation of information provided by citizens and businesses.
 
-   * - Viewpoint
-     - Purpose
-   * - Interoperability Privacy viewpoint
-     - Is dedicated to the privacy aspect of interoperability by introducing privacy into the architecture ensuring that any solution respects the data protection obligations. Here are highlighted the ABBs relevant to designing and evaluating that an architecture complies with the privacy principles and legal requirements such as the General Data Protection Regulation (GDPR). This is crucial for public services to enforce the confidentiality, authenticity, integrity and non-repudiation of information provided by citizens and businesses.
-   * - Interoperability Security viewpoint
-     - Focuses on the security and trust aspects of interoperability, ensuring that exchanges between citizens and businesses and public administration are protected and occur in a trustworthy environment. This viewpoint encompasses frameworks, policies and mechanisms that support a secure-by-design approach to designing public services that implement confidentiality, authenticity, integrity and non-repudiation of information it handles and exchanges.
-   * - High Level viewpoint
-     - Provides an executive overview of the architecture, presenting the key building blocks that connect and integrate the four LOST views. The building blocks featured in this viewpoint act as integration points across the architecture, enabling stakeholders to trace relationships and dependencies between different interoperability concerns.
+.. figure:: ./images/media/eira-privacy-viewpoint.png
+   :width: 100%
+   :align: center
+   :alt: EIRA Interoperability Privacy viewpoint. Building blocks grouped in the Legal, Organisational, Semantic, Technical and EIF Underlying Principles views.
+
+   Interoperability Privacy viewpoint
+
+The **Interoperability Security viewpoint** focuses on the security and trust aspects of interoperability, ensuring that exchanges between citizens and businesses and public administration are protected and occur in a trustworthy environment. This viewpoint encompasses frameworks, policies and mechanisms that support a secure-by-design approach to designing public services that implement confidentiality, authenticity, integrity and non-repudiation of information it handles and exchanges.
+
+.. figure:: ./images/media/eira-security-viewpoint.png
+   :width: 100%
+   :align: center
+   :alt: EIRA Interoperability Security viewpoint. Building blocks grouped in the Legal, Organisational, Semantic, EIF Underlying Principles, Technical application and Technical infrastructure views.
+
+   Interoperability Security viewpoint
+
+The **High Level viewpoint** provides an executive overview of the architecture, presenting the key building blocks that connect and integrate the four LOST views. The building blocks featured in this viewpoint act as integration points across the architecture, enabling stakeholders to trace relationships and dependencies between different interoperability concerns.
+
+.. figure:: ./images/media/eira-high-level-viewpoint.png
+   :width: 100%
+   :align: center
+   :alt: EIRA High Level viewpoint. Building blocks grouped in the Legal, Organisational, Semantic and Technical views, with the relationships between the views.
+
+   High Level viewpoint
 
 Views and viewpoints, differences and purposes
 ----------------------------------------------

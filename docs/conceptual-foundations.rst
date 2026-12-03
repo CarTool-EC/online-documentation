@@ -218,6 +218,19 @@ reference and reuse principles catalogued in ELAP, creating a coherent
 ecosystem where principles are defined once and applied consistently
 across different architectural contexts.
 
+.. figure:: ./images/media/eira-architecture-principles-viewpoint.png
+   :width: 100%
+   :align: center
+   :alt: EIRA Architecture Principles viewpoint. The European Library of Architecture Principles, with its principles grouped into the Strategy, Governance and Implementation catalogues.
+
+   Architecture Principles viewpoint (EIRA)
+
+.. note::
+
+   The European Library of Architecture Principles (ELAP) is maintained
+   separately from EIRA. The image above might reflect the version of
+   ELAP included in EIRA v7.0.0, which may not be the latest version.
+
 When using EIRA or eGovERA for analysis and design use cases, architects
 should systematically consider relevant architecture principles from
 ELAP as they make architectural decisions. During analysis, principles
