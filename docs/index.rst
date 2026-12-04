@@ -11,10 +11,15 @@ EIRA & eGovERA Specification
 
    .. container:: eira-lead
 
-      Welcome to the comprehensive documentation for the European Interoperability Reference Architecture (EIRA) and the eGovernment European Reference Architecture (eGovERA).
+      Welcome to the specification of the European Interoperability Reference Architecture (EIRA) and the eGovernment European Reference Architecture (eGovERA).
 
-   This documentation provides detailed guidance on designing and implementing
-   interoperable digital public services across the European public sector.
+   This specification documents the European Interoperability Reference
+   Architecture, eGovERA included: its views, building blocks, architecture
+   patterns and modelling conventions.
+
+   .. container:: eira-applies
+
+      Specification release |release| · Applies to EIRA |eira-version| and eGovERA |eira-version|
 
 .. rubric:: Getting started
    :class: eira-group group-start

@@ -46,7 +46,7 @@ European Interoperability Reference Architecture and eGovERA as the
 level 2 and further level of granularity of the European
 Interoperability Reference Architecture. For the sake of simplification,
 the term European Interoperability Reference Architecture, EIRA, covers
-also eGovERA. When appropriate in this document eGovERA aspects of the
+also eGovERA. When appropriate in this documentation eGovERA aspects of the
 specification will be made explicit. EIRA and eGovERA provide a coherent,
 architecture-driven and model-based approach supporting the
 implementation life-cycle of interoperable, high-quality digital public
@@ -69,6 +69,19 @@ Architecture, eGovERA included. It provides:
 
 - Guidance for :doc:`conformance <validation-conformance-compliance-testing>`, :doc:`governance <governance-lifecycle>`, quality assurance, and lifecycle
   management of digital public service solutions.
+
+.. seealso::
+
+   This specification describes **what** EIRA and eGovERA are: their
+   concepts, views, building blocks and conformance rules. It does not
+   explain step by step **how** to use them in a project.
+
+   For that, see the `eGovERA Solution Architecture Framework (SAF)
+   <https://cartool-ec.github.io/SAF-online-documentation/>`__. It gives
+   the methodology for analysing and designing interoperable digital
+   public services with EIRA and eGovERA, including modelling guidance,
+   the Architecture Implementation Method (AIM), lifecycle management
+   and tools such as CarTool.
 
 Scope
 -----
@@ -113,6 +126,10 @@ The following aspects are outside the scope of this specification:
 
 - Tool-specific modelling instructions beyond the use of ArchiMate as
   the prescribed architecture ontology.
+
+- The methodology for applying EIRA and eGovERA in analysis and design
+  projects, which is described in the `Solution Architecture Framework
+  (SAF) <https://cartool-ec.github.io/SAF-online-documentation/>`__.
 
 - Organisation-specific governance arrangements, except where directly
   required to fulfil EU-level interoperability principles.

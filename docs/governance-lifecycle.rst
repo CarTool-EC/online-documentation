@@ -15,7 +15,7 @@ maintained and adapted to provide maximum support to user needs.
 
 The current specification, which documents the Reference Architecture,
 constitutes one of its release components and is therefore subject to
-the lifecycle described below. However, the maintenance of this document
+the lifecycle described below. However, the maintenance of this documentation
 has certain specific characteristics, which are addressed later in this
 section.
 
@@ -66,8 +66,6 @@ steps:
   published and made publicly available.
 
 .. figure:: ./images/media/change-management-process.svg
-   :width: 5.21795in
-   :height: 2.41199in
    :align: center
 
    Change Management Process Overview
@@ -106,22 +104,21 @@ management process:
 Maintaining and evolving the Reference Architecture Specification
 -----------------------------------------------------------------
 
-This document constitutes a discrete release component of the Reference
+This documentation constitutes a discrete release component of the Reference
 Architecture, and therefore requires dedicated lifecycle and maintenance
 provisions. The following figure shows the overall evolution logic of
 the Reference Architecture and shows how the evolution of this
 specification is integrated within that lifecycle.
 
 .. figure:: ./images/media/specification-lifecycle-timeline.png
-   :width: 7.21795in
-   :height: 4.41199in
+   :width: 100%
    :align: center
 
    Specification Lifecycle timeline
 
 The specification is designed to support a sustainable lifecycle while
 remaining aligned with the latest changes to the Reference Architecture.
-To achieve this, the document deliberately minimises dependencies on
+To achieve this, the documentation deliberately minimises dependencies on
 volatile elements, such as exhaustive lists of :ref:`Architecture Building
 Blocks (ABBs) <glossary-of-abbs>` or Solution Building Blocks (SBBs). These elements are
 instead maintained as living resources in GitHub and on the

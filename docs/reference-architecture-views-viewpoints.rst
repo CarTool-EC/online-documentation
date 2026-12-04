@@ -11,7 +11,7 @@ The European Interoperability Reference Architecture organises its building bloc
 
 Each view addresses a distinct aspect of interoperability challenges whilst maintaining coherence with the overall architecture. As a summary of what is later described: the Legal view encompasses regulatory requirements, governance frameworks, and compliance considerations that enable lawful cross-border data exchange. The Organisational view defines the business processes, roles, and collaborative arrangements necessary for coordinated service delivery. The Semantic view ensures shared understanding of information through standardised vocabularies, data models, and agreed meanings. The Technical view addresses the infrastructure, applications, and technical standards that enable system-to-system communication and data exchange.
 
-Aside from the views, in this section the concept of viewpoints and how are they used in the Reference Architecture will be included, making an explicit separation between both.
+This chapter also describes the viewpoints defined in EIRA. The difference between views and viewpoints is explained in :ref:`Views and viewpoints, differences and purposes <views-vs-viewpoints>`.
 
 .. _lost-views:
 
@@ -49,6 +49,8 @@ As introduced, EIRA is composed of the four views defined in EIF (LOST): Legal, 
       infrastructure, applications, and technical standards
 
 
+.. _legal-view:
+
 Legal view
 ~~~~~~~~~~
 
@@ -73,6 +75,8 @@ EIRA provides several viewpoints that offer a more focused and detailed lens on 
 
    Legal view
 
+.. _organisational-view:
+
 Organisational view
 ~~~~~~~~~~~~~~~~~~~
 
@@ -92,6 +96,8 @@ Organisational interoperability addresses alignment of business processes, infor
    :alt: EIRA Organisational view. Organisational governance content on the left, organisational functional content on the right, and the elements shared by all views in the middle.
 
    Organisational view
+
+.. _semantic-view:
 
 Semantic view
 ~~~~~~~~~~~~~
@@ -243,7 +249,221 @@ The **High Level viewpoint** provides an executive overview of the architecture,
 
    High Level viewpoint
 
+.. _core-viewpoints:
+
+Core viewpoints
+---------------
+
+.. note::
+
+   The Core viewpoints are not part of EIRA |eira-version| yet. They will be
+   added to EIRA in future versions. They are described here to help
+   users understand them and start using them.
+
+The EIRA and eGovERA models describe interoperable solutions in a lot of
+detail. This detail is useful, but it can make the models hard to read
+for people without a technical background, such as policy officers and
+programme managers. Using the models also requires a modelling tool such
+as Archi and some knowledge of ArchiMate.
+
+The Core viewpoints make the models easier to understand. They do not
+replace the detailed views and viewpoints, they complement them:
+
+- **They reuse existing building blocks.** Each Core viewpoint keeps only
+  the minimum set of :doc:`Architecture Building Blocks
+  <architecture-building-blocks-abbs>` needed to show the main purpose and
+  structure of a solution. No new concepts are added, so the Core
+  viewpoints stay fully aligned with EIRA.
+- **There is one per view.** The building blocks are grouped by
+  :ref:`LOST view <lost-views>`, which gives four Core viewpoints: Legal,
+  Organisational, Semantic and Technical – Application.
+- **Infrastructure is left out on purpose.** Infrastructure elements add
+  little for non-technical readers when they first look at a solution.
+  They remain available in the Technical view – infrastructure and in the
+  detailed models.
+- **They are an entry point.** Users start with a Core viewpoint to get a
+  high-level picture. When they need more detail, they move to the
+  matching view, and then to the complete solution model.
+
+The Core viewpoints were defined and tested in interventions, which are
+specific actions carried out with a Member State or a European
+organisation for a specific purpose. They were tested in the `ViDA
+(e-invoicing) <https://interoperable-europe.ec.europa.eu/collection/interoperability-architecture-solutions/news/dg-taxud-and-digit-strengthen-tax-systems-interoperability>`__
+and `MyHealth@MyHands <https://interoperable-europe.ec.europa.eu/collection/interoperability-architecture-solutions/news/digit-and-myhealthmyhands-cooperate-secure-health-management>`__
+interventions, and the feedback received was used to improve them.
+
+Legal Core viewpoint
+~~~~~~~~~~~~~~~~~~~~
+
+The **Legal Core viewpoint** shows the main legal and policy elements
+that frame the solution. It helps non-technical readers understand the
+policy context, the objectives the solution supports, and the legal acts
+that give it a legal basis or set constraints.
+
+It uses three building blocks:
+
+- **Public Policy:** the wider policy context of the solution.
+- **Public Policy Objective:** the specific goals the solution helps to
+  achieve.
+- **Legal Act:** the laws, regulations or other binding legal instruments
+  that support or affect those policies.
+
+The relevant policy maps, policy objectives and legal acts can be listed
+next to these building blocks. For more legal detail, see the
+:ref:`Legal view <legal-view>`.
+
+.. figure:: ./images/media/eira-legal-core-viewpoint.png
+   :width: 100%
+   :align: center
+   :alt: EIRA Legal Core viewpoint. A Legal Act realises a Public Policy, which is linked to a Public Policy Objective. Empty groups are provided to list the policy map, the policy objectives and the legal acts.
+
+   Legal Core viewpoint
+
+Organisational Core viewpoint
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The **Organisational Core viewpoint** shows the main organisational
+elements involved in providing and using a Digital Public Service. It
+helps non-technical readers understand who takes part, how the service
+is provided and used, and which business capabilities and information
+are involved.
+
+It uses seven building blocks:
+
+- **Digital Public Service:** the service itself.
+- **Digital Public Service Provider** and **Digital Public Service
+  Consumer:** the parties that provide and use the service.
+- **Digital Public Service Delivery** and **Digital Public Service
+  Delivery Model:** how the service is delivered.
+- **Digital Business Capability:** the capabilities needed to support the
+  service.
+- **Information:** the information exchanged or managed.
+
+For more organisational detail, see the :ref:`Organisational view
+<organisational-view>`.
+
+.. figure:: ./images/media/eira-organisational-core-viewpoint.png
+   :width: 100%
+   :align: center
+   :alt: EIRA Organisational Core viewpoint. The Digital Public Service is delivered through a Digital Public Service Delivery and its Delivery Model, which connect the Provider and the Consumer. The service uses Information and Digital Business Capabilities. Empty groups are provided to list consumers, providers, services, information and capabilities.
+
+   Organisational Core viewpoint
+
+Semantic Core viewpoint
+~~~~~~~~~~~~~~~~~~~~~~~
+
+The **Semantic Core viewpoint** shows the main elements needed to
+understand how data is described, structured and interpreted in the
+solution. It helps non-technical readers identify the concepts that give
+everyone the same understanding of the information, without needing to
+know semantic modelling techniques.
+
+It uses seven building blocks:
+
+- **Data:** the information handled by the solution.
+- **Dataset:** related data grouped in a structured form.
+- **Metadata:** information that describes the data.
+- **Ontology** and **Vocabulary:** shared meanings of concepts and terms
+  across systems and organisations.
+- **Data Mapping:** the links between different data structures or
+  semantic models.
+- **Data Representation:** how data is expressed or formatted to be
+  exchanged and used.
+
+For more semantic detail, see the :ref:`Semantic view <semantic-view>`.
+
+.. figure:: ./images/media/eira-semantic-core-viewpoint.png
+   :width: 100%
+   :align: center
+   :alt: EIRA Semantic Core viewpoint. Data is at the centre. It is part of a Dataset, is described by an Ontology and a Vocabulary, has Metadata, and is linked to a Data Representation. Metadata includes Data Mapping.
+
+   Semantic Core viewpoint
+
+Technical – Application Core viewpoint
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The **Technical – Application Core viewpoint** shows the main
+application elements of the solution. It gives non-technical readers a
+high-level picture of how the solution is built, without the full
+complexity of the technical architecture.
+
+It shows:
+
+- **Interoperable Digital Solution:** the solution as a whole, made up of
+  one or more **Digital Solutions**.
+- **Human Interface** and **Machine-to-Machine Interface:** how people and
+  other systems use the solution.
+- **Shared Platform:** common application capabilities that the Digital
+  Solutions can reuse, organised in groups of enablers: API, user
+  experience management, trust, test, observability and monitoring,
+  knowledge discovery, orchestration, data exchange, translation,
+  analytics, artificial intelligence, privacy, digital workplace, data
+  management, dataspace and security enablers.
+
+For more technical detail, see the :ref:`Technical view – application
+<application-view>`.
+
+.. figure:: ./images/media/eira-technical-application-core-viewpoint.png
+   :width: 100%
+   :align: center
+   :alt: EIRA Technical – Application Core viewpoint. The Interoperable Digital Solution contains a Machine to Machine Interface and a Human Interface that serve a Digital Solution. It uses a Shared Platform with sixteen empty groups of enablers, from API Enablers to Security Enablers.
+
+   Technical – Application Core viewpoint
+
+.. _views-vs-viewpoints:
+
 Views and viewpoints, differences and purposes
 ----------------------------------------------
 
-In alignment with ArchiMate, views and viewpoints in EIRA and eGovERA serve different purposes. While a view is addressing more than one interoperability aspect, a viewpoint depicts, and frames detailed aspects expressed in the views. Viewpoints are a means to focus on particular aspects and layers of the architecture.
+EIRA and eGovERA follow the meaning of views and viewpoints used in
+ArchiMate and in ISO/IEC/IEEE 42010 (see :ref:`Diving into core
+components <core-components>`):
+
+- A **viewpoint** is a set of rules for building a view: which
+  building blocks to include, how to show them, and which concern it
+  answers.
+- A **view** is the result: a picture of the architecture built
+  following those rules.
+
+In EIRA, the word "view" is also used in a second, EIRA-specific way:
+the **LOST views** (Legal, Organisational, Semantic and Technical) are
+the four parts into which all building blocks are organised. The
+Technical view is shown in two parts, application and infrastructure.
+Every building block belongs to exactly one LOST view.
+
+The **viewpoints** in EIRA cut across these parts. Each one answers one
+concern, such as security or privacy, and picks the building blocks it
+needs from all the LOST views.
+
+.. figure:: ./images/media/eira-views-and-viewpoints.svg
+   :width: 100%
+   :align: center
+   :alt: LOST views and EIRA viewpoints. Four rows stand for the Legal, Organisational, Semantic and Technical views. Three columns stand for the Privacy, Security and High Level viewpoints. Each column crosses all four rows and picks building blocks from every view.
+
+   LOST views and EIRA viewpoints (illustration: the dots do not show real building blocks)
+
+The table below sums up the differences.
+
+.. list-table::
+   :header-rows: 1
+   :stub-columns: 1
+   :widths: 28 36 36
+
+   * -
+     - LOST view
+     - EIRA viewpoint
+   * - What it organises
+     - All building blocks of one dimension
+     - The building blocks relevant to one concern
+   * - How many dimensions
+     - One (Legal, Organisational, Semantic or Technical)
+     - Usually several
+   * - Can a building block appear in more than one?
+     - No, each block belongs to one view
+     - Yes, the same block can appear in several viewpoints
+   * - Examples
+     - Legal view, Semantic view
+     - Security, Privacy, High Level and Core viewpoints
+   * - Where in this chapter
+     - :ref:`Views <lost-views>`
+     - :ref:`Viewpoints <interoperability-dimensions>` and :ref:`Core viewpoints <core-viewpoints>`

@@ -47,9 +47,9 @@ div.body {
     padding: 0;
 }
 
-/* Hide duplicated title text */
-.wy-side-nav-search>a {
-    font-size: 0;
+/* The title is given by the logo's alt text (see _templates/layout.html) */
+.wy-side-nav-search>a.eira-home {
+    display: block;
 }
 
 /* ===== Navigation ===== */
@@ -111,10 +111,12 @@ div.body {
 .wy-nav-content { border-radius:0; box-shadow:none; box-sizing:border-box; max-width:848px; margin:0; }
 .rst-content h1 { color:#011E2E; }
 .rst-content h2 { color:#011E2E; border-bottom:1px solid #dfe5ea; padding-bottom:.35rem; }
-.eira-hero { background:#011E2E; color:#e6edf2; padding:2rem 2.25rem; border-radius:10px; margin-bottom:1.75rem; }
-.eira-hero p { margin-bottom:.6rem; color:#e6edf2; }
-.eira-hero .eira-kicker p { color:#FFD617; font-weight:700; font-size:14px; }
-.eira-hero .eira-lead p { color:#fff; font-size:24px; line-height:1.35; font-weight:600; }
+/* Soft blue banner: light background, dark blue text (contrast above 7:1) */
+.eira-hero { background:#EAF2F9; color:#1E3A52; padding:2rem 2.25rem; border-radius:10px; border-left:6px solid #1F6696; margin-bottom:1.75rem; }
+.eira-hero p { margin-bottom:.6rem; color:#1E3A52; }
+.eira-hero .eira-kicker p { color:#1F6696; font-weight:700; font-size:14px; text-transform:uppercase; letter-spacing:.04em; }
+.eira-hero .eira-lead p { color:#0B2E4A; font-size:24px; line-height:1.35; font-weight:600; }
+.eira-hero .eira-applies p { color:#1E3A52; font-size:14px; margin:1rem 0 0; padding-top:.75rem; border-top:1px solid #C5D9EA; }
 .eira-tile.sd-card { border:1px solid #d5dde3; border-left:5px solid var(--c,#5b6b77); border-radius:8px; background:var(--b,#f5f7f9); height:100%; }
 .eira-tile.sd-card:hover { border-color:var(--c); transform:none; }
 .eira-tile .sd-card-title { color:#011E2E; font-size:16px; margin-bottom:.25rem!important; }

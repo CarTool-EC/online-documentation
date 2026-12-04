@@ -66,8 +66,7 @@ examples together with the explanations are good and key to understand
 the role of ABBs and their characteristics.
 
 .. figure:: ./images/media/api-enablers.png
-   :width: 3.21795in
-   :height: 1.41199in
+   :width: 100%
    :align: center
 
    API enablers

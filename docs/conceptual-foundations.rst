@@ -179,8 +179,8 @@ common vocabulary of Architecture Building Blocks, which provides
 continuity between analysis and design phases—an ABB identified as
 relevant during analysis becomes a design requirement that must be
 satisfied through appropriate SBB selection during design. The
-relationship and lifecycle is defined in the Solution Architecture
-Framework (SAF).
+relationship and lifecycle is defined in the `Solution Architecture
+Framework (SAF) <https://cartool-ec.github.io/SAF-online-documentation/>`__.
 
 .. _architecture-principles:
 
@@ -229,7 +229,7 @@ across different architectural contexts.
 
    The European Library of Architecture Principles (ELAP) is maintained
    separately from EIRA. The image above might reflect the version of
-   ELAP included in EIRA v7.0.0, which may not be the latest version.
+   ELAP included in EIRA |eira-version|, which may not be the latest version.
 
 When using EIRA or eGovERA for analysis and design use cases, architects
 should systematically consider relevant architecture principles from
@@ -247,6 +247,8 @@ By grounding architectural work in explicit, documented principles
 referenced from ELAP, public administrations ensure that their digital
 public services embody the values and approaches that enable effective
 interoperability across the European public administration landscape.
+
+.. _core-components:
 
 Diving into core components (ABBs, SBBs, views, and viewpoints). 
 -----------------------------------------------------------------
@@ -281,7 +283,7 @@ subsequent sections.
 
 As already mentioned, the other key aspects and concepts are views and
 viewpoints. These concepts are further discussed and described :doc:`later in
-the document <reference-architecture-views-viewpoints>`. However, find below a high-level overview of both
+the documentation <reference-architecture-views-viewpoints>`. However, find below a high-level overview of both
 concepts:
 
 - **Views:** In alignment with both TOGAF and ArchiMate, views provide
@@ -330,8 +332,7 @@ supports tooling development for EIRA validation, analysis, and
 application.
 
 .. figure:: ./images/media/eira-ontology-view.png
-   :width: 8.21795in
-   :height: 5.41199in
+   :width: 100%
    :align: center
 
    EIRA Ontology View
@@ -426,8 +427,7 @@ would fundamentally compromise interoperability regardless of how well
 other architectural aspects are addressed.
 
 .. figure:: ./images/media/key-interoperability-enablers.png
-   :width: 8.21795in
-   :height: 5.41199in
+   :width: 100%
    :align: center
 
    Key Interoperability Enablers
@@ -540,8 +540,7 @@ exclusively addresses digital capabilities while PAAF encompasses the
 entire spectrum of service delivery.
 
 .. figure:: ./images/media/paaf-eira-alignment.png
-   :width: 8.21795in
-   :height: 8.41199in
+   :width: 100%
    :align: center
 
    Alignment between PAAF and EIRA

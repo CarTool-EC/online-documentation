@@ -5,9 +5,15 @@ project = 'Reference Architecture Specification: EIRA & eGovERA'
 copyright = '2026, European Commission, DIGIT'
 html_show_sphinx = False
 author = 'Interoperability Architecture Solutions Action'
+# Release of this specification (the text)
 release = '1.0.0'
-# Shown below the search box in the sidebar (see _templates/layout.html)
+# Version of the EIRA and eGovERA models that this specification applies to.
+# Shown below the search box in the sidebar (see _templates/layout.html) and
+# in the text through |eira-version|. Change it here only.
 version = '7.0.0'
+rst_epilog = f"""
+.. |eira-version| replace:: v{version}
+"""
 
 # -- General configuration ---------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#general-configuration
@@ -35,6 +41,8 @@ root_doc = 'index'
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#options-for-html-output
 
 html_theme = 'sphinx_rtd_theme'
+# Browser tab title: say which release of the specification this is
+html_title = f'{project} – release {release}'
 html_logo = 'images/media/logo.png'
 html_static_path = ['_static']
 html_css_files = ['custom.css']

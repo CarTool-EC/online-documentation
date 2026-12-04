@@ -12,10 +12,10 @@ Appendices
 Glossary of ABBs
 ----------------
 
-EIRA v7.0.0 — Architecture Building Blocks
+EIRA |eira-version| — Architecture Building Blocks
 --------------------------------------------------
 
-This page lists all Architecture Building Blocks (ABBs) defined in EIRA v7.0.0,
+This page lists all Architecture Building Blocks (ABBs) defined in EIRA |eira-version|,
 organised by view following the LOST interoperability layers.
 
 .. dropdown:: Legal View
