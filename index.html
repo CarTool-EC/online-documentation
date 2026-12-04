@@ -6,11 +6,11 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>EIRA &amp; eGovERA Specification &mdash; Reference Architecture Specification: EIRA &amp; eGovERA 1.0.0 documentation</title>
+  <title>EIRA &amp; eGovERA Specification &mdash; Reference Architecture Specification: EIRA &amp; eGovERA – release 1.0.0</title>
       <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
-      <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
-      <link rel="stylesheet" type="text/css" href="_static/custom.css?v=b55727a9" />
+      <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
+      <link rel="stylesheet" type="text/css" href="_static/custom.css?v=89e2af79" />
 
   
       <script src="_static/jquery.js?v=5d32c60e"></script>
@@ -18,7 +18,7 @@
       <script src="_static/documentation_options.js?v=8d563738"></script>
       <script src="_static/doctools.js?v=fd6eb6e6"></script>
       <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
-      <script src="_static/design-tabs.js?v=f930bc37"></script>
+      <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
     <script src="_static/js/theme.js"></script>
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
@@ -29,14 +29,10 @@
   <div class="wy-grid-for-nav">
     <nav data-toggle="wy-nav-shift" class="wy-nav-side">
       <div class="wy-side-scroll">
-        <div class="wy-side-nav-search"  style="background: #2980B9" >
-
-          
-          
-          <a href="#" class="icon icon-home">
-            Reference Architecture Specification: EIRA & eGovERA
-              <img src="_static/logo.png" class="logo" alt="Logo"/>
-          </a>
+        <div class="wy-side-nav-search"  style="background: #1F6696" >
+  <a href="#" class="eira-home">
+    <img src="_static/logo.png" class="logo" alt="Reference Architecture Specification: EIRA &amp; eGovERA – home"/>
+  </a>
 <div role="search">
   <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
     <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
@@ -44,23 +40,17 @@
     <input type="hidden" name="area" value="default" />
   </form>
 </div>
+  <div class="sidebar-version">EIRA &amp; eGovERA v7.0.0</div>
         </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
-              <p class="caption" role="heading"><span class="caption-text">Getting Started</span></p>
-<ul>
+              <ul>
 <li class="toctree-l1"><a class="reference internal" href="introduction.html">1. Introduction</a></li>
 <li class="toctree-l1"><a class="reference internal" href="conceptual-foundations.html">2. Conceptual Foundations</a></li>
-</ul>
-<p class="caption" role="heading"><span class="caption-text">Architecture &amp; Design</span></p>
-<ul>
-<li class="toctree-l1"><a class="reference internal" href="architecture-building-blocks-abbs.html">1. Architecture Building Blocks (ABBs)</a></li>
-<li class="toctree-l1"><a class="reference internal" href="reference-architecture-views-viewpoints.html">2. Reference Architecture Views &amp; Viewpoints</a></li>
-<li class="toctree-l1"><a class="reference internal" href="architecture-patterns-case-studies.html">3. Architecture Patterns &amp; Case Studies</a></li>
-<li class="toctree-l1"><a class="reference internal" href="solution-building-blocks-sbbs.html">4. Solution Building Blocks (SBBs)</a></li>
-</ul>
-<p class="caption" role="heading"><span class="caption-text">Implementation &amp; Governance</span></p>
-<ul>
-<li class="toctree-l1"><a class="reference internal" href="governance-lifecycle.html">1. Governance &amp; Lifecycle</a></li>
-<li class="toctree-l1"><a class="reference internal" href="validation-conformance-compliance-testing.html">2. Validation, Conformance &amp; Compliance Testing</a></li>
+<li class="toctree-l1"><a class="reference internal" href="architecture-building-blocks-abbs.html">3. Architecture Building Blocks (ABBs)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference-architecture-views-viewpoints.html">4. Reference Architecture Views &amp; Viewpoints</a></li>
+<li class="toctree-l1"><a class="reference internal" href="architecture-patterns-case-studies.html">5. Architecture Patterns &amp; Case Studies</a></li>
+<li class="toctree-l1"><a class="reference internal" href="solution-building-blocks-sbbs.html">6. Solution Building Blocks (SBBs)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="governance-lifecycle.html">7. Governance &amp; Lifecycle</a></li>
+<li class="toctree-l1"><a class="reference internal" href="validation-conformance-compliance-testing.html">8. Validation, Conformance &amp; Compliance Testing</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Additional Resources</span></p>
 <ul>
@@ -71,7 +61,7 @@
       </div>
     </nav>
 
-    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu"  style="background: #2980B9" >
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu"  style="background: #1F6696" >
           <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
           <a href="#">Reference Architecture Specification: EIRA & eGovERA</a>
       </nav>
@@ -93,86 +83,124 @@
              
   <section id="eira-egovera-specification">
 <h1>EIRA &amp; eGovERA Specification<a class="headerlink" href="#eira-egovera-specification" title="Link to this heading"></a></h1>
-<p>Welcome to the comprehensive documentation for the European Interoperability Reference Architecture (EIRA)
-and the eGovernment European Reference Architecture (eGovERA). This documentation provides detailed guidance
-on designing and implementing interoperable digital public services across the European public sector.</p>
-<p><strong>Quick Navigation:</strong></p>
-<div class="toctree-wrapper compound">
-<p class="caption" role="heading"><span class="caption-text">Getting Started</span></p>
-<ul>
-<li class="toctree-l1"><a class="reference internal" href="introduction.html">1. Introduction</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="introduction.html#purpose-of-this-specification">1.1. Purpose of this Specification</a></li>
-<li class="toctree-l2"><a class="reference internal" href="introduction.html#scope">1.2. Scope</a></li>
-<li class="toctree-l2"><a class="reference internal" href="introduction.html#target-audience">1.3. Target Audience</a></li>
-<li class="toctree-l2"><a class="reference internal" href="introduction.html#relationship-to-other-frameworks-and-standards">1.4. Relationship to Other Frameworks and Standards</a></li>
-<li class="toctree-l2"><a class="reference internal" href="introduction.html#document-conventions-and-terminology">1.5. Document Conventions and Terminology</a></li>
-</ul>
-</li>
-<li class="toctree-l1"><a class="reference internal" href="conceptual-foundations.html">2. Conceptual Foundations</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="conceptual-foundations.html#the-european-interoperability-reference-architecture-eira">2.1. The European Interoperability Reference Architecture, EIRA©</a></li>
-<li class="toctree-l2"><a class="reference internal" href="conceptual-foundations.html#the-egovernment-european-reference-architecture-egovera">2.2. The eGovernment European Reference Architecture, eGovERA©</a></li>
-<li class="toctree-l2"><a class="reference internal" href="conceptual-foundations.html#purposes-of-eira-and-egovera">2.3. Purposes of EIRA and eGovERA</a></li>
-<li class="toctree-l2"><a class="reference internal" href="conceptual-foundations.html#unit-of-analysis">2.4. Unit of analysis</a></li>
-<li class="toctree-l2"><a class="reference internal" href="conceptual-foundations.html#use-cases-for-the-reference-architectures">2.5. Use cases for the Reference Architectures</a></li>
-<li class="toctree-l2"><a class="reference internal" href="conceptual-foundations.html#the-role-of-architecture-principles">2.6. The role of Architecture Principles</a></li>
-<li class="toctree-l2"><a class="reference internal" href="conceptual-foundations.html#diving-into-core-components-abbs-sbbs-views-and-viewpoints">2.7. Diving into core components (ABBs, SBBs, views, and viewpoints).</a></li>
-<li class="toctree-l2"><a class="reference internal" href="conceptual-foundations.html#the-eira-ontology">2.8. The (EIRA) Ontology</a></li>
-<li class="toctree-l2"><a class="reference internal" href="conceptual-foundations.html#key-interoperability-enablers-viewpoint">2.9. Key Interoperability Enablers (viewpoint)</a></li>
-<li class="toctree-l2"><a class="reference internal" href="conceptual-foundations.html#the-ra-and-related-standards-and-specifications-archimate-paaf">2.10. The RA and related standards and specifications (ArchiMate©, PAAF)</a></li>
-</ul>
-</li>
-</ul>
+<div class="eira-hero docutils container">
+<div class="eira-kicker docutils container">
+<p>Reference Architecture Specification</p>
+</div>
+<div class="eira-lead docutils container">
+<p>Welcome to the specification of the European Interoperability Reference Architecture (EIRA) and the eGovernment European Reference Architecture (eGovERA).</p>
+</div>
+<p>This specification documents the European Interoperability Reference
+Architecture, eGovERA included: its views, building blocks, architecture
+patterns and modelling conventions.</p>
+<div class="eira-applies docutils container">
+<p>Specification release 1.0.0 · Applies to EIRA v7.0.0 and eGovERA v7.0.0</p>
+</div>
+</div>
+<p class="eira-group group-start rubric">Getting started</p>
+<div class="sd-container-fluid sd-sphinx-override sd-mb-4 eira-tiles docutils">
+<div class="sd-row sd-row-cols-1 sd-row-cols-xs-1 sd-row-cols-sm-1 sd-row-cols-md-2 sd-row-cols-lg-2 sd-g-2 sd-g-xs-2 sd-g-sm-2 sd-g-md-2 sd-g-lg-2 docutils">
+<div class="sd-col sd-d-flex-row docutils">
+<div class="sd-card sd-sphinx-override sd-w-100 sd-shadow-none sd-card-hover eira-tile tile-start docutils">
+<div class="sd-card-body docutils">
+<div class="sd-card-title sd-font-weight-bold docutils">
+<span class="tile-no">1</span> Introduction</div>
+<p class="sd-card-text">Purpose of this Specification · Scope · Target Audience</p>
+</div>
+<a class="sd-stretched-link sd-hide-link-text reference internal" href="introduction.html"><span class="doc">Introduction</span></a></div>
+</div>
+<div class="sd-col sd-d-flex-row docutils">
+<div class="sd-card sd-sphinx-override sd-w-100 sd-shadow-none sd-card-hover eira-tile tile-start docutils">
+<div class="sd-card-body docutils">
+<div class="sd-card-title sd-font-weight-bold docutils">
+<span class="tile-no">2</span> Conceptual Foundations</div>
+<p class="sd-card-text">Use cases for the Reference Architectures · Unit of analysis</p>
+</div>
+<a class="sd-stretched-link sd-hide-link-text reference internal" href="conceptual-foundations.html"><span class="doc">Conceptual Foundations</span></a></div>
+</div>
+</div>
+</div>
+<p class="eira-group group-design rubric">Architecture &amp; design</p>
+<div class="sd-container-fluid sd-sphinx-override sd-mb-4 eira-tiles docutils">
+<div class="sd-row sd-row-cols-1 sd-row-cols-xs-1 sd-row-cols-sm-1 sd-row-cols-md-2 sd-row-cols-lg-2 sd-g-2 sd-g-xs-2 sd-g-sm-2 sd-g-md-2 sd-g-lg-2 docutils">
+<div class="sd-col sd-d-flex-row docutils">
+<div class="sd-card sd-sphinx-override sd-w-100 sd-shadow-none sd-card-hover eira-tile tile-design docutils">
+<div class="sd-card-body docutils">
+<div class="sd-card-title sd-font-weight-bold docutils">
+<span class="tile-no">3</span> Architecture Building Blocks</div>
+<p class="sd-card-text">Definition and role of Architecture Building Blocks</p>
+</div>
+<a class="sd-stretched-link sd-hide-link-text reference internal" href="architecture-building-blocks-abbs.html"><span class="doc">Architecture Building Blocks (ABBs)</span></a></div>
+</div>
+<div class="sd-col sd-d-flex-row docutils">
+<div class="sd-card sd-sphinx-override sd-w-100 sd-shadow-none sd-card-hover eira-tile tile-design docutils">
+<div class="sd-card-body docutils">
+<div class="sd-card-title sd-font-weight-bold docutils">
+<span class="tile-no">4</span> Views &amp; Viewpoints</div>
+<p class="sd-card-text">Views · Viewpoints</p>
+</div>
+<a class="sd-stretched-link sd-hide-link-text reference internal" href="reference-architecture-views-viewpoints.html"><span class="doc">Reference Architecture Views &amp; Viewpoints</span></a></div>
+</div>
+<div class="sd-col sd-d-flex-row docutils">
+<div class="sd-card sd-sphinx-override sd-w-100 sd-shadow-none sd-card-hover eira-tile tile-design docutils">
+<div class="sd-card-body docutils">
+<div class="sd-card-title sd-font-weight-bold docutils">
+<span class="tile-no">5</span> Patterns &amp; Case Studies</div>
+<p class="sd-card-text">Architecture patterns · Case studies</p>
+</div>
+<a class="sd-stretched-link sd-hide-link-text reference internal" href="architecture-patterns-case-studies.html"><span class="doc">Architecture Patterns &amp; Case Studies</span></a></div>
+</div>
+<div class="sd-col sd-d-flex-row docutils">
+<div class="sd-card sd-sphinx-override sd-w-100 sd-shadow-none sd-card-hover eira-tile tile-design docutils">
+<div class="sd-card-body docutils">
+<div class="sd-card-title sd-font-weight-bold docutils">
+<span class="tile-no">6</span> Solution Building Blocks</div>
+<p class="sd-card-text">SBBs as COTS, OSS or complete solutions</p>
+</div>
+<a class="sd-stretched-link sd-hide-link-text reference internal" href="solution-building-blocks-sbbs.html"><span class="doc">Solution Building Blocks (SBBs)</span></a></div>
+</div>
+</div>
+</div>
+<p class="eira-group group-gov rubric">Implementation &amp; governance</p>
+<div class="sd-container-fluid sd-sphinx-override sd-mb-4 eira-tiles docutils">
+<div class="sd-row sd-row-cols-1 sd-row-cols-xs-1 sd-row-cols-sm-1 sd-row-cols-md-2 sd-row-cols-lg-2 sd-g-2 sd-g-xs-2 sd-g-sm-2 sd-g-md-2 sd-g-lg-2 docutils">
+<div class="sd-col sd-d-flex-row docutils">
+<div class="sd-card sd-sphinx-override sd-w-100 sd-shadow-none sd-card-hover eira-tile tile-gov docutils">
+<div class="sd-card-body docutils">
+<div class="sd-card-title sd-font-weight-bold docutils">
+<span class="tile-no">7</span> Governance &amp; Lifecycle</div>
+<p class="sd-card-text">Semantic versioning Scheme · Community feedback mechanisms</p>
+</div>
+<a class="sd-stretched-link sd-hide-link-text reference internal" href="governance-lifecycle.html"><span class="doc">Governance &amp; Lifecycle</span></a></div>
+</div>
+<div class="sd-col sd-d-flex-row docutils">
+<div class="sd-card sd-sphinx-override sd-w-100 sd-shadow-none sd-card-hover eira-tile tile-gov docutils">
+<div class="sd-card-body docutils">
+<div class="sd-card-title sd-font-weight-bold docutils">
+<span class="tile-no">8</span> Validation &amp; Conformance</div>
+<p class="sd-card-text">Conformance Levels · Compliance Profiles</p>
+</div>
+<a class="sd-stretched-link sd-hide-link-text reference internal" href="validation-conformance-compliance-testing.html"><span class="doc">Validation, Conformance &amp; Compliance Testing</span></a></div>
+</div>
+</div>
+</div>
+<p class="eira-group group-ref rubric">Additional resources</p>
+<div class="sd-container-fluid sd-sphinx-override sd-mb-4 eira-tiles docutils">
+<div class="sd-row sd-row-cols-1 sd-row-cols-xs-1 sd-row-cols-sm-1 sd-row-cols-md-2 sd-row-cols-lg-2 sd-g-2 sd-g-xs-2 sd-g-sm-2 sd-g-md-2 sd-g-lg-2 docutils">
+<div class="sd-col sd-d-flex-row docutils">
+<div class="sd-card sd-sphinx-override sd-w-100 sd-shadow-none sd-card-hover eira-tile tile-ref docutils">
+<div class="sd-card-body docutils">
+<div class="sd-card-title sd-font-weight-bold docutils">
+<span class="tile-no">A</span> Appendices</div>
+<p class="sd-card-text">Glossary of ABBs · Abbreviations list · Normative References</p>
+</div>
+<a class="sd-stretched-link sd-hide-link-text reference internal" href="appendices.html"><span class="doc">Appendices</span></a></div>
+</div>
+</div>
 </div>
 <div class="toctree-wrapper compound">
-<p class="caption" role="heading"><span class="caption-text">Architecture &amp; Design</span></p>
-<ul>
-<li class="toctree-l1"><a class="reference internal" href="architecture-building-blocks-abbs.html">1. Architecture Building Blocks (ABBs)</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="architecture-building-blocks-abbs.html#definition-and-role-of-architecture-building-blocks">1.1. Definition and role of Architecture Building Blocks</a></li>
-<li class="toctree-l2"><a class="reference internal" href="architecture-building-blocks-abbs.html#relationships-and-dependencies-between-architecture-building-blocks">1.2. Relationships and Dependencies Between Architecture Building Blocks</a></li>
-</ul>
-</li>
-<li class="toctree-l1"><a class="reference internal" href="reference-architecture-views-viewpoints.html">2. Reference Architecture Views &amp; Viewpoints</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="reference-architecture-views-viewpoints.html#views">2.1. Views</a></li>
-<li class="toctree-l2"><a class="reference internal" href="reference-architecture-views-viewpoints.html#viewpoints">2.2. Viewpoints</a></li>
-<li class="toctree-l2"><a class="reference internal" href="reference-architecture-views-viewpoints.html#views-and-viewpoints-differences-and-purposes">2.3. Views and viewpoints, differences and purposes</a></li>
-</ul>
-</li>
-<li class="toctree-l1"><a class="reference internal" href="architecture-patterns-case-studies.html">3. Architecture Patterns &amp; Case Studies</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="architecture-patterns-case-studies.html#architecture-patterns">3.1. Architecture patterns</a></li>
-<li class="toctree-l2"><a class="reference internal" href="architecture-patterns-case-studies.html#the-domain-specific-reference-architectures-health-customs-and-tax">3.2. The Domain Specific Reference Architectures: Health, Customs, and Tax</a></li>
-<li class="toctree-l2"><a class="reference internal" href="architecture-patterns-case-studies.html#case-studies-the-reference-architectures-in-use">3.3. Case studies, the Reference Architectures in use</a></li>
-</ul>
-</li>
-<li class="toctree-l1"><a class="reference internal" href="solution-building-blocks-sbbs.html">4. Solution Building Blocks (SBBs)</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="solution-building-blocks-sbbs.html#what-are-solution-building-block-in-the-eira">4.1. What are Solution Building Block in the EIRA</a></li>
-<li class="toctree-l2"><a class="reference internal" href="solution-building-blocks-sbbs.html#sbbs-and-standards-or-specifications">4.2. SBBs and standards or specifications</a></li>
-<li class="toctree-l2"><a class="reference internal" href="solution-building-blocks-sbbs.html#sbbs-as-cots-oss-or-complete-solutions">4.3. SBBs as COTS, OSS or complete solutions</a></li>
-</ul>
-</li>
-</ul>
 </div>
 <div class="toctree-wrapper compound">
-<p class="caption" role="heading"><span class="caption-text">Implementation &amp; Governance</span></p>
-<ul>
-<li class="toctree-l1"><a class="reference internal" href="governance-lifecycle.html">1. Governance &amp; Lifecycle</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="governance-lifecycle.html#maintenance-and-evolution-of-the-reference-architecture">1.1. Maintenance and evolution of the Reference Architecture</a></li>
-<li class="toctree-l2"><a class="reference internal" href="governance-lifecycle.html#maintaining-and-evolving-the-reference-architecture-specification">1.2. Maintaining and evolving the Reference Architecture Specification</a></li>
-<li class="toctree-l2"><a class="reference internal" href="governance-lifecycle.html#community-feedback-mechanisms">1.3. Community feedback mechanisms</a></li>
-</ul>
-</li>
-<li class="toctree-l1"><a class="reference internal" href="validation-conformance-compliance-testing.html">2. Validation, Conformance &amp; Compliance Testing</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="validation-conformance-compliance-testing.html#distinguishing-validation-conformance-and-compliance-testing">2.1. Distinguishing Validation, Conformance and Compliance Testing</a></li>
-<li class="toctree-l2"><a class="reference internal" href="validation-conformance-compliance-testing.html#conformance-levels">2.2. Conformance Levels</a></li>
-<li class="toctree-l2"><a class="reference internal" href="validation-conformance-compliance-testing.html#compliance-profiles">2.3. Compliance Profiles</a></li>
-</ul>
-</li>
-</ul>
-</div>
-<div class="toctree-wrapper compound">
-<p class="caption" role="heading"><span class="caption-text">Additional Resources</span></p>
-<ul>
-<li class="toctree-l1"><a class="reference internal" href="appendices.html">Appendices</a></li>
-</ul>
 </div>
 </section>
 
@@ -186,7 +214,7 @@ on designing and implementing interoperable digital public services across the E
   <hr/>
 
   <div role="contentinfo">
-    <p>&#169; Copyright © Copyright 2026, European Commission, DIGIT.</p>
+    <p>&#169; Copyright 2026, European Commission, DIGIT.</p>
   </div>
 
    
@@ -200,7 +228,9 @@ on designing and implementing interoperable digital public services across the E
       jQuery(function () {
           SphinxRtdTheme.Navigation.enable(true);
       });
-  </script> 
+  </script>
+   
+  <a class="eira-top" href="#" aria-label="Back to top" title="Back to top">&#8593;</a>
 
 </body>
 </html>

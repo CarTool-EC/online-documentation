@@ -6,11 +6,11 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>3. Architecture Patterns &amp; Case Studies &mdash; Reference Architecture Specification: EIRA &amp; eGovERA 1.0.0 documentation</title>
+  <title>5. Architecture Patterns &amp; Case Studies &mdash; Reference Architecture Specification: EIRA &amp; eGovERA – release 1.0.0</title>
       <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
-      <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
-      <link rel="stylesheet" type="text/css" href="_static/custom.css?v=b55727a9" />
+      <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
+      <link rel="stylesheet" type="text/css" href="_static/custom.css?v=89e2af79" />
 
   
       <script src="_static/jquery.js?v=5d32c60e"></script>
@@ -18,26 +18,22 @@
       <script src="_static/documentation_options.js?v=8d563738"></script>
       <script src="_static/doctools.js?v=fd6eb6e6"></script>
       <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
-      <script src="_static/design-tabs.js?v=f930bc37"></script>
+      <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
     <script src="_static/js/theme.js"></script>
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
-    <link rel="next" title="4. Solution Building Blocks (SBBs)" href="solution-building-blocks-sbbs.html" />
-    <link rel="prev" title="2. Reference Architecture Views &amp; Viewpoints" href="reference-architecture-views-viewpoints.html" /> 
+    <link rel="next" title="6. Solution Building Blocks (SBBs)" href="solution-building-blocks-sbbs.html" />
+    <link rel="prev" title="4. Reference Architecture Views &amp; Viewpoints" href="reference-architecture-views-viewpoints.html" /> 
 </head>
 
 <body class="wy-body-for-nav"> 
   <div class="wy-grid-for-nav">
     <nav data-toggle="wy-nav-shift" class="wy-nav-side">
       <div class="wy-side-scroll">
-        <div class="wy-side-nav-search"  style="background: #2980B9" >
-
-          
-          
-          <a href="index.html" class="icon icon-home">
-            Reference Architecture Specification: EIRA & eGovERA
-              <img src="_static/logo.png" class="logo" alt="Logo"/>
-          </a>
+        <div class="wy-side-nav-search"  style="background: #1F6696" >
+  <a href="index.html" class="eira-home">
+    <img src="_static/logo.png" class="logo" alt="Reference Architecture Specification: EIRA &amp; eGovERA – home"/>
+  </a>
 <div role="search">
   <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
     <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
@@ -45,39 +41,33 @@
     <input type="hidden" name="area" value="default" />
   </form>
 </div>
+  <div class="sidebar-version">EIRA &amp; eGovERA v7.0.0</div>
         </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
-              <p class="caption" role="heading"><span class="caption-text">Getting Started</span></p>
-<ul>
+              <ul class="current">
 <li class="toctree-l1"><a class="reference internal" href="introduction.html">1. Introduction</a></li>
 <li class="toctree-l1"><a class="reference internal" href="conceptual-foundations.html">2. Conceptual Foundations</a></li>
-</ul>
-<p class="caption" role="heading"><span class="caption-text">Architecture &amp; Design</span></p>
-<ul class="current">
-<li class="toctree-l1"><a class="reference internal" href="architecture-building-blocks-abbs.html">1. Architecture Building Blocks (ABBs)</a></li>
-<li class="toctree-l1"><a class="reference internal" href="reference-architecture-views-viewpoints.html">2. Reference Architecture Views &amp; Viewpoints</a></li>
-<li class="toctree-l1 current"><a class="current reference internal" href="#">3. Architecture Patterns &amp; Case Studies</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="#architecture-patterns">3.1. Architecture patterns</a></li>
-<li class="toctree-l2"><a class="reference internal" href="#the-domain-specific-reference-architectures-health-customs-and-tax">3.2. The Domain Specific Reference Architectures: Health, Customs, and Tax</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="#egovera-health-reference-architecture">3.2.1. eGovERA Health Reference Architecture</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#egovera-customs-reference-architecture">3.2.2. eGovERA Customs Reference Architecture</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#egovera-tax-reference-architecture">3.2.3. eGovERA Tax Reference Architecture</a></li>
+<li class="toctree-l1"><a class="reference internal" href="architecture-building-blocks-abbs.html">3. Architecture Building Blocks (ABBs)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference-architecture-views-viewpoints.html">4. Reference Architecture Views &amp; Viewpoints</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">5. Architecture Patterns &amp; Case Studies</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#architecture-patterns">5.1. Architecture patterns</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#the-domain-specific-reference-architectures-health-customs-and-tax">5.2. The Domain Specific Reference Architectures: Health, Customs, and Tax</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#egovera-health-reference-architecture">5.2.1. eGovERA Health Reference Architecture</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#egovera-customs-reference-architecture">5.2.2. eGovERA Customs Reference Architecture</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#egovera-tax-reference-architecture">5.2.3. eGovERA Tax Reference Architecture</a></li>
 </ul>
 </li>
-<li class="toctree-l2"><a class="reference internal" href="#case-studies-the-reference-architectures-in-use">3.3. Case studies, the Reference Architectures in use</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="#egovera-success-story-on-a-data-space-and-linked-data-in-flanders">3.3.1. eGovERA© success story on a Data Space and Linked Data in Flanders</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#egovera-success-on-a-data-space-with-the-council-of-madrid">3.3.2. eGovERA success on a Data Space with the Council of Madrid</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#egovera-success-on-vida-e-invoicing-requirements-with-dg-taxud">3.3.3. eGovERA success on ViDA e invoicing requirements with DG TAXUD</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#first-public-procurement-use-case-for-eira-and-itb-with-cacsa">3.3.4. First public procurement use case for EIRA and ITB with CACSA</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#case-studies-the-reference-architectures-in-use">5.3. Case studies, the Reference Architectures in use</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#egovera-success-story-on-a-data-space-and-linked-data-in-flanders">5.3.1. eGovERA© success story on a Data Space and Linked Data in Flanders</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#egovera-success-on-a-data-space-with-the-council-of-madrid">5.3.2. eGovERA success on a Data Space with the Council of Madrid</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#egovera-success-on-vida-e-invoicing-requirements-with-dg-taxud">5.3.3. eGovERA success on ViDA e invoicing requirements with DG TAXUD</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#first-public-procurement-use-case-for-eira-and-itb-with-cacsa">5.3.4. First public procurement use case for EIRA and ITB with CACSA</a></li>
 </ul>
 </li>
 </ul>
 </li>
-<li class="toctree-l1"><a class="reference internal" href="solution-building-blocks-sbbs.html">4. Solution Building Blocks (SBBs)</a></li>
-</ul>
-<p class="caption" role="heading"><span class="caption-text">Implementation &amp; Governance</span></p>
-<ul>
-<li class="toctree-l1"><a class="reference internal" href="governance-lifecycle.html">1. Governance &amp; Lifecycle</a></li>
-<li class="toctree-l1"><a class="reference internal" href="validation-conformance-compliance-testing.html">2. Validation, Conformance &amp; Compliance Testing</a></li>
+<li class="toctree-l1"><a class="reference internal" href="solution-building-blocks-sbbs.html">6. Solution Building Blocks (SBBs)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="governance-lifecycle.html">7. Governance &amp; Lifecycle</a></li>
+<li class="toctree-l1"><a class="reference internal" href="validation-conformance-compliance-testing.html">8. Validation, Conformance &amp; Compliance Testing</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Additional Resources</span></p>
 <ul>
@@ -88,7 +78,7 @@
       </div>
     </nav>
 
-    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu"  style="background: #2980B9" >
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu"  style="background: #1F6696" >
           <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
           <a href="index.html">Reference Architecture Specification: EIRA & eGovERA</a>
       </nav>
@@ -98,7 +88,7 @@
           <div role="navigation" aria-label="Page navigation">
   <ul class="wy-breadcrumbs">
       <li><a href="index.html" class="icon icon-home" aria-label="Home"></a></li>
-      <li class="breadcrumb-item active"><span class="section-number">3. </span>Architecture Patterns &amp; Case Studies</li>
+      <li class="breadcrumb-item active"><span class="section-number">5. </span>Architecture Patterns &amp; Case Studies</li>
       <li class="wy-breadcrumbs-aside">
             <a href="_sources/architecture-patterns-case-studies.rst.txt" rel="nofollow"> View page source</a>
       </li>
@@ -109,7 +99,15 @@
            <div itemprop="articleBody">
              
   <section id="architecture-patterns-case-studies">
-<h1><span class="section-number">3. </span>Architecture Patterns &amp; Case Studies<a class="headerlink" href="#architecture-patterns-case-studies" title="Link to this heading"></a></h1>
+<h1><span class="section-number">5. </span>Architecture Patterns &amp; Case Studies<a class="headerlink" href="#architecture-patterns-case-studies" title="Link to this heading"></a></h1>
+<nav class="contents eira-toc local" id="on-this-page">
+<p class="topic-title">On this page</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#architecture-patterns" id="id4">Architecture patterns</a></p></li>
+<li><p><a class="reference internal" href="#the-domain-specific-reference-architectures-health-customs-and-tax" id="id5">The Domain Specific Reference Architectures: Health, Customs, and Tax</a></p></li>
+<li><p><a class="reference internal" href="#case-studies-the-reference-architectures-in-use" id="id6">Case studies, the Reference Architectures in use</a></p></li>
+</ul>
+</nav>
 <p>This section complements the structural description of the European
 Interoperability Reference Architecture (EIRA) by illustrating how its
 architectural concepts are applied in practice. It introduces a set of
@@ -120,13 +118,13 @@ interoperability challenges can be addressed through reusable
 architectural approaches; and second, to show how EIRA and its extension
 through eGovERA support the consistent realisation of these approaches
 across policy domains and levels of government.</p>
-<p>By linking abstract Architecture Building Blocks (ABBs) and Enablers to
-Solution Building Blocks (SBBs) and operational solutions, this section
+<p>By linking abstract <a class="reference internal" href="architecture-building-blocks-abbs.html"><span class="doc">Architecture Building Blocks (ABBs)</span></a> and Enablers to
+<a class="reference internal" href="solution-building-blocks-sbbs.html"><span class="doc">Solution Building Blocks (SBBs)</span></a> and operational solutions, this section
 supports the understanding of practitioners in translating architectural
 guidance into implementable designs while fostering reuse, alignment,
 and interoperability by design.</p>
 <section id="architecture-patterns">
-<h2><span class="section-number">3.1. </span>Architecture patterns<a class="headerlink" href="#architecture-patterns" title="Link to this heading"></a></h2>
+<h2><span class="section-number">5.1. </span>Architecture patterns<a class="headerlink" href="#architecture-patterns" title="Link to this heading"></a></h2>
 <p>Interoperability patterns describe recurrent architectural solutions to
 common interoperability needs observed across public sector systems.
 Rather than prescribing specific technologies, these patterns define
@@ -134,7 +132,7 @@ stable combinations of responsibilities, interactions, and constraints
 that can be realised through different implementations.</p>
 <p>Following, some cases that EIRA and eGovERA cover, <strong>these are not the
 only patterns</strong>, but rather, <strong>examples</strong>:</p>
-<ul class="simple">
+<ul>
 <li><p><strong>Federated Identity and Access Management</strong>. This pattern addresses
 cross-organisational and cross-border authentication and
 authorisation. In EIRA, it relies on identity, trust, and access
@@ -142,22 +140,46 @@ control Enablers, including identity management, authentication,
 authorisation, and trust frameworks. eGovERA documents concrete
 realisations of this pattern through reusable solutions enabling
 federated identity, single sign-on, and attribute exchange across
-administrations.</p></li>
+administrations.</p>
+<figure class="align-center" id="id1">
+<a class="reference internal image-reference" href="_images/egovera-identification-access-enablers.png"><img alt="eGovERA Identification and Access Enablers. Building blocks such as Authentication, Identity Management, Authorization and Access Management, with the solutions that realise them, such as OpenID Connect, eIDAS-Node, EU Login and OAuth 2.0." src="_images/egovera-identification-access-enablers.png" style="width: 100%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figure 22 </span><span class="caption-text">Identification and Access Enablers (eGovERA)</span><a class="headerlink" href="#id1" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+</li>
 <li><p><strong>Cross-Domain Data Exchange.</strong> This pattern supports the controlled
 exchange of data between heterogeneous systems and organisations (e.g.
-European Commission institutions and systems, Members States, etc). It
+European Commission institutions and systems, Member States, etc). It
 builds on Enablers related to interoperability interfaces, messaging,
 data transformation, and governance. eGovERA solutions realising this
 pattern include data exchange infrastructures, interoperability
 platforms, and common service layers facilitating secure and
-standard-based data sharing.</p></li>
+standard-based data sharing.</p>
+<figure class="align-center" id="id2">
+<a class="reference internal image-reference" href="_images/egovera-data-exchange-enablers.png"><img alt="eGovERA Data Exchange Enablers. The Data Exchange building block is realised by eDelivery and Domibus and realises the Data Exchange business service. Messaging solutions are shown separately." src="_images/egovera-data-exchange-enablers.png" style="width: 100%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figure 23 </span><span class="caption-text">Data Exchange Enablers (eGovERA)</span><a class="headerlink" href="#id2" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+</li>
 <li><p><strong>Data Spaces and Data Sharing Ecosystems.</strong> Data space patterns
 address multi-stakeholder data sharing scenarios based on common
 governance, semantic alignment, and technical interoperability. EIRA
 captures these through Enablers related to data governance, metadata
 management, semantic assets, and trust services. eGovERA documents
 operational data space solutions that realise these Enablers in
-specific policy contexts.</p></li>
+specific policy contexts.</p>
+<figure class="align-center" id="id3">
+<a class="reference internal image-reference" href="_images/eira-dataspaces-enablers-viewpoint.png"><img alt="EIRA Dataspaces Enablers viewpoint. A Data Space with its connectors in the centre, linked to groups for registry, catalogue, contract negotiation, monitoring, identity, trust, vocabulary, integration and analytics." src="_images/eira-dataspaces-enablers-viewpoint.png" style="width: 100%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figure 24 </span><span class="caption-text">Dataspaces Enablers viewpoint (EIRA)</span><a class="headerlink" href="#id3" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+</li>
 </ul>
 <p>As already mentioned, these are a few examples that the reference
 architectures are covering, but a wider range is covered within the
@@ -166,7 +188,7 @@ architectural intent to deployable solutions while maintaining
 technology neutrality.</p>
 </section>
 <section id="the-domain-specific-reference-architectures-health-customs-and-tax">
-<h2><span class="section-number">3.2. </span>The Domain Specific Reference Architectures: Health, Customs, and Tax<a class="headerlink" href="#the-domain-specific-reference-architectures-health-customs-and-tax" title="Link to this heading"></a></h2>
+<h2><span class="section-number">5.2. </span>The Domain Specific Reference Architectures: Health, Customs, and Tax<a class="headerlink" href="#the-domain-specific-reference-architectures-health-customs-and-tax" title="Link to this heading"></a></h2>
 <p>In addition to the cross-cutting interoperability patterns, eGovERA
 extending EIRA supports domain-specific solution development, which
 implies domain-specific legal, organisational, and operational
@@ -174,7 +196,7 @@ constraints. To address this, a set of sectoral use cases are provided
 to illustrate how the Reference Architectures are applied in concrete
 policy domains.</p>
 <section id="egovera-health-reference-architecture">
-<h3><span class="section-number">3.2.1. </span>eGovERA Health Reference Architecture<a class="headerlink" href="#egovera-health-reference-architecture" title="Link to this heading"></a></h3>
+<h3><span class="section-number">5.2.1. </span>eGovERA Health Reference Architecture<a class="headerlink" href="#egovera-health-reference-architecture" title="Link to this heading"></a></h3>
 <p>The health use case addresses highly sensitive data exchange scenarios,
 including patient identification, electronic health records, and
 cross-border healthcare services. It illustrates the application of EIRA
@@ -185,7 +207,7 @@ and how common architectural patterns support continuity of care across
 organisational and national boundaries.</p>
 </section>
 <section id="egovera-customs-reference-architecture">
-<h3><span class="section-number">3.2.2. </span>eGovERA Customs Reference Architecture<a class="headerlink" href="#egovera-customs-reference-architecture" title="Link to this heading"></a></h3>
+<h3><span class="section-number">5.2.2. </span>eGovERA Customs Reference Architecture<a class="headerlink" href="#egovera-customs-reference-architecture" title="Link to this heading"></a></h3>
 <p>The customs use case focuses on interoperability between customs
 authorities, economic operators, and other border management agencies.
 It demonstrates how EIRA supports complex, multi-actor processes such as
@@ -193,7 +215,7 @@ goods declaration, risk analysis, and information sharing across
 jurisdictions.</p>
 </section>
 <section id="egovera-tax-reference-architecture">
-<h3><span class="section-number">3.2.3. </span>eGovERA Tax Reference Architecture<a class="headerlink" href="#egovera-tax-reference-architecture" title="Link to this heading"></a></h3>
+<h3><span class="section-number">5.2.3. </span>eGovERA Tax Reference Architecture<a class="headerlink" href="#egovera-tax-reference-architecture" title="Link to this heading"></a></h3>
 <p>The taxation use case focuses on interoperability scenarios such as
 cross-border information exchange, taxpayer identification, and
 coordination between tax authorities. It demonstrates how common
@@ -205,16 +227,16 @@ administrations to retain autonomy over internal systems.</p>
 </section>
 </section>
 <section id="case-studies-the-reference-architectures-in-use">
-<h2><span class="section-number">3.3. </span>Case studies, the Reference Architectures in use<a class="headerlink" href="#case-studies-the-reference-architectures-in-use" title="Link to this heading"></a></h2>
+<h2><span class="section-number">5.3. </span>Case studies, the Reference Architectures in use<a class="headerlink" href="#case-studies-the-reference-architectures-in-use" title="Link to this heading"></a></h2>
 <p>There are different cases where EIRA and eGovERA have been <a class="reference external" href="https://interoperable-europe.ec.europa.eu/collection/interoperability-architecture-solutions/success-stories">used by
 public administrations</a> to analyse and design solution (digital public
 services) interoperable by design and tailored to cover the specific
 needs and requirements of each of their use cases.</p>
 <section id="egovera-success-story-on-a-data-space-and-linked-data-in-flanders">
-<h3><span class="section-number">3.3.1. </span>eGovERA© success story on a Data Space and Linked Data in Flanders<a class="headerlink" href="#egovera-success-story-on-a-data-space-and-linked-data-in-flanders" title="Link to this heading"></a></h3>
+<h3><span class="section-number">5.3.1. </span>eGovERA© success story on a Data Space and Linked Data in Flanders<a class="headerlink" href="#egovera-success-story-on-a-data-space-and-linked-data-in-flanders" title="Link to this heading"></a></h3>
 <p>DG DIGIT helped the Flemish agency for Home Affairs design a <a class="reference external" href="https://interoperable-europe.ec.europa.eu/collection/interoperability-architecture-solutions/news/egoverac-success-story-data-space-and-linked-data-flanders">Solution
 Architecture Template for “Locally Taxed”</a>, a data space reusing local
-tax decisions from over 3.000 local governments within the Flemish
+tax decisions from over 3,000 local governments within the Flemish
 region to power citizen advisory services, producing analysis and a
 partial solution designs models in ArchiMate. Key success factors were
 clear milestones, a multidisciplinary team, and alignment with EU goals.
@@ -222,7 +244,7 @@ The models and methods provide reusable insights for the future Smart
 City/Data Space work and stakeholder-ready templates.</p>
 </section>
 <section id="egovera-success-on-a-data-space-with-the-council-of-madrid">
-<h3><span class="section-number">3.3.2. </span>eGovERA success on a Data Space with the Council of Madrid<a class="headerlink" href="#egovera-success-on-a-data-space-with-the-council-of-madrid" title="Link to this heading"></a></h3>
+<h3><span class="section-number">5.3.2. </span>eGovERA success on a Data Space with the Council of Madrid<a class="headerlink" href="#egovera-success-on-a-data-space-with-the-council-of-madrid" title="Link to this heading"></a></h3>
 <p>DG DIGIT supported <a class="reference external" href="https://interoperable-europe.ec.europa.eu/collection/interoperability-architecture-solutions/news/egoverac-success-data-space-council-madrid">Madrid’s Smart Urban Spaces - specifically
 MercaMadrid - by creating an eGovERA-based SAT</a> and partial solution
 model to ensure interoperability across IoT-driven services
@@ -235,7 +257,7 @@ initial complexity was offset by ensuring interoperable exchange between
 the city and providers.</p>
 </section>
 <section id="egovera-success-on-vida-e-invoicing-requirements-with-dg-taxud">
-<h3><span class="section-number">3.3.3. </span>eGovERA success on ViDA e invoicing requirements with DG TAXUD<a class="headerlink" href="#egovera-success-on-vida-e-invoicing-requirements-with-dg-taxud" title="Link to this heading"></a></h3>
+<h3><span class="section-number">5.3.3. </span>eGovERA success on ViDA e invoicing requirements with DG TAXUD<a class="headerlink" href="#egovera-success-on-vida-e-invoicing-requirements-with-dg-taxud" title="Link to this heading"></a></h3>
 <p>Under Fiscalis FPG/042, DG TAXUD and DG DIGIT used eGovERA’s Tax
 Reference Architecture to produce <a class="reference external" href="https://interoperable-europe.ec.europa.eu/collection/interoperability-architecture-solutions/news/dg-taxud-and-digit-strengthen-tax-systems-interoperability">SAT models for “B2B intra community
 transactions e Invoicing reporting</a>,  centralizing requirements to
@@ -248,7 +270,7 @@ centered use cases are encouraged to address change resistance and
 demonstrate impact.</p>
 </section>
 <section id="first-public-procurement-use-case-for-eira-and-itb-with-cacsa">
-<h3><span class="section-number">3.3.4. </span>First public procurement use case for EIRA and ITB with CACSA<a class="headerlink" href="#first-public-procurement-use-case-for-eira-and-itb-with-cacsa" title="Link to this heading"></a></h3>
+<h3><span class="section-number">5.3.4. </span>First public procurement use case for EIRA and ITB with CACSA<a class="headerlink" href="#first-public-procurement-use-case-for-eira-and-itb-with-cacsa" title="Link to this heading"></a></h3>
 <p>Valencia’s <a class="reference external" href="https://interoperable-europe.ec.europa.eu/collection/interoperability-architecture-solutions/news/first-public-procurement-use-case-eirac-and-itb-cacsa">CACSA applied EIRA and the Interoperability Test Bed</a> across a
 full public procurement for a new “Sede Electrónica,” using EIRA to
 structure technical specifications and ITB for quality control. This
@@ -258,7 +280,7 @@ requirements to award and post award activities. The case demonstrates
 how EIRA+ITB can improve specification clarity, comparability, and
 assurance, offering a replicable blueprint for other public
 administrations seeking interoperable, cross border ready digital public
-services</p>
+services.</p>
 </section>
 </section>
 </section>
@@ -267,14 +289,14 @@ services</p>
            </div>
           </div>
           <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
-        <a href="reference-architecture-views-viewpoints.html" class="btn btn-neutral float-left" title="2. Reference Architecture Views &amp; Viewpoints" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
-        <a href="solution-building-blocks-sbbs.html" class="btn btn-neutral float-right" title="4. Solution Building Blocks (SBBs)" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+        <a href="reference-architecture-views-viewpoints.html" class="btn btn-neutral float-left" title="4. Reference Architecture Views &amp; Viewpoints" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="solution-building-blocks-sbbs.html" class="btn btn-neutral float-right" title="6. Solution Building Blocks (SBBs)" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
 
   <hr/>
 
   <div role="contentinfo">
-    <p>&#169; Copyright © Copyright 2026, European Commission, DIGIT.</p>
+    <p>&#169; Copyright 2026, European Commission, DIGIT.</p>
   </div>
 
    
@@ -288,7 +310,9 @@ services</p>
       jQuery(function () {
           SphinxRtdTheme.Navigation.enable(true);
       });
-  </script> 
+  </script>
+   
+  <a class="eira-top" href="#" aria-label="Back to top" title="Back to top">&#8593;</a>
 
 </body>
 </html>

@@ -6,11 +6,11 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>2. Conceptual Foundations &mdash; Reference Architecture Specification: EIRA &amp; eGovERA 1.0.0 documentation</title>
+  <title>2. Conceptual Foundations &mdash; Reference Architecture Specification: EIRA &amp; eGovERA – release 1.0.0</title>
       <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
-      <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
-      <link rel="stylesheet" type="text/css" href="_static/custom.css?v=b55727a9" />
+      <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
+      <link rel="stylesheet" type="text/css" href="_static/custom.css?v=89e2af79" />
 
   
       <script src="_static/jquery.js?v=5d32c60e"></script>
@@ -18,11 +18,11 @@
       <script src="_static/documentation_options.js?v=8d563738"></script>
       <script src="_static/doctools.js?v=fd6eb6e6"></script>
       <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
-      <script src="_static/design-tabs.js?v=f930bc37"></script>
+      <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
     <script src="_static/js/theme.js"></script>
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
-    <link rel="next" title="1. Architecture Building Blocks (ABBs)" href="architecture-building-blocks-abbs.html" />
+    <link rel="next" title="3. Architecture Building Blocks (ABBs)" href="architecture-building-blocks-abbs.html" />
     <link rel="prev" title="1. Introduction" href="introduction.html" /> 
 </head>
 
@@ -30,14 +30,10 @@
   <div class="wy-grid-for-nav">
     <nav data-toggle="wy-nav-shift" class="wy-nav-side">
       <div class="wy-side-scroll">
-        <div class="wy-side-nav-search"  style="background: #2980B9" >
-
-          
-          
-          <a href="index.html" class="icon icon-home">
-            Reference Architecture Specification: EIRA & eGovERA
-              <img src="_static/logo.png" class="logo" alt="Logo"/>
-          </a>
+        <div class="wy-side-nav-search"  style="background: #1F6696" >
+  <a href="index.html" class="eira-home">
+    <img src="_static/logo.png" class="logo" alt="Reference Architecture Specification: EIRA &amp; eGovERA – home"/>
+  </a>
 <div role="search">
   <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
     <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
@@ -45,9 +41,9 @@
     <input type="hidden" name="area" value="default" />
   </form>
 </div>
+  <div class="sidebar-version">EIRA &amp; eGovERA v7.0.0</div>
         </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
-              <p class="caption" role="heading"><span class="caption-text">Getting Started</span></p>
-<ul class="current">
+              <ul class="current">
 <li class="toctree-l1"><a class="reference internal" href="introduction.html">1. Introduction</a></li>
 <li class="toctree-l1 current"><a class="current reference internal" href="#">2. Conceptual Foundations</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="#the-european-interoperability-reference-architecture-eira">2.1. The European Interoperability Reference Architecture, EIRA©</a></li>
@@ -62,12 +58,12 @@
 <li class="toctree-l2"><a class="reference internal" href="#diving-into-core-components-abbs-sbbs-views-and-viewpoints">2.7. Diving into core components (ABBs, SBBs, views, and viewpoints).</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#the-eira-ontology">2.8. The (EIRA) Ontology</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="#purpose-and-nature">2.8.1. Purpose and Nature</a></li>
-<li class="toctree-l3"><a class="reference internal" href="#analysis-of-an-european-public-administration-interoperable-solution">2.8.2. Analysis of an <strong>European public administration Interoperable Solution</strong></a></li>
-<li class="toctree-l3"><a class="reference internal" href="#design-of-a-european-public-administration-interoperable-solution-or-documentation-of-a-existing-european-public-administration-interoperable-solution">2.8.3. Design of a <strong>European public administration Interoperable Solution</strong> or Documentation of a existing European public administration Interoperable Solution</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#analysis-of-a-european-public-administration-interoperable-solution">2.8.2. Analysis of a <strong>European public administration Interoperable Solution</strong></a></li>
+<li class="toctree-l3"><a class="reference internal" href="#design-of-a-european-public-administration-interoperable-solution-or-documentation-of-an-existing-european-public-administration-interoperable-solution">2.8.3. Design of a <strong>European public administration Interoperable Solution</strong> or Documentation of an existing European public administration Interoperable Solution</a></li>
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="#key-interoperability-enablers-viewpoint">2.9. Key Interoperability Enablers (viewpoint)</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="#purpose-and-nature-1">2.9.1. Purpose and Nature</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#id1">2.9.1. Purpose and Nature</a></li>
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="#the-ra-and-related-standards-and-specifications-archimate-paaf">2.10. The RA and related standards and specifications (ArchiMate©, PAAF)</a><ul>
@@ -77,18 +73,12 @@
 </li>
 </ul>
 </li>
-</ul>
-<p class="caption" role="heading"><span class="caption-text">Architecture &amp; Design</span></p>
-<ul>
-<li class="toctree-l1"><a class="reference internal" href="architecture-building-blocks-abbs.html">1. Architecture Building Blocks (ABBs)</a></li>
-<li class="toctree-l1"><a class="reference internal" href="reference-architecture-views-viewpoints.html">2. Reference Architecture Views &amp; Viewpoints</a></li>
-<li class="toctree-l1"><a class="reference internal" href="architecture-patterns-case-studies.html">3. Architecture Patterns &amp; Case Studies</a></li>
-<li class="toctree-l1"><a class="reference internal" href="solution-building-blocks-sbbs.html">4. Solution Building Blocks (SBBs)</a></li>
-</ul>
-<p class="caption" role="heading"><span class="caption-text">Implementation &amp; Governance</span></p>
-<ul>
-<li class="toctree-l1"><a class="reference internal" href="governance-lifecycle.html">1. Governance &amp; Lifecycle</a></li>
-<li class="toctree-l1"><a class="reference internal" href="validation-conformance-compliance-testing.html">2. Validation, Conformance &amp; Compliance Testing</a></li>
+<li class="toctree-l1"><a class="reference internal" href="architecture-building-blocks-abbs.html">3. Architecture Building Blocks (ABBs)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference-architecture-views-viewpoints.html">4. Reference Architecture Views &amp; Viewpoints</a></li>
+<li class="toctree-l1"><a class="reference internal" href="architecture-patterns-case-studies.html">5. Architecture Patterns &amp; Case Studies</a></li>
+<li class="toctree-l1"><a class="reference internal" href="solution-building-blocks-sbbs.html">6. Solution Building Blocks (SBBs)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="governance-lifecycle.html">7. Governance &amp; Lifecycle</a></li>
+<li class="toctree-l1"><a class="reference internal" href="validation-conformance-compliance-testing.html">8. Validation, Conformance &amp; Compliance Testing</a></li>
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Additional Resources</span></p>
 <ul>
@@ -99,7 +89,7 @@
       </div>
     </nav>
 
-    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu"  style="background: #2980B9" >
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu"  style="background: #1F6696" >
           <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
           <a href="index.html">Reference Architecture Specification: EIRA & eGovERA</a>
       </nav>
@@ -121,6 +111,21 @@
              
   <section id="conceptual-foundations">
 <h1><span class="section-number">2. </span>Conceptual Foundations<a class="headerlink" href="#conceptual-foundations" title="Link to this heading"></a></h1>
+<nav class="contents eira-toc local" id="on-this-page">
+<p class="topic-title">On this page</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#the-european-interoperability-reference-architecture-eira" id="id7">The European Interoperability Reference Architecture, EIRA©</a></p></li>
+<li><p><a class="reference internal" href="#the-egovernment-european-reference-architecture-egovera" id="id8">The eGovernment European Reference Architecture, eGovERA©</a></p></li>
+<li><p><a class="reference internal" href="#purposes-of-eira-and-egovera" id="id9">Purposes of EIRA and eGovERA</a></p></li>
+<li><p><a class="reference internal" href="#unit-of-analysis" id="id10">Unit of analysis</a></p></li>
+<li><p><a class="reference internal" href="#use-cases-for-the-reference-architectures" id="id11">Use cases for the Reference Architectures</a></p></li>
+<li><p><a class="reference internal" href="#the-role-of-architecture-principles" id="id12">The role of Architecture Principles</a></p></li>
+<li><p><a class="reference internal" href="#diving-into-core-components-abbs-sbbs-views-and-viewpoints" id="id13">Diving into core components (ABBs, SBBs, views, and viewpoints).</a></p></li>
+<li><p><a class="reference internal" href="#the-eira-ontology" id="id14">The (EIRA) Ontology</a></p></li>
+<li><p><a class="reference internal" href="#key-interoperability-enablers-viewpoint" id="id15">Key Interoperability Enablers (viewpoint)</a></p></li>
+<li><p><a class="reference internal" href="#the-ra-and-related-standards-and-specifications-archimate-paaf" id="id16">The RA and related standards and specifications (ArchiMate©, PAAF)</a></p></li>
+</ul>
+</nav>
 <section id="the-european-interoperability-reference-architecture-eira">
 <h2><span class="section-number">2.1. </span>The European Interoperability Reference Architecture, EIRA©<a class="headerlink" href="#the-european-interoperability-reference-architecture-eira" title="Link to this heading"></a></h2>
 <p>The <strong>European Interoperability Reference Architecture (EIRA©)</strong> is a
@@ -198,11 +203,11 @@ reuse of both architectural knowledge and solution components.</p>
 <h2><span class="section-number">2.4. </span>Unit of analysis<a class="headerlink" href="#unit-of-analysis" title="Link to this heading"></a></h2>
 <p>The unit of analysis for both the European Interoperability Reference
 Architecture (EIRA) and the eGovernment European Reference Architecture
-(eGovERA) is <strong>an European public administration Interoperable Solution
+(eGovERA) is <strong>a European public administration Interoperable Solution</strong>
 encompassing an interoperability enabling legal solution component, an
 interoperability enabling organizational/governance solution component,
 an interoperable semantic solution component, an Interoperable digital
-solution component (Digital Public Service</strong> Included), and an
+solution component (Digital Public Service Included), and an
 interoperability enabling technical infrastructure solution component.
 As defined by the European Commission, Digital Public Services refers to
 the use of technologies to provide and deliver services at all
@@ -213,7 +218,7 @@ fundamental unit of analysis, both reference architectures ensure that
 interoperability considerations are addressed holistically, encompassing
 the complete service delivery context rather than focusing narrowly on
 isolated solution components.</p>
-<p>An <strong>European public administration Interoperable Solution</strong> represents
+<p>A <strong>European public administration Interoperable Solution</strong> represents
 the end-to-end capability through which a public administration fulfils
 a public policy objective using digital means. This encompasses not
 merely the technological systems involved, but the entire service
@@ -233,7 +238,7 @@ considerations</strong> that determine whether services can genuinely operate
 effectively across borders and organisational boundaries.</p>
 </section>
 <section id="use-cases-for-the-reference-architectures">
-<h2><span class="section-number">2.5. </span>Use cases for the Reference Architectures<a class="headerlink" href="#use-cases-for-the-reference-architectures" title="Link to this heading"></a></h2>
+<span id="use-cases"></span><h2><span class="section-number">2.5. </span>Use cases for the Reference Architectures<a class="headerlink" href="#use-cases-for-the-reference-architectures" title="Link to this heading"></a></h2>
 <p>Both the European Interoperability Reference Architecture (EIRA) and the
 eGovernment European Reference Architecture (eGovERA) serve two primary
 and complementary use cases that support the complete lifecycle of
@@ -276,11 +281,11 @@ common vocabulary of Architecture Building Blocks, which provides
 continuity between analysis and design phases—an ABB identified as
 relevant during analysis becomes a design requirement that must be
 satisfied through appropriate SBB selection during design. The
-relationship and lifecycle is defined in the Solution Architecture
-Framework (SAF).</p>
+relationship and lifecycle is defined in the <a class="reference external" href="https://cartool-ec.github.io/SAF-online-documentation/">Solution Architecture
+Framework (SAF)</a>.</p>
 </section>
 <section id="the-role-of-architecture-principles">
-<h2><span class="section-number">2.6. </span>The role of Architecture Principles<a class="headerlink" href="#the-role-of-architecture-principles" title="Link to this heading"></a></h2>
+<span id="architecture-principles"></span><h2><span class="section-number">2.6. </span>The role of Architecture Principles<a class="headerlink" href="#the-role-of-architecture-principles" title="Link to this heading"></a></h2>
 <p>Architecture principles play a foundational role in the supported use
 cases by the European Interoperability Reference Architecture (EIRA) and
 the eGovernment European Reference Architecture (eGovERA) establishing
@@ -309,9 +314,24 @@ Rather than defining principles independently, EIRA and eGovERA
 reference and reuse principles catalogued in ELAP, creating a coherent
 ecosystem where principles are defined once and applied consistently
 across different architectural contexts.</p>
+<figure class="align-center" id="id3">
+<a class="reference internal image-reference" href="_images/eira-architecture-principles-viewpoint.png"><img alt="EIRA Architecture Principles viewpoint. The European Library of Architecture Principles, with its principles grouped into the Strategy, Governance and Implementation catalogues." src="_images/eira-architecture-principles-viewpoint.png" style="width: 100%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figure 1 </span><span class="caption-text">Architecture Principles viewpoint (EIRA)</span><a class="headerlink" href="#id3" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>The European Library of Architecture Principles (ELAP) is maintained
+separately from EIRA. The image above might reflect the version of
+ELAP included in EIRA v7.0.0, which may not be the latest version.</p>
+</div>
 <p>When using EIRA or eGovERA for analysis and design use cases, architects
-should systematically consider relevant architecture principles from
-ELAP as they make architectural decisions. During analysis, principles
+must apply the relevant architecture principles from ELAP as they make
+architectural decisions. This is a mandatory requirement for any
+solution that claims alignment with the reference architectures (see
+<a class="reference internal" href="validation-conformance-compliance-testing.html#mandatory-conformance"><span class="std std-ref">Mandatory Conformance</span></a>). During analysis, principles
 help identify requirements by clarifying what characteristics the
 digital public service must exhibit. For instance, the principle of
 openness might drive requirements for open data publication or open
@@ -326,7 +346,7 @@ public services embody the values and approaches that enable effective
 interoperability across the European public administration landscape.</p>
 </section>
 <section id="diving-into-core-components-abbs-sbbs-views-and-viewpoints">
-<h2><span class="section-number">2.7. </span>Diving into core components (ABBs, SBBs, views, and viewpoints).<a class="headerlink" href="#diving-into-core-components-abbs-sbbs-views-and-viewpoints" title="Link to this heading"></a></h2>
+<span id="core-components"></span><h2><span class="section-number">2.7. </span>Diving into core components (ABBs, SBBs, views, and viewpoints).<a class="headerlink" href="#diving-into-core-components-abbs-sbbs-views-and-viewpoints" title="Link to this heading"></a></h2>
 <p>The European Interoperability Reference Architecture and eGovernment
 European Reference Architecture are structured around several core
 architectural components derived from established architecture
@@ -349,12 +369,12 @@ implementations.</p></li>
 <p>This distinction, fundamental to TOGAF’s Architecture Development
 Method, enables the separation of “what” must be achieved from “how” it
 will be achieved, supporting both technology neutrality and practical
-implementation guidance. Detailed explanations of ABBs and SBBs,
+implementation guidance. Detailed explanations of <a class="reference internal" href="architecture-building-blocks-abbs.html"><span class="doc">ABBs</span></a> and <a class="reference internal" href="solution-building-blocks-sbbs.html"><span class="doc">SBBs</span></a>,
 including their types, relationships, and application, are provided in
 subsequent sections.</p>
 <p>As already mentioned, the other key aspects and concepts are views and
-viewpoints. These concepts are further discussed and described later in
-the document. However, find below a high-level overview of both
+viewpoints. These concepts are further discussed and described <a class="reference internal" href="reference-architecture-views-viewpoints.html"><span class="doc">later in
+the documentation</span></a>. However, find below a high-level overview of both
 concepts:</p>
 <ul class="simple">
 <li><p><strong>Views:</strong> In alignment with both TOGAF and ArchiMate, views provide
@@ -398,11 +418,11 @@ rigorous foundation for extending or adapting the architecture, enables
 precise communication about EIRA’s structure and components, and
 supports tooling development for EIRA validation, analysis, and
 application.</p>
-<figure class="align-center" id="id3">
-<a class="reference internal image-reference" href="_images/image4.png"><img alt="_images/image4.png" src="_images/image4.png" style="width: 8.21795in; height: 5.41199in;" />
+<figure class="align-center" id="id4">
+<a class="reference internal image-reference" href="_images/eira-ontology-view.png"><img alt="_images/eira-ontology-view.png" src="_images/eira-ontology-view.png" style="width: 100%;" />
 </a>
 <figcaption>
-<p><span class="caption-text">Figure 1 EIRA Ontology View</span><a class="headerlink" href="#id3" title="Link to this image"></a></p>
+<p><span class="caption-number">Figure 2 </span><span class="caption-text">EIRA Ontology View</span><a class="headerlink" href="#id4" title="Link to this image"></a></p>
 </figcaption>
 </figure>
 <p>This ontological foundation is essential for maintaining EIRA as a
@@ -423,8 +443,8 @@ are requirements), and the definition of these concepts and all related
 ones, are key, as they influence and guide the design and documentation
 of digital public solutions.</p>
 </section>
-<section id="analysis-of-an-european-public-administration-interoperable-solution">
-<h3><span class="section-number">2.8.2. </span>Analysis of an <strong>European public administration Interoperable Solution</strong><a class="headerlink" href="#analysis-of-an-european-public-administration-interoperable-solution" title="Link to this heading"></a></h3>
+<section id="analysis-of-a-european-public-administration-interoperable-solution">
+<h3><span class="section-number">2.8.2. </span>Analysis of a <strong>European public administration Interoperable Solution</strong><a class="headerlink" href="#analysis-of-a-european-public-administration-interoperable-solution" title="Link to this heading"></a></h3>
 <p>The <strong>analysis phase</strong> in the EIRA Ontology View defines the conceptual
 elements used to analyse a target digital public solution and to
 structure the identification of its requirements prior to design. It
@@ -442,8 +462,8 @@ enablers and architecture building blocks. The resulting set of digital
 solution requirements provides the basis for architectural decisions
 taken during the design phase.</p>
 </section>
-<section id="design-of-a-european-public-administration-interoperable-solution-or-documentation-of-a-existing-european-public-administration-interoperable-solution">
-<h3><span class="section-number">2.8.3. </span>Design of a <strong>European public administration Interoperable Solution</strong> or Documentation of a existing European public administration Interoperable Solution<a class="headerlink" href="#design-of-a-european-public-administration-interoperable-solution-or-documentation-of-a-existing-european-public-administration-interoperable-solution" title="Link to this heading"></a></h3>
+<section id="design-of-a-european-public-administration-interoperable-solution-or-documentation-of-an-existing-european-public-administration-interoperable-solution">
+<h3><span class="section-number">2.8.3. </span>Design of a <strong>European public administration Interoperable Solution</strong> or Documentation of an existing European public administration Interoperable Solution<a class="headerlink" href="#design-of-a-european-public-administration-interoperable-solution-or-documentation-of-an-existing-european-public-administration-interoperable-solution" title="Link to this heading"></a></h3>
 <p>The <strong>design and documentation phase</strong> in the EIRA Ontology View defines
 the conceptual elements used to specify, structure, and document an
 interoperable digital solution based on the outcomes of the analysis
@@ -472,8 +492,8 @@ this viewpoint highlights those specific building blocks whose presence
 and proper implementation are essential conditions for enabling
 effective interoperable operation across organisational and
 jurisdictional boundaries.</p>
-<section id="purpose-and-nature-1">
-<span id="id1"></span><h3><span class="section-number">2.9.1. </span>Purpose and Nature<a class="headerlink" href="#purpose-and-nature-1" title="Link to this heading"></a></h3>
+<section id="id1">
+<h3><span class="section-number">2.9.1. </span>Purpose and Nature<a class="headerlink" href="#id1" title="Link to this heading"></a></h3>
 <p>The Key Interoperability Enablers Viewpoint addresses a fundamental
 challenge that architects and decision-makers face when working with
 comprehensive reference architectures: distinguishing between components
@@ -486,15 +506,15 @@ identifies and presents those ABBs that function as foundational
 prerequisites—the components whose absence or inadequate implementation
 would fundamentally compromise interoperability regardless of how well
 other architectural aspects are addressed.</p>
-<figure class="align-center" id="id4">
-<a class="reference internal image-reference" href="_images/image5.png"><img alt="_images/image5.png" src="_images/image5.png" style="width: 8.21795in; height: 5.41199in;" />
+<figure class="align-center" id="id5">
+<a class="reference internal image-reference" href="_images/key-interoperability-enablers.png"><img alt="_images/key-interoperability-enablers.png" src="_images/key-interoperability-enablers.png" style="width: 100%;" />
 </a>
 <figcaption>
-<p><span class="caption-text">Figure 2 Key Interoperability Enablers</span><a class="headerlink" href="#id4" title="Link to this image"></a></p>
+<p><span class="caption-number">Figure 3 </span><span class="caption-text">Key Interoperability Enablers</span><a class="headerlink" href="#id5" title="Link to this image"></a></p>
 </figcaption>
 </figure>
 <p>This viewpoint organises key interoperability enablers according to the
-three interoperability dimensions: Structural, Behavioural, and
+<a class="reference internal" href="reference-architecture-views-viewpoints.html#interoperability-dimensions"><span class="std std-ref">three interoperability dimensions</span></a>: Structural, Behavioural, and
 Governance. Structural enablers address the compositional aspects of
 interoperable solutions, focusing on how components are organised and
 shared. Behavioural enablers address the dynamic aspects of
@@ -511,7 +531,7 @@ the nature of each enabler’s contribution.</p>
 <h2><span class="section-number">2.10. </span>The RA and related standards and specifications (ArchiMate©, PAAF)<a class="headerlink" href="#the-ra-and-related-standards-and-specifications-archimate-paaf" title="Link to this heading"></a></h2>
 <p>This Reference Architecture developed by the European Commission to
 support public administrations on achieving interoperability, and to do
-so, the RA is tidily related several standards, specifications, and
+so, the RA is tightly related to several standards, specifications, and
 frameworks widely adopted for the development of Enterprise
 Architectures and Solution Architectures. These are:</p>
 <ul class="simple">
@@ -601,11 +621,13 @@ interoperability, making EIRA effectively a focused subset within PAAF’s
 broader organizational scope, with the important distinction that EIRA
 exclusively addresses digital capabilities while PAAF encompasses the
 entire spectrum of service delivery.</p>
-<figure class="align-center">
-<a class="reference internal image-reference" href="_images/image6.png"><img alt="_images/image6.png" src="_images/image6.png" style="width: 8.21795in; height: 8.41199in;" />
+<figure class="align-center" id="id6">
+<a class="reference internal image-reference" href="_images/paaf-eira-alignment.png"><img alt="_images/paaf-eira-alignment.png" src="_images/paaf-eira-alignment.png" style="width: 100%;" />
 </a>
+<figcaption>
+<p><span class="caption-number">Figure 4 </span><span class="caption-text">Alignment between PAAF and EIRA</span><a class="headerlink" href="#id6" title="Link to this image"></a></p>
+</figcaption>
 </figure>
-<p>Figure 3 Alignment between PAAF and EIRA</p>
 <p>The strategic alignment between PAAF and EIRA bridges the critical gap
 between enterprise-level strategic planning and solution-level
 implementation of interoperable digital services, delivering value in
@@ -631,13 +653,13 @@ interoperability compliance.</p>
           </div>
           <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
         <a href="introduction.html" class="btn btn-neutral float-left" title="1. Introduction" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
-        <a href="architecture-building-blocks-abbs.html" class="btn btn-neutral float-right" title="1. Architecture Building Blocks (ABBs)" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+        <a href="architecture-building-blocks-abbs.html" class="btn btn-neutral float-right" title="3. Architecture Building Blocks (ABBs)" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
 
   <hr/>
 
   <div role="contentinfo">
-    <p>&#169; Copyright © Copyright 2026, European Commission, DIGIT.</p>
+    <p>&#169; Copyright 2026, European Commission, DIGIT.</p>
   </div>
 
    
@@ -651,7 +673,9 @@ interoperability compliance.</p>
       jQuery(function () {
           SphinxRtdTheme.Navigation.enable(true);
       });
-  </script> 
+  </script>
+   
+  <a class="eira-top" href="#" aria-label="Back to top" title="Back to top">&#8593;</a>
 
 </body>
 </html>
