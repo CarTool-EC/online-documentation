@@ -1,6 +1,12 @@
 Architecture Patterns & Case Studies
 ====================================
 
+.. contents:: On this page
+   :local:
+   :depth: 1
+   :class: eira-toc
+   :backlinks: none
+
 This section complements the structural description of the European
 Interoperability Reference Architecture (EIRA) by illustrating how its
 architectural concepts are applied in practice. It introduces a set of
@@ -13,8 +19,8 @@ architectural approaches; and second, to show how EIRA and its extension
 through eGovERA support the consistent realisation of these approaches
 across policy domains and levels of government.
 
-By linking abstract Architecture Building Blocks (ABBs) and Enablers to
-Solution Building Blocks (SBBs) and operational solutions, this section
+By linking abstract :doc:`Architecture Building Blocks (ABBs) <architecture-building-blocks-abbs>` and Enablers to
+:doc:`Solution Building Blocks (SBBs) <solution-building-blocks-sbbs>` and operational solutions, this section
 supports the understanding of practitioners in translating architectural
 guidance into implementable designs while fostering reuse, alignment,
 and interoperability by design.
@@ -40,14 +46,28 @@ only patterns**, but rather, **examples**:
   federated identity, single sign-on, and attribute exchange across
   administrations.
 
+  .. figure:: ./images/media/egovera-identification-access-enablers.png
+     :width: 100%
+     :align: center
+     :alt: eGovERA Identification and Access Enablers. Building blocks such as Authentication, Identity Management, Authorization and Access Management, with the solutions that realise them, such as OpenID Connect, eIDAS-Node, EU Login and OAuth 2.0.
+
+     Identification and Access Enablers (eGovERA)
+
 - **Cross-Domain Data Exchange.** This pattern supports the controlled
   exchange of data between heterogeneous systems and organisations (e.g.
-  European Commission institutions and systems, Members States, etc). It
+  European Commission institutions and systems, Member States, etc). It
   builds on Enablers related to interoperability interfaces, messaging,
   data transformation, and governance. eGovERA solutions realising this
   pattern include data exchange infrastructures, interoperability
   platforms, and common service layers facilitating secure and
   standard-based data sharing.
+
+  .. figure:: ./images/media/egovera-data-exchange-enablers.png
+     :width: 100%
+     :align: center
+     :alt: eGovERA Data Exchange Enablers. The Data Exchange building block is realised by eDelivery and Domibus and realises the Data Exchange business service. Messaging solutions are shown separately.
+
+     Data Exchange Enablers (eGovERA)
 
 - **Data Spaces and Data Sharing Ecosystems.** Data space patterns
   address multi-stakeholder data sharing scenarios based on common
@@ -56,6 +76,13 @@ only patterns**, but rather, **examples**:
   management, semantic assets, and trust services. eGovERA documents
   operational data space solutions that realise these Enablers in
   specific policy contexts.
+
+  .. figure:: ./images/media/eira-dataspaces-enablers-viewpoint.png
+     :width: 100%
+     :align: center
+     :alt: EIRA Dataspaces Enablers viewpoint. A Data Space with its connectors in the centre, linked to groups for registry, catalogue, contract negotiation, monitoring, identity, trust, vocabulary, integration and analytics.
+
+     Dataspaces Enablers viewpoint (EIRA)
 
 As already mentioned, these are a few examples that the reference
 architectures are covering, but a wider range is covered within the
@@ -117,7 +144,7 @@ eGovERA© success story on a Data Space and Linked Data in Flanders
 
 DG DIGIT helped the Flemish agency for Home Affairs design a `Solution
 Architecture Template for “Locally Taxed” <https://interoperable-europe.ec.europa.eu/collection/interoperability-architecture-solutions/news/egoverac-success-story-data-space-and-linked-data-flanders>`_, a data space reusing local
-tax decisions from over 3.000 local governments within the Flemish
+tax decisions from over 3,000 local governments within the Flemish
 region to power citizen advisory services, producing analysis and a
 partial solution designs models in ArchiMate. Key success factors were
 clear milestones, a multidisciplinary team, and alignment with EU goals.
@@ -163,4 +190,4 @@ requirements to award and post award activities. The case demonstrates
 how EIRA+ITB can improve specification clarity, comparability, and
 assurance, offering a replicable blueprint for other public
 administrations seeking interoperable, cross border ready digital public
-services
+services.

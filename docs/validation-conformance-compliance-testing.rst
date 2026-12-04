@@ -1,6 +1,12 @@
 Validation, Conformance & Compliance Testing
 ============================================
 
+.. contents:: On this page
+   :local:
+   :depth: 1
+   :class: eira-toc
+   :backlinks: none
+
 Ensuring the quality, interoperability and trustworthiness of digital
 public services requires a clear distinction between validation,
 conformance and compliance, as each of these activities serves a
@@ -119,6 +125,31 @@ interoperability-by-design is consistently applied.
 
 Three conformance levels are established:
 
+.. grid:: 1 2 3 3
+   :gutter: 2
+   :class-container: eira-tiles
+
+   .. grid-item-card:: Mandatory
+      :class-card: eira-tile lvl-m
+      :shadow: none
+
+      must be satisfied for any solution claiming alignment with the reference architectures
+
+   .. grid-item-card:: Recommended
+      :class-card: eira-tile lvl-r
+      :shadow: none
+
+      strongly encouraged and increases long-term sustainability, but is not strictly required
+
+   .. grid-item-card:: Optional
+      :class-card: eira-tile lvl-o
+      :shadow: none
+
+      may be applied to improve performance, usability or domain specificity
+
+
+.. _mandatory-conformance:
+
 Mandatory Conformance
 ~~~~~~~~~~~~~~~~~~~~~
 
@@ -128,9 +159,9 @@ interoperability, legal validity and architectural correctness.
 
 Mandatory conformance includes:
 
-- Application of the ELAP architecture principles.
+- Application of the :ref:`ELAP architecture principles <architecture-principles>`.
 
-- Use of the LOST interoperability views (Legal, Organisational,
+- Use of the :ref:`LOST interoperability views <lost-views>` (Legal, Organisational,
   Semantic, Technical).
 
 - Use of ArchiMate as the architecture ontology.
@@ -245,5 +276,5 @@ administration or organisational cluster. It focuses on:
 - Tailored modelling choices that remain compatible with ELAP and LOST
   views.
 
-Gradual adoption of mandatory conformance elements according to
-organisational maturity.
+- Gradual adoption of mandatory conformance elements according to
+  organisational maturity.

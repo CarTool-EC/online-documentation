@@ -1,0 +1,18 @@
+{% extends "!layout.html" %}
+
+{%- block sidebartitle %}
+  {#- Same as the theme, but the logo carries the title as its alt text,
+      so screen readers announce the specification name, not "Logo" #}
+  <a href="{{ pathto(root_doc) }}" class="eira-home">
+    <img src="{{ logo_url }}" class="logo" alt="{{ project|e }} – home"/>
+  </a>
+  {%- include "searchbox.html" %}
+  {%- if version %}
+  <div class="sidebar-version">EIRA &amp; eGovERA v{{ version }}</div>
+  {%- endif %}
+{%- endblock %}
+
+{%- block footer %}
+  {{ super() }}
+  <a class="eira-top" href="#" aria-label="Back to top" title="Back to top">&#8593;</a>
+{%- endblock %}

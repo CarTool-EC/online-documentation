@@ -1,13 +1,21 @@
 Appendices
 ==========
 
+.. contents:: On this page
+   :local:
+   :depth: 1
+   :class: eira-toc
+   :backlinks: none
+
+.. _glossary-of-abbs:
+
 Glossary of ABBs
 ----------------
 
-EIRA v7.0.0 — Architecture Building Blocks
+EIRA |eira-version| — Architecture Building Blocks
 --------------------------------------------------
 
-This page lists all Architecture Building Blocks (ABBs) defined in EIRA v7.0.0,
+This page lists all Architecture Building Blocks (ABBs) defined in EIRA |eira-version|,
 organised by view following the LOST interoperability layers.
 
 .. dropdown:: Legal View
@@ -180,7 +188,7 @@ organised by view following the LOST interoperability layers.
       - http://data.europa.eu/dr8/ControlledVocabularyDataObject
     * - Data
       - http://data.europa.eu/dr8/DataDataObject
-    * - Data & Data Intances Enablers
+    * - Data & Data Instances Enablers
       - http://data.europa.eu/dr8/DataAndDataInstancesEnablersGrouping
     * - Data Exposure Enablers
       - http://data.europa.eu/dr8/DataExposureEnablersGrouping
@@ -1193,77 +1201,77 @@ organised by view following the LOST interoperability layers.
 Abbreviations list
 ------------------
 
-+----------+----------------------+-----------------------------------+
-| Abbr     | Term                 | Description                       |
-| eviation |                      |                                   |
-+==========+======================+===================================+
-| ABB      | Architecture         | Abstract, reusable element        |
-|          | Building Block       | defining required capabilities.   |
-+----------+----------------------+-----------------------------------+
-| AIM      | Architecture         | Method structuring architecture   |
-|          | Implementation       | lifecycle phases and processes.   |
-|          | Method               |                                   |
-+----------+----------------------+-----------------------------------+
-| COTS     | Commercial           | Proprietary software product used |
-|          | Off-The-Shelf        | for implementation.               |
-+----------+----------------------+-----------------------------------+
-| DBC      | Digital Business     | Capability required to support    |
-|          | Capability           | digital public services.          |
-+----------+----------------------+-----------------------------------+
-| DPS      | Digital Public       | Service delivered by public       |
-|          | Service              | administrations using ICT.        |
-+----------+----------------------+-----------------------------------+
-| eGovERA  | eGovernment European | Extension of EIRA providing more  |
-|          | Reference            | detailed and domain-specific      |
-|          | Architecture         | architectures.                    |
-+----------+----------------------+-----------------------------------+
-| EIF      | European             | Framework for enabling            |
-|          | Interoperability     | interoperable digital public      |
-|          | Framework            | services across the EU.           |
-+----------+----------------------+-----------------------------------+
-| EIRA     | European             | Reference architecture defining   |
-|          | Interoperability     | interoperability capabilities and |
-|          | Reference            | building blocks.                  |
-|          | Architecture         |                                   |
-+----------+----------------------+-----------------------------------+
-| ELAP     | European Library of  | Repository of architecture        |
-|          | Architecture         | principles supporting EIRA and    |
-|          | Principles           | eGovERA.                          |
-+----------+----------------------+-----------------------------------+
-| GITB     | Generic              | Standardised framework for        |
-|          | Interoperability     | interoperability testing.         |
-|          | Test Bed             |                                   |
-+----------+----------------------+-----------------------------------+
-| IDS      | Interoperability     | Technical service supporting data |
-|          | Data Service         | exchange.                         |
-+----------+----------------------+-----------------------------------+
-| IMM      | Interoperability     | Tool for assessing                |
-|          | Maturity Model       | interoperability maturity.        |
-+----------+----------------------+-----------------------------------+
-| NIFO     | National             | Provides country insights and     |
-|          | Interoperability     | best practices.                   |
-|          | Framework            |                                   |
-|          | Observatory          |                                   |
-+----------+----------------------+-----------------------------------+
-| OSS      | Open-Source Software | Software with publicly available  |
-|          |                      | source code.                      |
-+----------+----------------------+-----------------------------------+
-| RA       | Reference            | A standardised architectural      |
-|          | Architecture         | framework                         |
-+----------+----------------------+-----------------------------------+
-| SAF      | Solution             | Framework guiding problem         |
-|          | Architecture         | analysis and solution design.     |
-|          | Framework            |                                   |
-+----------+----------------------+-----------------------------------+
-| SBB      | Solution Building    | Concrete implementation of one or |
-|          | Block                | more ABBs.                        |
-+----------+----------------------+-----------------------------------+
-| SOA      | Service-Oriented     | Architectural style based on      |
-|          | Architecture         | loosely coupled services.         |
-+----------+----------------------+-----------------------------------+
-| TDL      | Test Description     | Language used to define test      |
-|          | Language             | cases in GITB.                    |
-+----------+----------------------+-----------------------------------+
++--------------+----------------------+-----------------------------------+
+| Abbreviation | Term                 | Description                       |
+|              |                      |                                   |
++==============+======================+===================================+
+| ABB          | Architecture         | Abstract, reusable element        |
+|              | Building Block       | defining required capabilities.   |
++--------------+----------------------+-----------------------------------+
+| AIM          | Architecture         | Method structuring architecture   |
+|              | Implementation       | lifecycle phases and processes.   |
+|              | Method               |                                   |
++--------------+----------------------+-----------------------------------+
+| COTS         | Commercial           | Proprietary software product used |
+|              | Off-The-Shelf        | for implementation.               |
++--------------+----------------------+-----------------------------------+
+| DBC          | Digital Business     | Capability required to support    |
+|              | Capability           | digital public services.          |
++--------------+----------------------+-----------------------------------+
+| DPS          | Digital Public       | Service delivered by public       |
+|              | Service              | administrations using ICT.        |
++--------------+----------------------+-----------------------------------+
+| eGovERA      | eGovernment European | Extension of EIRA providing more  |
+|              | Reference            | detailed and domain-specific      |
+|              | Architecture         | architectures.                    |
++--------------+----------------------+-----------------------------------+
+| EIF          | European             | Framework for enabling            |
+|              | Interoperability     | interoperable digital public      |
+|              | Framework            | services across the EU.           |
++--------------+----------------------+-----------------------------------+
+| EIRA         | European             | Reference architecture defining   |
+|              | Interoperability     | interoperability capabilities and |
+|              | Reference            | building blocks.                  |
+|              | Architecture         |                                   |
++--------------+----------------------+-----------------------------------+
+| ELAP         | European Library of  | Repository of architecture        |
+|              | Architecture         | principles supporting EIRA and    |
+|              | Principles           | eGovERA.                          |
++--------------+----------------------+-----------------------------------+
+| GITB         | Generic              | Standardised framework for        |
+|              | Interoperability     | interoperability testing.         |
+|              | Test Bed             |                                   |
++--------------+----------------------+-----------------------------------+
+| IDS          | Interoperability     | Technical service supporting data |
+|              | Data Service         | exchange.                         |
++--------------+----------------------+-----------------------------------+
+| IMM          | Interoperability     | Tool for assessing                |
+|              | Maturity Model       | interoperability maturity.        |
++--------------+----------------------+-----------------------------------+
+| NIFO         | National             | Provides country insights and     |
+|              | Interoperability     | best practices.                   |
+|              | Framework            |                                   |
+|              | Observatory          |                                   |
++--------------+----------------------+-----------------------------------+
+| OSS          | Open-Source Software | Software with publicly available  |
+|              |                      | source code.                      |
++--------------+----------------------+-----------------------------------+
+| RA           | Reference            | A standardised architectural      |
+|              | Architecture         | framework                         |
++--------------+----------------------+-----------------------------------+
+| SAF          | Solution             | Framework guiding problem         |
+|              | Architecture         | analysis and solution design.     |
+|              | Framework            |                                   |
++--------------+----------------------+-----------------------------------+
+| SBB          | Solution Building    | Concrete implementation of one or |
+|              | Block                | more ABBs.                        |
++--------------+----------------------+-----------------------------------+
+| SOA          | Service-Oriented     | Architectural style based on      |
+|              | Architecture         | loosely coupled services.         |
++--------------+----------------------+-----------------------------------+
+| TDL          | Test Description     | Language used to define test      |
+|              | Language             | cases in GITB.                    |
++--------------+----------------------+-----------------------------------+
 
 Templates for ABB/SBB definition and capability assessment.
 -----------------------------------------------------------
@@ -1330,7 +1338,7 @@ Reference Architecture adds:
 |                  |                                | highlighting its contribution |
 |                  |                                | to interoperability outcomes. |
 +------------------+--------------------------------+-------------------------------+
-| Addtitional      | skos:note                      | Provides additional           |
+| Additional       | skos:note                      | Provides additional           |
 | Information      |                                | explanatory information,      |
 |                  |                                | remarks, or clarifications    |
 |                  |                                | that do not form part of the  |
@@ -1445,7 +1453,7 @@ within EIRA.
 |                  |                       | highlighting its contribution |
 |                  |                       | to interoperability outcomes. |
 +------------------+-----------------------+-------------------------------+
-| Addtitional      | skos:note             | Provides additional           |
+| Additional       | skos:note             | Provides additional           |
 | Information      |                       | explanatory information,      |
 |                  |                       | remarks, or clarifications    |
 |                  |                       | that do not form part of the  |
@@ -1485,7 +1493,7 @@ within EIRA.
 |                  |                       | element belongs. The value is |
 |                  |                       | expressed in camelCase for    |
 |                  |                       | machine readability (e.g.     |
-|                  |                       | Technical Application, Legal, |
+|                  |                       | technicalApplication, legal,  |
 |                  |                       | etc.).                        |
 +------------------+-----------------------+-------------------------------+
 
@@ -1496,7 +1504,7 @@ The Reference Architecture include the Persistent URI (PURI), as can be
 read in the tables above. It was requested to The Publications Office of
 the European Union, and follows the following schema:
 
-`http://data.europa.eu/dr8/ <http://data.europa.eu/dr8/LegalActRequirement>`__
+http://data.europa.eu/dr8/
 
 This is the root for the EIRA, and the PURIs for the different ABBs are
 build upon that, specifically adding the element name and the element
@@ -1506,9 +1514,11 @@ http://data.europa.eu/dr8/LegalActRequirement
 
 In the case of eGovERA Business Agnostic and the domain specific
 reference architecture, the PURI builds on the EIRA one, adding
-“/egovera/elementNameElement type. An example:
+``/egovera/{Name}{ArchiMateType}``. An example:
 
 http://data.europa.eu/dr8/egovera/EuropeanInteroperabilityTestBedApplicationService
+
+.. _normative-references:
 
 Normative References
 --------------------
