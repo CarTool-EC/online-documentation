@@ -1,0 +1,236 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="./">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EIRA &amp; eGovERA Specification &mdash; Reference Architecture Specification: EIRA &amp; eGovERA – release 1.0.0</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
+      <link rel="stylesheet" type="text/css" href="_static/custom.css?v=89e2af79" />
+
+  
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=8d563738"></script>
+      <script src="_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+      <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
+    <script src="_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="1. Introduction" href="introduction.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search"  style="background: #1F6696" >
+  <a href="#" class="eira-home">
+    <img src="_static/logo.png" class="logo" alt="Reference Architecture Specification: EIRA &amp; eGovERA – home"/>
+  </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+  <div class="sidebar-version">EIRA &amp; eGovERA v7.0.0</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+<li class="toctree-l1"><a class="reference internal" href="introduction.html">1. Introduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="conceptual-foundations.html">2. Conceptual Foundations</a></li>
+<li class="toctree-l1"><a class="reference internal" href="architecture-building-blocks-abbs.html">3. Architecture Building Blocks (ABBs)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference-architecture-views-viewpoints.html">4. Reference Architecture Views &amp; Viewpoints</a></li>
+<li class="toctree-l1"><a class="reference internal" href="architecture-patterns-case-studies.html">5. Architecture Patterns &amp; Case Studies</a></li>
+<li class="toctree-l1"><a class="reference internal" href="solution-building-blocks-sbbs.html">6. Solution Building Blocks (SBBs)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="governance-lifecycle.html">7. Governance &amp; Lifecycle</a></li>
+<li class="toctree-l1"><a class="reference internal" href="validation-conformance-compliance-testing.html">8. Validation, Conformance &amp; Compliance Testing</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Additional Resources</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="appendices.html">Appendices</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu"  style="background: #1F6696" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="#">Reference Architecture Specification: EIRA & eGovERA</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content style-external-links">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="#" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active">EIRA &amp; eGovERA Specification</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="_sources/index.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="eira-egovera-specification">
+<h1>EIRA &amp; eGovERA Specification<a class="headerlink" href="#eira-egovera-specification" title="Link to this heading"></a></h1>
+<div class="eira-hero docutils container">
+<div class="eira-kicker docutils container">
+<p>Reference Architecture Specification</p>
+</div>
+<div class="eira-lead docutils container">
+<p>Welcome to the specification of the European Interoperability Reference Architecture (EIRA) and the eGovernment European Reference Architecture (eGovERA).</p>
+</div>
+<p>This specification documents the European Interoperability Reference
+Architecture, eGovERA included: its views, building blocks, architecture
+patterns and modelling conventions.</p>
+<div class="eira-applies docutils container">
+<p>Specification release 1.0.0 · Applies to EIRA v7.0.0 and eGovERA v7.0.0</p>
+</div>
+</div>
+<p class="eira-group group-start rubric">Getting started</p>
+<div class="sd-container-fluid sd-sphinx-override sd-mb-4 eira-tiles docutils">
+<div class="sd-row sd-row-cols-1 sd-row-cols-xs-1 sd-row-cols-sm-1 sd-row-cols-md-2 sd-row-cols-lg-2 sd-g-2 sd-g-xs-2 sd-g-sm-2 sd-g-md-2 sd-g-lg-2 docutils">
+<div class="sd-col sd-d-flex-row docutils">
+<div class="sd-card sd-sphinx-override sd-w-100 sd-shadow-none sd-card-hover eira-tile tile-start docutils">
+<div class="sd-card-body docutils">
+<div class="sd-card-title sd-font-weight-bold docutils">
+<span class="tile-no">1</span> Introduction</div>
+<p class="sd-card-text">Purpose of this Specification · Scope · Target Audience</p>
+</div>
+<a class="sd-stretched-link sd-hide-link-text reference internal" href="introduction.html"><span class="doc">Introduction</span></a></div>
+</div>
+<div class="sd-col sd-d-flex-row docutils">
+<div class="sd-card sd-sphinx-override sd-w-100 sd-shadow-none sd-card-hover eira-tile tile-start docutils">
+<div class="sd-card-body docutils">
+<div class="sd-card-title sd-font-weight-bold docutils">
+<span class="tile-no">2</span> Conceptual Foundations</div>
+<p class="sd-card-text">Use cases for the Reference Architectures · Unit of analysis</p>
+</div>
+<a class="sd-stretched-link sd-hide-link-text reference internal" href="conceptual-foundations.html"><span class="doc">Conceptual Foundations</span></a></div>
+</div>
+</div>
+</div>
+<p class="eira-group group-design rubric">Architecture &amp; design</p>
+<div class="sd-container-fluid sd-sphinx-override sd-mb-4 eira-tiles docutils">
+<div class="sd-row sd-row-cols-1 sd-row-cols-xs-1 sd-row-cols-sm-1 sd-row-cols-md-2 sd-row-cols-lg-2 sd-g-2 sd-g-xs-2 sd-g-sm-2 sd-g-md-2 sd-g-lg-2 docutils">
+<div class="sd-col sd-d-flex-row docutils">
+<div class="sd-card sd-sphinx-override sd-w-100 sd-shadow-none sd-card-hover eira-tile tile-design docutils">
+<div class="sd-card-body docutils">
+<div class="sd-card-title sd-font-weight-bold docutils">
+<span class="tile-no">3</span> Architecture Building Blocks</div>
+<p class="sd-card-text">Definition and role of Architecture Building Blocks</p>
+</div>
+<a class="sd-stretched-link sd-hide-link-text reference internal" href="architecture-building-blocks-abbs.html"><span class="doc">Architecture Building Blocks (ABBs)</span></a></div>
+</div>
+<div class="sd-col sd-d-flex-row docutils">
+<div class="sd-card sd-sphinx-override sd-w-100 sd-shadow-none sd-card-hover eira-tile tile-design docutils">
+<div class="sd-card-body docutils">
+<div class="sd-card-title sd-font-weight-bold docutils">
+<span class="tile-no">4</span> Views &amp; Viewpoints</div>
+<p class="sd-card-text">Views · Viewpoints</p>
+</div>
+<a class="sd-stretched-link sd-hide-link-text reference internal" href="reference-architecture-views-viewpoints.html"><span class="doc">Reference Architecture Views &amp; Viewpoints</span></a></div>
+</div>
+<div class="sd-col sd-d-flex-row docutils">
+<div class="sd-card sd-sphinx-override sd-w-100 sd-shadow-none sd-card-hover eira-tile tile-design docutils">
+<div class="sd-card-body docutils">
+<div class="sd-card-title sd-font-weight-bold docutils">
+<span class="tile-no">5</span> Patterns &amp; Case Studies</div>
+<p class="sd-card-text">Architecture patterns · Case studies</p>
+</div>
+<a class="sd-stretched-link sd-hide-link-text reference internal" href="architecture-patterns-case-studies.html"><span class="doc">Architecture Patterns &amp; Case Studies</span></a></div>
+</div>
+<div class="sd-col sd-d-flex-row docutils">
+<div class="sd-card sd-sphinx-override sd-w-100 sd-shadow-none sd-card-hover eira-tile tile-design docutils">
+<div class="sd-card-body docutils">
+<div class="sd-card-title sd-font-weight-bold docutils">
+<span class="tile-no">6</span> Solution Building Blocks</div>
+<p class="sd-card-text">SBBs as COTS, OSS or complete solutions</p>
+</div>
+<a class="sd-stretched-link sd-hide-link-text reference internal" href="solution-building-blocks-sbbs.html"><span class="doc">Solution Building Blocks (SBBs)</span></a></div>
+</div>
+</div>
+</div>
+<p class="eira-group group-gov rubric">Implementation &amp; governance</p>
+<div class="sd-container-fluid sd-sphinx-override sd-mb-4 eira-tiles docutils">
+<div class="sd-row sd-row-cols-1 sd-row-cols-xs-1 sd-row-cols-sm-1 sd-row-cols-md-2 sd-row-cols-lg-2 sd-g-2 sd-g-xs-2 sd-g-sm-2 sd-g-md-2 sd-g-lg-2 docutils">
+<div class="sd-col sd-d-flex-row docutils">
+<div class="sd-card sd-sphinx-override sd-w-100 sd-shadow-none sd-card-hover eira-tile tile-gov docutils">
+<div class="sd-card-body docutils">
+<div class="sd-card-title sd-font-weight-bold docutils">
+<span class="tile-no">7</span> Governance &amp; Lifecycle</div>
+<p class="sd-card-text">Semantic versioning Scheme · Community feedback mechanisms</p>
+</div>
+<a class="sd-stretched-link sd-hide-link-text reference internal" href="governance-lifecycle.html"><span class="doc">Governance &amp; Lifecycle</span></a></div>
+</div>
+<div class="sd-col sd-d-flex-row docutils">
+<div class="sd-card sd-sphinx-override sd-w-100 sd-shadow-none sd-card-hover eira-tile tile-gov docutils">
+<div class="sd-card-body docutils">
+<div class="sd-card-title sd-font-weight-bold docutils">
+<span class="tile-no">8</span> Validation &amp; Conformance</div>
+<p class="sd-card-text">Conformance Levels · Compliance Profiles</p>
+</div>
+<a class="sd-stretched-link sd-hide-link-text reference internal" href="validation-conformance-compliance-testing.html"><span class="doc">Validation, Conformance &amp; Compliance Testing</span></a></div>
+</div>
+</div>
+</div>
+<p class="eira-group group-ref rubric">Additional resources</p>
+<div class="sd-container-fluid sd-sphinx-override sd-mb-4 eira-tiles docutils">
+<div class="sd-row sd-row-cols-1 sd-row-cols-xs-1 sd-row-cols-sm-1 sd-row-cols-md-2 sd-row-cols-lg-2 sd-g-2 sd-g-xs-2 sd-g-sm-2 sd-g-md-2 sd-g-lg-2 docutils">
+<div class="sd-col sd-d-flex-row docutils">
+<div class="sd-card sd-sphinx-override sd-w-100 sd-shadow-none sd-card-hover eira-tile tile-ref docutils">
+<div class="sd-card-body docutils">
+<div class="sd-card-title sd-font-weight-bold docutils">
+<span class="tile-no">A</span> Appendices</div>
+<p class="sd-card-text">Glossary of ABBs · Abbreviations list · Normative References</p>
+</div>
+<a class="sd-stretched-link sd-hide-link-text reference internal" href="appendices.html"><span class="doc">Appendices</span></a></div>
+</div>
+</div>
+</div>
+<div class="toctree-wrapper compound">
+</div>
+<div class="toctree-wrapper compound">
+</div>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="introduction.html" class="btn btn-neutral float-right" title="1. Introduction" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2026, European Commission, DIGIT.</p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script>
+   
+  <a class="eira-top" href="#" aria-label="Back to top" title="Back to top">&#8593;</a>
+
+</body>
+</html>

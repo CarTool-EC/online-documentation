@@ -1,0 +1,164 @@
+/* ===== Layout ===== */
+
+.wy-body-for-nav {
+    background: #ffffff;
+}
+
+.wy-nav-content-wrapper {
+    background: transparent;
+}
+
+.wy-nav-content {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 3rem 4rem;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+/* ===== Typography spacing ===== */
+
+div.body {
+    max-width: none !important;
+}
+
+.rst-content {
+    line-height: 1.75;
+    font-size: 16px;
+}
+
+.rst-content h1,
+.rst-content h2,
+.rst-content h3 {
+    font-weight: 600;
+    letter-spacing: -0.02em;
+}
+
+/* ===== Sidebar ===== */
+
+.wy-side-nav-search {
+    background-color: #011E2E;
+    padding: 1.5rem 1rem;
+}
+
+.wy-side-nav-search img.logo {
+    max-width: 220px;
+    padding: 0;
+}
+
+/* The title is given by the logo's alt text (see _templates/layout.html) */
+.wy-side-nav-search>a.eira-home {
+    display: block;
+}
+
+/* ===== Navigation ===== */
+
+.wy-nav-side {
+    box-shadow: none;
+    border-right: 1px solid #e8e8e8;
+}
+
+.wy-menu-vertical a {
+    color: #d6dde3;
+    font-size: 14px;
+}
+
+.wy-menu-vertical a:hover {
+    background: rgba(255, 255, 255, 0.06);
+}
+
+.wy-menu-vertical li.current>a {
+    background: transparent;
+    color: #212121;
+    border: none;
+}
+
+/* ===== Content ===== */
+
+.rst-content code.literal,
+.rst-content tt.literal {
+    border-radius: 6px;
+    padding: 2px 6px;
+}
+
+.rst-content pre.literal-block,
+.rst-content div[class^='highlight'] {
+    border-radius: 10px;
+    border: none;
+}
+
+.wy-table-responsive table td,
+.wy-table-responsive table th {
+    white-space: normal !important;
+}
+
+.rst-content table.docutils {
+    width: 100%;
+}
+
+/* ===== Sidebar version label ===== */
+
+.wy-side-nav-search .sidebar-version {
+    margin-top: 0.75rem;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 400;
+}
+
+/* ===== Look and feel: banner, tiles, cards, reading comfort ===== */
+/* One shared column (720px) for text, headings, tables and figures */
+.wy-nav-content { border-radius:0; box-shadow:none; box-sizing:border-box; max-width:848px; margin:0; }
+.rst-content h1 { color:#011E2E; }
+.rst-content h2 { color:#011E2E; border-bottom:1px solid #dfe5ea; padding-bottom:.35rem; }
+/* Soft blue banner: light background, dark blue text (contrast above 7:1) */
+.eira-hero { background:#EAF2F9; color:#1E3A52; padding:2rem 2.25rem; border-radius:10px; border-left:6px solid #1F6696; margin-bottom:1.75rem; }
+.eira-hero p { margin-bottom:.6rem; color:#1E3A52; }
+.eira-hero .eira-kicker p { color:#1F6696; font-weight:700; font-size:14px; text-transform:uppercase; letter-spacing:.04em; }
+.eira-hero .eira-lead p { color:#0B2E4A; font-size:24px; line-height:1.35; font-weight:600; }
+.eira-hero .eira-applies p { color:#1E3A52; font-size:14px; margin:1rem 0 0; padding-top:.75rem; border-top:1px solid #C5D9EA; }
+.eira-tile.sd-card { border:1px solid #d5dde3; border-left:5px solid var(--c,#5b6b77); border-radius:8px; background:var(--b,#f5f7f9); height:100%; }
+.eira-tile.sd-card:hover { border-color:var(--c); transform:none; }
+.eira-tile .sd-card-title { color:#011E2E; font-size:16px; margin-bottom:.25rem!important; }
+.eira-tile .sd-card-text { color:#33434f; font-size:14.5px; line-height:1.5; margin:0; }
+.eira-tile .tile-no { display:inline-block; min-width:26px; height:26px; line-height:26px; border-radius:13px; text-align:center; background:var(--c); color:#fff; font-size:13px; margin-right:6px; }
+.eira-tile a.sd-stretched-link:focus-visible { outline:3px solid #0a5bb5; }
+.rst-content p.eira-group { color:var(--c); font-weight:700; font-size:16px; margin:1.5rem 0 .5rem; padding-left:.75rem; border-left:5px solid var(--c); }
+.group-start{--c:#2f7d4f} .group-design{--c:#1f5f9e} .group-gov{--c:#5a4a9c} .group-ref{--c:#5b6b77}
+.tile-start{--c:#2f7d4f;--b:#eef7f1} .tile-design{--c:#1f5f9e;--b:#eef4fa} .tile-gov{--c:#5a4a9c;--b:#f2f0fa} .tile-ref{--c:#5b6b77;--b:#f4f6f8}
+.lost-l{--c:#8a5a00;--b:#fdf6e7} .lost-o{--c:#2f7d4f;--b:#eef7f1} .lost-s{--c:#1f5f9e;--b:#eef4fa} .lost-t{--c:#5a4a9c;--b:#f2f0fa}
+.lvl-m{--c:#a32020;--b:#fcf0f0} .lvl-r{--c:#1f5f9e;--b:#eef4fa} .lvl-o{--c:#5b6b77;--b:#f4f6f8}
+.rst-content figure img { max-width:100%; height:auto!important; border:1px solid #dfe5ea; border-radius:6px; padding:8px; background:#fff; }
+.rst-content figcaption { font-size:14px; color:#4a5a66; text-align:center; }
+
+/* Link colours: at least 4.5:1 on white (WCAG AA) */
+.rst-content a { color:#1F6696; }
+.rst-content a:visited { color:#7d3c98; }
+.wy-nav-top { background:#1F6696; }
+footer, footer p { color:#595959; }
+.rst-content code.literal { color:#a32020; }
+
+/* ===== Readability: headings, page contents, back to top ===== */
+.rst-content h1{font-size:2rem;margin-bottom:1.5rem}
+.rst-content h2{font-size:1.5rem;margin-top:3rem}
+.rst-content h3{font-size:1.2rem;margin-top:2.25rem}
+.rst-content h4{font-size:1.05rem;margin-top:1.75rem}
+.rst-content .eira-toc{border:1px solid #d5dde3;border-left:5px solid #1F6696;border-radius:8px;background:#f5f8fa;padding:1rem 1.25rem;margin:0 0 2rem}
+.rst-content .eira-toc .topic-title{font-weight:700;margin-bottom:.4rem;color:#011E2E}
+.rst-content .eira-toc ul{margin-bottom:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.eira-top{position:fixed;right:.6rem;bottom:1.5rem;width:40px;height:40px;line-height:40px;text-align:center;background:#011E2E;color:#fff!important;border-radius:20px;font-size:18px;z-index:50}
+.eira-top:focus-visible{outline:3px solid #FFD617}
+@media print{.eira-top{display:none}}
+
+@media (max-width:1180px){.eira-top{position:static;display:block;margin:1rem auto}}
+
+/* Diagrams: show that a click opens the full-size image */
+.rst-content figure a.image-reference { position:relative; display:inline-block; padding-top:40px; cursor:zoom-in; }
+.rst-content figure a.image-reference::after { content:""; position:absolute; top:2px; right:0; width:34px; height:34px; border-radius:17px; background:#011E2E url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.5' stroke-linecap='round'%3E%3Ccircle cx='10.5' cy='10.5' r='6'/%3E%3Cpath d='M15 15l5 5M10.5 8v5M8 10.5h5'/%3E%3C/svg%3E") center/22px no-repeat; }
+.rst-content figure a.image-reference:focus-visible { outline:3px solid #0a5bb5; outline-offset:2px; }
+@media print { .rst-content figure a.image-reference::after { display:none; } }
+
+/* Appendices: slightly smaller web addresses so fewer of them split */
+.rst-content details.sd-dropdown table td:nth-child(2) p, .rst-content details.sd-dropdown table td:nth-child(2) a { font-size:13px; }

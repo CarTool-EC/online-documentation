@@ -1,0 +1,579 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="./">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>4. Reference Architecture Views &amp; Viewpoints &mdash; Reference Architecture Specification: EIRA &amp; eGovERA – release 1.0.0</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
+      <link rel="stylesheet" type="text/css" href="_static/custom.css?v=89e2af79" />
+
+  
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=8d563738"></script>
+      <script src="_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+      <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
+    <script src="_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="5. Architecture Patterns &amp; Case Studies" href="architecture-patterns-case-studies.html" />
+    <link rel="prev" title="3. Architecture Building Blocks (ABBs)" href="architecture-building-blocks-abbs.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search"  style="background: #1F6696" >
+  <a href="index.html" class="eira-home">
+    <img src="_static/logo.png" class="logo" alt="Reference Architecture Specification: EIRA &amp; eGovERA – home"/>
+  </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+  <div class="sidebar-version">EIRA &amp; eGovERA v7.0.0</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="introduction.html">1. Introduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="conceptual-foundations.html">2. Conceptual Foundations</a></li>
+<li class="toctree-l1"><a class="reference internal" href="architecture-building-blocks-abbs.html">3. Architecture Building Blocks (ABBs)</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">4. Reference Architecture Views &amp; Viewpoints</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#views">4.1. Views</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#legal-view">4.1.1. Legal view</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#organisational-view">4.1.2. Organisational view</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#semantic-view">4.1.3. Semantic view</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#technical-view-application-and-infrastructure">4.1.4. Technical view, Application and Infrastructure</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#application-view">4.1.4.1. Application view</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#infrastructure-view">4.1.4.2. Infrastructure view</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#viewpoints">4.2. Viewpoints</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#interoperability-dimensions-viewpoints">4.2.1. Interoperability Dimensions viewpoints</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#other-viewpoints-defined-in-eira">4.2.2. Other viewpoints defined in EIRA</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#core-viewpoints">4.3. Core viewpoints</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#legal-core-viewpoint">4.3.1. Legal Core viewpoint</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#organisational-core-viewpoint">4.3.2. Organisational Core viewpoint</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#semantic-core-viewpoint">4.3.3. Semantic Core viewpoint</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#technical-application-core-viewpoint">4.3.4. Technical – Application Core viewpoint</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#views-and-viewpoints-differences-and-purposes">4.4. Views and viewpoints, differences and purposes</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="architecture-patterns-case-studies.html">5. Architecture Patterns &amp; Case Studies</a></li>
+<li class="toctree-l1"><a class="reference internal" href="solution-building-blocks-sbbs.html">6. Solution Building Blocks (SBBs)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="governance-lifecycle.html">7. Governance &amp; Lifecycle</a></li>
+<li class="toctree-l1"><a class="reference internal" href="validation-conformance-compliance-testing.html">8. Validation, Conformance &amp; Compliance Testing</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Additional Resources</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="appendices.html">Appendices</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu"  style="background: #1F6696" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">Reference Architecture Specification: EIRA & eGovERA</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content style-external-links">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active"><span class="section-number">4. </span>Reference Architecture Views &amp; Viewpoints</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="_sources/reference-architecture-views-viewpoints.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="reference-architecture-views-viewpoints">
+<h1><span class="section-number">4. </span>Reference Architecture Views &amp; Viewpoints<a class="headerlink" href="#reference-architecture-views-viewpoints" title="Link to this heading"></a></h1>
+<nav class="contents eira-toc local" id="on-this-page">
+<p class="topic-title">On this page</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#views" id="id22">Views</a></p></li>
+<li><p><a class="reference internal" href="#viewpoints" id="id23">Viewpoints</a></p></li>
+<li><p><a class="reference internal" href="#core-viewpoints" id="id24">Core viewpoints</a></p></li>
+<li><p><a class="reference internal" href="#views-and-viewpoints-differences-and-purposes" id="id25">Views and viewpoints, differences and purposes</a></p></li>
+</ul>
+</nav>
+<p>The European Interoperability Reference Architecture organises its building blocks and their relationships through four complementary architectural views, known as the LOST views: Legal, Organisational, Semantic, and Technical. These views provide a structured approach to addressing the multidimensional nature of interoperability in European public administrations, ensuring that digital services can effectively interact across organisational, jurisdictional, and technical boundaries.</p>
+<p>Each view addresses a distinct aspect of interoperability challenges whilst maintaining coherence with the overall architecture. As a summary of what is later described: the Legal view encompasses regulatory requirements, governance frameworks, and compliance considerations that enable lawful cross-border data exchange. The Organisational view defines the business processes, roles, and collaborative arrangements necessary for coordinated service delivery. The Semantic view ensures shared understanding of information through standardised vocabularies, data models, and agreed meanings. The Technical view addresses the infrastructure, applications, and technical standards that enable system-to-system communication and data exchange.</p>
+<p>This chapter also describes the viewpoints defined in EIRA. The difference between views and viewpoints is explained in <a class="reference internal" href="#views-vs-viewpoints"><span class="std std-ref">Views and viewpoints, differences and purposes</span></a>.</p>
+<section id="views">
+<span id="lost-views"></span><h2><span class="section-number">4.1. </span>Views<a class="headerlink" href="#views" title="Link to this heading"></a></h2>
+<p>As introduced, EIRA is composed of the four views defined in EIF (LOST): Legal, Organisational, Semantic and Technical. Each view represents a perspective focusing on a particular dimension of interoperability and encompasses the <a class="reference internal" href="architecture-building-blocks-abbs.html"><span class="doc">building blocks</span></a> relevant to that dimension.</p>
+<div class="sd-container-fluid sd-sphinx-override sd-mb-4 eira-tiles docutils">
+<div class="sd-row sd-row-cols-1 sd-row-cols-xs-1 sd-row-cols-sm-2 sd-row-cols-md-4 sd-row-cols-lg-4 sd-g-2 sd-g-xs-2 sd-g-sm-2 sd-g-md-2 sd-g-lg-2 docutils">
+<div class="sd-col sd-d-flex-row docutils">
+<div class="sd-card sd-sphinx-override sd-w-100 sd-shadow-none eira-tile lost-l docutils">
+<div class="sd-card-body docutils">
+<div class="sd-card-title sd-font-weight-bold docutils">
+Legal</div>
+<p class="sd-card-text">regulatory requirements, governance frameworks, and compliance considerations</p>
+</div>
+</div>
+</div>
+<div class="sd-col sd-d-flex-row docutils">
+<div class="sd-card sd-sphinx-override sd-w-100 sd-shadow-none eira-tile lost-o docutils">
+<div class="sd-card-body docutils">
+<div class="sd-card-title sd-font-weight-bold docutils">
+Organisational</div>
+<p class="sd-card-text">business processes, roles, and collaborative arrangements</p>
+</div>
+</div>
+</div>
+<div class="sd-col sd-d-flex-row docutils">
+<div class="sd-card sd-sphinx-override sd-w-100 sd-shadow-none eira-tile lost-s docutils">
+<div class="sd-card-body docutils">
+<div class="sd-card-title sd-font-weight-bold docutils">
+Semantic</div>
+<p class="sd-card-text">standardised vocabularies, data models, and agreed meanings</p>
+</div>
+</div>
+</div>
+<div class="sd-col sd-d-flex-row docutils">
+<div class="sd-card sd-sphinx-override sd-w-100 sd-shadow-none eira-tile lost-t docutils">
+<div class="sd-card-body docutils">
+<div class="sd-card-title sd-font-weight-bold docutils">
+Technical</div>
+<p class="sd-card-text">infrastructure, applications, and technical standards</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<section id="legal-view">
+<span id="id1"></span><h3><span class="section-number">4.1.1. </span>Legal view<a class="headerlink" href="#legal-view" title="Link to this heading"></a></h3>
+<p>The <strong>Legal view</strong> addresses the legislative and regulatory framework within which digital public services must operate, capturing legal constraints, compliance obligations, and the legal instruments that enable or constrain interoperability. This view encompasses ABBs related to legislation, regulations, agreements, and legal frameworks that govern data sharing, service provision, cross-border cooperation, and citizen rights.</p>
+<p>Legal interoperability ensures that organizations can exchange information and collaborate across jurisdictional boundaries while respecting different legal frameworks and meeting mandatory compliance requirements.</p>
+<p>The Legal view includes instruments such as:</p>
+<ul class="simple">
+<li><p>data protection regulations including GDPR</p></li>
+<li><p>sector-specific legislation</p></li>
+<li><p>cross-border legal agreements enabling mutual recognition of documents and decisions</p></li>
+<li><p>accessibility requirements</p></li>
+<li><p>intellectual property constraints</p></li>
+</ul>
+<p>EIRA provides several viewpoints that offer a more focused and detailed lens on the legal building blocks as well as how they are combined with the remaining views in EIRA.</p>
+<figure class="align-center" id="id6">
+<a class="reference internal image-reference" href="_images/eira-legal-view.png"><img alt="EIRA Legal view. Legal governance content on the left, legal functional content on the right, and the elements shared by all views in the middle." src="_images/eira-legal-view.png" style="width: 100%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figure 6 </span><span class="caption-text">Legal view</span><a class="headerlink" href="#id6" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+</section>
+<section id="organisational-view">
+<span id="id2"></span><h3><span class="section-number">4.1.2. </span>Organisational view<a class="headerlink" href="#organisational-view" title="Link to this heading"></a></h3>
+<p>The <strong>Organisational View</strong> models how organizations define roles and responsibilities, establish governance mechanisms, and collaborate to deliver digital public services.</p>
+<p>This view models:</p>
+<ul class="simple">
+<li><p><strong>Digital Business Capabilities</strong> representing what an organization must be able achieve to fulfil its mission</p></li>
+<li><p><strong>Digital Public Services</strong> as the externally visible service offerings delivered to citizens and businesses</p></li>
+<li><p><strong>Business Information</strong> representing the critical data assets that flow through business processes</p></li>
+</ul>
+<p>Organisational interoperability addresses alignment of business processes, information lifecycles, and administrative procedures across organizational boundaries, enabling different entities to work together effectively even when they have different internal structures and mandates.</p>
+<figure class="align-center" id="id7">
+<a class="reference internal image-reference" href="_images/eira-organisational-view.png"><img alt="EIRA Organisational view. Organisational governance content on the left, organisational functional content on the right, and the elements shared by all views in the middle." src="_images/eira-organisational-view.png" style="width: 100%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figure 7 </span><span class="caption-text">Organisational view</span><a class="headerlink" href="#id7" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+</section>
+<section id="semantic-view">
+<span id="id3"></span><h3><span class="section-number">4.1.3. </span>Semantic view<a class="headerlink" href="#semantic-view" title="Link to this heading"></a></h3>
+<p>The <strong>Semantic View</strong> ensures that information exchanged between systems and organizations is interpreted consistently and accurately, addressing the meaning, structure, and relationships of data.</p>
+<p>Interoperability is achieved through:</p>
+<ul class="simple">
+<li><p>shared data models</p></li>
+<li><p>controlled vocabularies</p></li>
+<li><p>domain ontologies</p></li>
+<li><p>metadata schemas</p></li>
+<li><p>data quality specifications</p></li>
+</ul>
+<p>These enable different systems to understand the information they exchange regardless of differences in internal representations.</p>
+<p>To address Semantic Governance, this view includes elements defining policies for the security and privacy of the information and to govern Master Data, Open Data – including compliance with the FAIR principles: Findable, Accessible, Interoperable, and Reusable – and Portability.</p>
+<figure class="align-center" id="id8">
+<a class="reference internal image-reference" href="_images/eira-semantic-view.png"><img alt="EIRA Semantic view. Semantic governance content on the left, semantic functional content on the right, and the elements shared by all views in the middle." src="_images/eira-semantic-view.png" style="width: 100%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figure 8 </span><span class="caption-text">Semantic view</span><a class="headerlink" href="#id8" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+</section>
+<section id="technical-view-application-and-infrastructure">
+<h3><span class="section-number">4.1.4. </span>Technical view, Application and Infrastructure<a class="headerlink" href="#technical-view-application-and-infrastructure" title="Link to this heading"></a></h3>
+<p>The <strong>Technical view</strong> is composed by two views, the Application and Infrastructure. The purpose is to better separate concepts.</p>
+<section id="application-view">
+<span id="id4"></span><h4><span class="section-number">4.1.4.1. </span>Application view<a class="headerlink" href="#application-view" title="Link to this heading"></a></h4>
+<p>The <strong>Application layer</strong> focuses on application-level capabilities that makes solutions interoperable by design.</p>
+<p>This layer encompasses:</p>
+<ul class="simple">
+<li><p><strong>Application Components</strong> that implement business functionality</p></li>
+<li><p><strong>Application Services</strong> defining the functionality exposed by applications to other applications or users through well-defined interfaces</p></li>
+<li><p><strong>Application Interfaces</strong> specifying the interaction with Humans or Machine-to-Machine and API specifications</p></li>
+</ul>
+<p>This layer also includes the platform enablers typically offered as shared services.</p>
+<ul class="simple">
+<li><p>Identification and access enabler which encompass the authorisation and authentication of users, systems and services.</p></li>
+<li><p>Security enablers that support the implementation and management of security controls.</p></li>
+<li><p>Trust Enablers required for cross border transactions (e-signatures and e-seals, Registered Electronic Delivery, integrity verification realised by Trust Service Provisioning)</p></li>
+<li><p>Data Exchange services</p></li>
+<li><p>other application layer capabilities such as Data Management (ETL, persistence, virtualisation, quality, publication, metadata management, e archiving), Analytics/AI, Translation, Schedule/Agenda Management, and Dataspace Enablers.</p></li>
+</ul>
+<figure class="align-center" id="id9">
+<a class="reference internal image-reference" href="_images/eira-technical-application-view.png"><img alt="EIRA Technical view, application. Technical governance content on the left. On the right, the Interoperable Digital Solution above the Shared Platform and its groups of enablers." src="_images/eira-technical-application-view.png" style="width: 100%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figure 9 </span><span class="caption-text">Technical view - application</span><a class="headerlink" href="#id9" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+</section>
+<section id="infrastructure-view">
+<h4><span class="section-number">4.1.4.2. </span>Infrastructure view<a class="headerlink" href="#infrastructure-view" title="Link to this heading"></a></h4>
+<p>The <strong>Infrastructure layer</strong> incorporates technology platforms that supports and enables interoperability between Digital Public Services.</p>
+<p>This layer includes:</p>
+<ul class="simple">
+<li><p><strong>Technology Services</strong> representing infrastructure capabilities such as hosting platforms, networks, and storage</p></li>
+<li><p><strong>Communication Infrastructure</strong> providing the networks and connectivity enabling information exchange between systems</p></li>
+<li><p><strong>Security Infrastructure</strong> delivering authentication, authorization, encryption, firewalls, and other protective mechanisms</p></li>
+</ul>
+<p>Infrastructure interoperability ensures that applications can communicate and exchange data reliably, securely, and efficiently regardless of differences in underlying technology platforms, hosting models including on-premises, cloud, and hybrid approaches, network protocols and connectivity solutions, and security mechanisms and trust frameworks.</p>
+<p>These elements support application-level interoperability through infrastructure capabilities, identify infrastructure dependencies and constraints, plan for scalability, resilience, and performance.</p>
+<figure class="align-center" id="id10">
+<a class="reference internal image-reference" href="_images/eira-technical-infrastructure-view.png"><img alt="EIRA Technical view, infrastructure. Technical governance content on the left. On the right, groups of infrastructure enablers inside a Hosting Facility, above facilities and Wide Area Networking." src="_images/eira-technical-infrastructure-view.png" style="width: 100%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figure 10 </span><span class="caption-text">Technical view - infrastructure</span><a class="headerlink" href="#id10" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+</section>
+</section>
+</section>
+<section id="viewpoints">
+<h2><span class="section-number">4.2. </span>Viewpoints<a class="headerlink" href="#viewpoints" title="Link to this heading"></a></h2>
+<p>In addition to the four views defined in EIF, EIRA includes a set of viewpoints to address a specific concern referent to an interoperability domain. Each viewpoint combines the relevant elements from the four views to provide a focused lens.</p>
+<section id="interoperability-dimensions-viewpoints">
+<span id="interoperability-dimensions"></span><h3><span class="section-number">4.2.1. </span>Interoperability Dimensions viewpoints<a class="headerlink" href="#interoperability-dimensions-viewpoints" title="Link to this heading"></a></h3>
+<p>These viewpoints are used to describe the three interoperability dimensions and how the different architecture building blocks that enable the different Interoperability Dimensions (Governance, Structural, and Behavioural).</p>
+<p>The <strong>Interoperability Structural viewpoint</strong> models the compositional architecture of digital public services, focusing on the components and building blocks that form the structural foundation of interoperable solutions. This viewpoint presents Architecture Building Blocks organised according to their role in the overall system structure, emphasising reusability and component sharing as key principles of interoperability by design.</p>
+<figure class="align-center" id="id11">
+<a class="reference internal image-reference" href="_images/eira-structural-viewpoint.png"><img alt="EIRA Interoperability Structural viewpoint. Building blocks grouped in the Legal, Organisational, Semantic, Technical Application and Technical Infrastructure views." src="_images/eira-structural-viewpoint.png" style="width: 100%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figure 11 </span><span class="caption-text">Interoperability Structural viewpoint</span><a class="headerlink" href="#id11" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+<p>The <strong>Interoperability Behavioural viewpoint</strong> models the dynamic aspects of digital public services, focusing on how <a class="reference internal" href="architecture-building-blocks-abbs.html"><span class="doc">Architecture Building Blocks</span></a> interact through the exchange of data, information, and knowledge with their environment.</p>
+<figure class="align-center" id="id12">
+<a class="reference internal image-reference" href="_images/eira-behavioural-viewpoint.png"><img alt="EIRA Interoperability Behavioural viewpoint. Building blocks grouped in the Legal, Organisational, Semantic, Technical Application and Technical Infrastructure views." src="_images/eira-behavioural-viewpoint.png" style="width: 100%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figure 12 </span><span class="caption-text">Interoperability Behavioural viewpoint</span><a class="headerlink" href="#id12" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+<p>The <strong>Interoperability Governance viewpoint</strong> models the interoperability coordination and governance across organisations and domains, focusing on the decisions and structures to ensure the compliance of all participants with the established frameworks and policies. It features the instruments needed to plan, implement and monitor interoperability efforts without diving into operational details.</p>
+<figure class="align-center" id="id13">
+<a class="reference internal image-reference" href="_images/eira-governance-viewpoint.png"><img alt="EIRA Interoperability Governance viewpoint. Building blocks grouped in Legal, Organisational, Semantic and Technical Governance content." src="_images/eira-governance-viewpoint.png" style="width: 100%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figure 13 </span><span class="caption-text">Interoperability Governance viewpoint</span><a class="headerlink" href="#id13" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+</section>
+<section id="other-viewpoints-defined-in-eira">
+<h3><span class="section-number">4.2.2. </span>Other viewpoints defined in EIRA<a class="headerlink" href="#other-viewpoints-defined-in-eira" title="Link to this heading"></a></h3>
+<p>Apart from the viewpoints mentioned above, the Reference Architecture defines additional sets of viewpoints, which are focused on providing additional information on key aspects such as Privacy or Security, as well as, providing the high-level definition of the main elements and its relationships in the design of a solution.</p>
+<p>The <strong>Interoperability Privacy viewpoint</strong> is dedicated to the privacy aspect of interoperability by introducing privacy into the architecture ensuring that any solution respects the data protection obligations. Here are highlighted the ABBs relevant to designing and evaluating that an architecture complies with the privacy principles and legal requirements such as the General Data Protection Regulation (GDPR). This is crucial for public services to enforce the confidentiality, authenticity, integrity and non-repudiation of information provided by citizens and businesses.</p>
+<figure class="align-center" id="id14">
+<a class="reference internal image-reference" href="_images/eira-privacy-viewpoint.png"><img alt="EIRA Interoperability Privacy viewpoint. Building blocks grouped in the Legal, Organisational, Semantic, Technical and EIF Underlying Principles views." src="_images/eira-privacy-viewpoint.png" style="width: 100%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figure 14 </span><span class="caption-text">Interoperability Privacy viewpoint</span><a class="headerlink" href="#id14" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+<p>The <strong>Interoperability Security viewpoint</strong> focuses on the security and trust aspects of interoperability, ensuring that exchanges between citizens and businesses and public administration are protected and occur in a trustworthy environment. This viewpoint encompasses frameworks, policies and mechanisms that support a secure-by-design approach to designing public services that implement confidentiality, authenticity, integrity and non-repudiation of information it handles and exchanges.</p>
+<figure class="align-center" id="id15">
+<a class="reference internal image-reference" href="_images/eira-security-viewpoint.png"><img alt="EIRA Interoperability Security viewpoint. Building blocks grouped in the Legal, Organisational, Semantic, EIF Underlying Principles, Technical application and Technical infrastructure views." src="_images/eira-security-viewpoint.png" style="width: 100%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figure 15 </span><span class="caption-text">Interoperability Security viewpoint</span><a class="headerlink" href="#id15" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+<p>The <strong>High Level viewpoint</strong> provides an executive overview of the architecture, presenting the key building blocks that connect and integrate the four LOST views. The building blocks featured in this viewpoint act as integration points across the architecture, enabling stakeholders to trace relationships and dependencies between different interoperability concerns.</p>
+<figure class="align-center" id="id16">
+<a class="reference internal image-reference" href="_images/eira-high-level-viewpoint.png"><img alt="EIRA High Level viewpoint. Building blocks grouped in the Legal, Organisational, Semantic and Technical views, with the relationships between the views." src="_images/eira-high-level-viewpoint.png" style="width: 100%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figure 16 </span><span class="caption-text">High Level viewpoint</span><a class="headerlink" href="#id16" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+</section>
+</section>
+<section id="core-viewpoints">
+<span id="id5"></span><h2><span class="section-number">4.3. </span>Core viewpoints<a class="headerlink" href="#core-viewpoints" title="Link to this heading"></a></h2>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>The Core viewpoints are not part of EIRA v7.0.0 yet. They will be
+added to EIRA in future versions. They are described here to help
+users understand them and start using them.</p>
+</div>
+<p>The EIRA and eGovERA models describe interoperable solutions in a lot of
+detail. This detail is useful, but it can make the models hard to read
+for people without a technical background, such as policy officers and
+programme managers. Using the models also requires a modelling tool such
+as Archi and some knowledge of ArchiMate.</p>
+<p>The Core viewpoints make the models easier to understand. They do not
+replace the detailed views and viewpoints, they complement them:</p>
+<ul class="simple">
+<li><p><strong>They reuse existing building blocks.</strong> Each Core viewpoint keeps only
+the minimum set of <a class="reference internal" href="architecture-building-blocks-abbs.html"><span class="doc">Architecture Building Blocks</span></a> needed to show the main purpose and
+structure of a solution. No new concepts are added, so the Core
+viewpoints stay fully aligned with EIRA.</p></li>
+<li><p><strong>There is one per view.</strong> The building blocks are grouped by
+<a class="reference internal" href="#lost-views"><span class="std std-ref">LOST view</span></a>, which gives four Core viewpoints: Legal,
+Organisational, Semantic and Technical – Application.</p></li>
+<li><p><strong>Infrastructure is left out on purpose.</strong> Infrastructure elements add
+little for non-technical readers when they first look at a solution.
+They remain available in the Technical view – infrastructure and in the
+detailed models.</p></li>
+<li><p><strong>They are an entry point.</strong> Users start with a Core viewpoint to get a
+high-level picture. When they need more detail, they move to the
+matching view, and then to the complete solution model.</p></li>
+</ul>
+<p>The Core viewpoints were defined and tested in interventions, which are
+specific actions carried out with a Member State or a European
+organisation for a specific purpose. They were tested in the <a class="reference external" href="https://interoperable-europe.ec.europa.eu/collection/interoperability-architecture-solutions/news/dg-taxud-and-digit-strengthen-tax-systems-interoperability">ViDA
+(e-invoicing)</a>
+and <a class="reference external" href="https://interoperable-europe.ec.europa.eu/collection/interoperability-architecture-solutions/news/digit-and-myhealthmyhands-cooperate-secure-health-management">MyHealth&#64;MyHands</a>
+interventions, and the feedback received was used to improve them.</p>
+<section id="legal-core-viewpoint">
+<h3><span class="section-number">4.3.1. </span>Legal Core viewpoint<a class="headerlink" href="#legal-core-viewpoint" title="Link to this heading"></a></h3>
+<p>The <strong>Legal Core viewpoint</strong> shows the main legal and policy elements
+that frame the solution. It helps non-technical readers understand the
+policy context, the objectives the solution supports, and the legal acts
+that give it a legal basis or set constraints.</p>
+<p>It uses three building blocks:</p>
+<ul class="simple">
+<li><p><strong>Public Policy:</strong> the wider policy context of the solution.</p></li>
+<li><p><strong>Public Policy Objective:</strong> the specific goals the solution helps to
+achieve.</p></li>
+<li><p><strong>Legal Act:</strong> the laws, regulations or other binding legal instruments
+that support or affect those policies.</p></li>
+</ul>
+<p>The relevant policy maps, policy objectives and legal acts can be listed
+next to these building blocks. For more legal detail, see the
+<a class="reference internal" href="#legal-view"><span class="std std-ref">Legal view</span></a>.</p>
+<figure class="align-center" id="id17">
+<a class="reference internal image-reference" href="_images/eira-legal-core-viewpoint.png"><img alt="EIRA Legal Core viewpoint. A Legal Act realises a Public Policy, which is linked to a Public Policy Objective. Empty groups are provided to list the policy map, the policy objectives and the legal acts." src="_images/eira-legal-core-viewpoint.png" style="width: 100%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figure 17 </span><span class="caption-text">Legal Core viewpoint</span><a class="headerlink" href="#id17" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+</section>
+<section id="organisational-core-viewpoint">
+<h3><span class="section-number">4.3.2. </span>Organisational Core viewpoint<a class="headerlink" href="#organisational-core-viewpoint" title="Link to this heading"></a></h3>
+<p>The <strong>Organisational Core viewpoint</strong> shows the main organisational
+elements involved in providing and using a Digital Public Service. It
+helps non-technical readers understand who takes part, how the service
+is provided and used, and which business capabilities and information
+are involved.</p>
+<p>It uses seven building blocks:</p>
+<ul class="simple">
+<li><p><strong>Digital Public Service:</strong> the service itself.</p></li>
+<li><p><strong>Digital Public Service Provider</strong> and <strong>Digital Public Service
+Consumer:</strong> the parties that provide and use the service.</p></li>
+<li><p><strong>Digital Public Service Delivery</strong> and <strong>Digital Public Service
+Delivery Model:</strong> how the service is delivered.</p></li>
+<li><p><strong>Digital Business Capability:</strong> the capabilities needed to support the
+service.</p></li>
+<li><p><strong>Information:</strong> the information exchanged or managed.</p></li>
+</ul>
+<p>For more organisational detail, see the <a class="reference internal" href="#organisational-view"><span class="std std-ref">Organisational view</span></a>.</p>
+<figure class="align-center" id="id18">
+<a class="reference internal image-reference" href="_images/eira-organisational-core-viewpoint.png"><img alt="EIRA Organisational Core viewpoint. The Digital Public Service is delivered through a Digital Public Service Delivery and its Delivery Model, which connect the Provider and the Consumer. The service uses Information and Digital Business Capabilities. Empty groups are provided to list consumers, providers, services, information and capabilities." src="_images/eira-organisational-core-viewpoint.png" style="width: 100%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figure 18 </span><span class="caption-text">Organisational Core viewpoint</span><a class="headerlink" href="#id18" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+</section>
+<section id="semantic-core-viewpoint">
+<h3><span class="section-number">4.3.3. </span>Semantic Core viewpoint<a class="headerlink" href="#semantic-core-viewpoint" title="Link to this heading"></a></h3>
+<p>The <strong>Semantic Core viewpoint</strong> shows the main elements needed to
+understand how data is described, structured and interpreted in the
+solution. It helps non-technical readers identify the concepts that give
+everyone the same understanding of the information, without needing to
+know semantic modelling techniques.</p>
+<p>It uses seven building blocks:</p>
+<ul class="simple">
+<li><p><strong>Data:</strong> the information handled by the solution.</p></li>
+<li><p><strong>Dataset:</strong> related data grouped in a structured form.</p></li>
+<li><p><strong>Metadata:</strong> information that describes the data.</p></li>
+<li><p><strong>Ontology</strong> and <strong>Vocabulary:</strong> shared meanings of concepts and terms
+across systems and organisations.</p></li>
+<li><p><strong>Data Mapping:</strong> the links between different data structures or
+semantic models.</p></li>
+<li><p><strong>Data Representation:</strong> how data is expressed or formatted to be
+exchanged and used.</p></li>
+</ul>
+<p>For more semantic detail, see the <a class="reference internal" href="#semantic-view"><span class="std std-ref">Semantic view</span></a>.</p>
+<figure class="align-center" id="id19">
+<a class="reference internal image-reference" href="_images/eira-semantic-core-viewpoint.png"><img alt="EIRA Semantic Core viewpoint. Data is at the centre. It is part of a Dataset, is described by an Ontology and a Vocabulary, has Metadata, and is linked to a Data Representation. Metadata includes Data Mapping." src="_images/eira-semantic-core-viewpoint.png" style="width: 100%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figure 19 </span><span class="caption-text">Semantic Core viewpoint</span><a class="headerlink" href="#id19" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+</section>
+<section id="technical-application-core-viewpoint">
+<h3><span class="section-number">4.3.4. </span>Technical – Application Core viewpoint<a class="headerlink" href="#technical-application-core-viewpoint" title="Link to this heading"></a></h3>
+<p>The <strong>Technical – Application Core viewpoint</strong> shows the main
+application elements of the solution. It gives non-technical readers a
+high-level picture of how the solution is built, without the full
+complexity of the technical architecture.</p>
+<p>It shows:</p>
+<ul class="simple">
+<li><p><strong>Interoperable Digital Solution:</strong> the solution as a whole, made up of
+one or more <strong>Digital Solutions</strong>.</p></li>
+<li><p><strong>Human Interface</strong> and <strong>Machine-to-Machine Interface:</strong> how people and
+other systems use the solution.</p></li>
+<li><p><strong>Shared Platform:</strong> common application capabilities that the Digital
+Solutions can reuse, organised in groups of enablers: API, user
+experience management, trust, test, observability and monitoring,
+knowledge discovery, orchestration, data exchange, translation,
+analytics, artificial intelligence, privacy, digital workplace, data
+management, dataspace and security enablers.</p></li>
+</ul>
+<p>For more technical detail, see the <a class="reference internal" href="#application-view"><span class="std std-ref">Technical view – application</span></a>.</p>
+<figure class="align-center" id="id20">
+<a class="reference internal image-reference" href="_images/eira-technical-application-core-viewpoint.png"><img alt="EIRA Technical – Application Core viewpoint. The Interoperable Digital Solution contains a Machine to Machine Interface and a Human Interface that serve a Digital Solution. It uses a Shared Platform with sixteen empty groups of enablers, from API Enablers to Security Enablers." src="_images/eira-technical-application-core-viewpoint.png" style="width: 100%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figure 20 </span><span class="caption-text">Technical – Application Core viewpoint</span><a class="headerlink" href="#id20" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+</section>
+</section>
+<section id="views-and-viewpoints-differences-and-purposes">
+<span id="views-vs-viewpoints"></span><h2><span class="section-number">4.4. </span>Views and viewpoints, differences and purposes<a class="headerlink" href="#views-and-viewpoints-differences-and-purposes" title="Link to this heading"></a></h2>
+<p>EIRA and eGovERA follow the meaning of views and viewpoints used in
+ArchiMate and in ISO/IEC/IEEE 42010 (see <a class="reference internal" href="conceptual-foundations.html#core-components"><span class="std std-ref">Diving into core
+components</span></a>):</p>
+<ul class="simple">
+<li><p>A <strong>viewpoint</strong> is a set of rules for building a view: which
+building blocks to include, how to show them, and which concern it
+answers.</p></li>
+<li><p>A <strong>view</strong> is the result: a picture of the architecture built
+following those rules.</p></li>
+</ul>
+<p>In EIRA, the word “view” is also used in a second, EIRA-specific way:
+the <strong>LOST views</strong> (Legal, Organisational, Semantic and Technical) are
+the four parts into which all building blocks are organised. The
+Technical view is shown in two parts, application and infrastructure.
+Every building block belongs to exactly one LOST view.</p>
+<p>The <strong>viewpoints</strong> in EIRA cut across these parts. Each one answers one
+concern, such as security or privacy, and picks the building blocks it
+needs from all the LOST views.</p>
+<figure class="align-center" id="id21">
+<a class="reference internal image-reference" href="_images/eira-views-and-viewpoints.svg"><img alt="LOST views and EIRA viewpoints. Four rows stand for the Legal, Organisational, Semantic and Technical views. Three columns stand for the Privacy, Security and High Level viewpoints. Each column crosses all four rows and picks building blocks from every view." src="_images/eira-views-and-viewpoints.svg" style="width: 100%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figure 21 </span><span class="caption-text">LOST views and EIRA viewpoints (illustration: the dots do not show real building blocks)</span><a class="headerlink" href="#id21" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+<p>The table below sums up the differences.</p>
+<table class="docutils align-default">
+<colgroup>
+<col style="width: 28.0%" />
+<col style="width: 36.0%" />
+<col style="width: 36.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head stub"></th>
+<th class="head"><p>LOST view</p></th>
+<th class="head"><p>EIRA viewpoint</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><th class="stub"><p>What it organises</p></th>
+<td><p>All building blocks of one dimension</p></td>
+<td><p>The building blocks relevant to one concern</p></td>
+</tr>
+<tr class="row-odd"><th class="stub"><p>How many dimensions</p></th>
+<td><p>One (Legal, Organisational, Semantic or Technical)</p></td>
+<td><p>Usually several</p></td>
+</tr>
+<tr class="row-even"><th class="stub"><p>Can a building block appear in more than one?</p></th>
+<td><p>No, each block belongs to one view</p></td>
+<td><p>Yes, the same block can appear in several viewpoints</p></td>
+</tr>
+<tr class="row-odd"><th class="stub"><p>Examples</p></th>
+<td><p>Legal view, Semantic view</p></td>
+<td><p>Security, Privacy, High Level and Core viewpoints</p></td>
+</tr>
+<tr class="row-even"><th class="stub"><p>Where in this chapter</p></th>
+<td><p><a class="reference internal" href="#lost-views"><span class="std std-ref">Views</span></a></p></td>
+<td><p><a class="reference internal" href="#interoperability-dimensions"><span class="std std-ref">Viewpoints</span></a> and <a class="reference internal" href="#core-viewpoints"><span class="std std-ref">Core viewpoints</span></a></p></td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="architecture-building-blocks-abbs.html" class="btn btn-neutral float-left" title="3. Architecture Building Blocks (ABBs)" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="architecture-patterns-case-studies.html" class="btn btn-neutral float-right" title="5. Architecture Patterns &amp; Case Studies" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2026, European Commission, DIGIT.</p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script>
+   
+  <a class="eira-top" href="#" aria-label="Back to top" title="Back to top">&#8593;</a>
+
+</body>
+</html>

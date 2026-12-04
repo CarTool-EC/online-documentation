@@ -1,0 +1,316 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" data-content_root="./">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>7. Governance &amp; Lifecycle &mdash; Reference Architecture Specification: EIRA &amp; eGovERA – release 1.0.0</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
+      <link rel="stylesheet" type="text/css" href="_static/custom.css?v=89e2af79" />
+
+  
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=8d563738"></script>
+      <script src="_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+      <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
+    <script src="_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="8. Validation, Conformance &amp; Compliance Testing" href="validation-conformance-compliance-testing.html" />
+    <link rel="prev" title="6. Solution Building Blocks (SBBs)" href="solution-building-blocks-sbbs.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search"  style="background: #1F6696" >
+  <a href="index.html" class="eira-home">
+    <img src="_static/logo.png" class="logo" alt="Reference Architecture Specification: EIRA &amp; eGovERA – home"/>
+  </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+  <div class="sidebar-version">EIRA &amp; eGovERA v7.0.0</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="introduction.html">1. Introduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="conceptual-foundations.html">2. Conceptual Foundations</a></li>
+<li class="toctree-l1"><a class="reference internal" href="architecture-building-blocks-abbs.html">3. Architecture Building Blocks (ABBs)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="reference-architecture-views-viewpoints.html">4. Reference Architecture Views &amp; Viewpoints</a></li>
+<li class="toctree-l1"><a class="reference internal" href="architecture-patterns-case-studies.html">5. Architecture Patterns &amp; Case Studies</a></li>
+<li class="toctree-l1"><a class="reference internal" href="solution-building-blocks-sbbs.html">6. Solution Building Blocks (SBBs)</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">7. Governance &amp; Lifecycle</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#maintenance-and-evolution-of-the-reference-architecture">7.1. Maintenance and evolution of the Reference Architecture</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#change-management-process-lifecycle">7.1.1. Change Management process - lifecycle</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#semantic-versioning-scheme">7.1.2. Semantic versioning Scheme</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#maintaining-and-evolving-the-reference-architecture-specification">7.2. Maintaining and evolving the Reference Architecture Specification</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#community-feedback-mechanisms">7.3. Community feedback mechanisms</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#the-interoperable-europe-portal-collection">7.3.1. The Interoperable Europe Portal Collection</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#the-interoperable-architecture-solutions-gitlab-space">7.3.2. The Interoperable Architecture Solutions GitLab Space</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#how-to-provide-feedback">7.3.3. How to Provide Feedback</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="validation-conformance-compliance-testing.html">8. Validation, Conformance &amp; Compliance Testing</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Additional Resources</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="appendices.html">Appendices</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu"  style="background: #1F6696" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">Reference Architecture Specification: EIRA & eGovERA</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content style-external-links">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+      <li><a href="index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item active"><span class="section-number">7. </span>Governance &amp; Lifecycle</li>
+      <li class="wy-breadcrumbs-aside">
+            <a href="_sources/governance-lifecycle.rst.txt" rel="nofollow"> View page source</a>
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <section id="governance-lifecycle">
+<h1><span class="section-number">7. </span>Governance &amp; Lifecycle<a class="headerlink" href="#governance-lifecycle" title="Link to this heading"></a></h1>
+<nav class="contents eira-toc local" id="on-this-page">
+<p class="topic-title">On this page</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#maintenance-and-evolution-of-the-reference-architecture" id="id3">Maintenance and evolution of the Reference Architecture</a></p></li>
+<li><p><a class="reference internal" href="#maintaining-and-evolving-the-reference-architecture-specification" id="id4">Maintaining and evolving the Reference Architecture Specification</a></p></li>
+<li><p><a class="reference internal" href="#community-feedback-mechanisms" id="id5">Community feedback mechanisms</a></p></li>
+</ul>
+</nav>
+<p>This section describes how the Reference Architecture is governed,
+maintained, and evolved through defined governance and lifecycle
+mechanisms. The evolution of the Reference Architecture follows a
+user-centric, problem-solving approach, ensuring that it is continuously
+maintained and adapted to provide maximum support to user needs.</p>
+<p>The current specification, which documents the Reference Architecture,
+constitutes one of its release components and is therefore subject to
+the lifecycle described below. However, the maintenance of this documentation
+has certain specific characteristics, which are addressed later in this
+section.</p>
+<section id="maintenance-and-evolution-of-the-reference-architecture">
+<h2><span class="section-number">7.1. </span>Maintenance and evolution of the Reference Architecture<a class="headerlink" href="#maintenance-and-evolution-of-the-reference-architecture" title="Link to this heading"></a></h2>
+<p>To remain relevant, usable, and aligned with evolving interoperability
+needs, the Reference Architecture is subject to continuous maintenance
+and controlled evolution. This section introduces the mechanisms through
+which changes are identified, assessed, implemented, and released. It
+establishes a structured change management lifecycle and a corresponding
+versioning scheme, ensuring that evolution is predictable, transparent,
+and aligned with user needs while preserving architectural coherence and
+stability.</p>
+<section id="change-management-process-lifecycle">
+<h3><span class="section-number">7.1.1. </span>Change Management process - lifecycle<a class="headerlink" href="#change-management-process-lifecycle" title="Link to this heading"></a></h3>
+<p>The Reference Architecture is maintained through a formal change
+management process organised as a continuous cycle. This lifecycle
+ensure that changes requests are systematically collected evaluated, and
+implemented, while providing clarity on their scope, impact, and release
+implications. The change management process consists of the following
+steps:</p>
+<ul class="simple">
+<li><p><strong>Requirements gathering:</strong> A continuous process through which
+potential improvements are gathered and classified. Each change
+request is described and categorised according to its scope
+(bug/patch, minor, or major).</p></li>
+<li><p><strong>Change requests analysis</strong>: Based on the description and the scope,
+and the urgency of the requests, these are analysed with two
+objectives:</p>
+<ol class="arabic simple">
+<li><p>to develop a detailed understanding of the proposed modifications
+and their impact on the Reference Architecture;</p></li>
+<li><p>to determine the type of release required (major, minor, or
+bug/patch).</p></li>
+</ol>
+</li>
+<li><p><strong>Change requests implementation:</strong> Following the analysis and
+approval, the identified changes are implemented in the Reference
+Architecture and its associated release components, in accordance with
+the defined scope.</p></li>
+<li><p><strong>Release:</strong> The final step of the lifecycle, in which the updated
+Reference Architecture and its release components are formally
+published and made publicly available.</p></li>
+</ul>
+<figure class="align-center" id="id1">
+<img alt="_images/change-management-process.svg" src="_images/change-management-process.svg" />
+<figcaption>
+<p><span class="caption-number">Figure 25 </span><span class="caption-text">Change Management Process Overview</span><a class="headerlink" href="#id1" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+</section>
+<section id="semantic-versioning-scheme">
+<h3><span class="section-number">7.1.2. </span>Semantic versioning Scheme<a class="headerlink" href="#semantic-versioning-scheme" title="Link to this heading"></a></h3>
+<p>As introduced when describing the change management process, changes to
+the Reference Architecture are categorised into three types in alignment
+with the <a class="reference external" href="https://semver.org/">semantic versioning schema</a>: major, minor, patch.</p>
+<p>There are three types of changes that are considered in the change
+management process:</p>
+<ul class="simple">
+<li><p><strong>Major changes (Major release).</strong> A major change affects fundamental
+aspects of the Reference Architecture. Examples include the
+restructuring of core concepts within an EIRA view that has a
+significant impact on other architectural views or policy domains.
+Such changes typically affect related solutions and implementations
+and therefore require a dedicated rollout and transition plan to
+ensure controlled adoption. Major releases are generally not backward
+compatible.</p></li>
+<li><p><strong>Minor changes (Minor Release).</strong> A minor change is typically
+backward compatible and includes, for example, the addition of a new
+building block or a refinement of an existing definition. Minor
+releases may coexist across implementations without causing
+significant interoperability disruptions.</p></li>
+<li><p><strong>Bug/Patches (Bug Release).</strong> A bug or patch release addresses small
+corrections, such as typographical errors, editorial issues, or
+clarifications of concepts that were previously ambiguous or
+insufficiently defined. These changes do not alter the architectural
+structure or intent.</p></li>
+</ul>
+</section>
+</section>
+<section id="maintaining-and-evolving-the-reference-architecture-specification">
+<h2><span class="section-number">7.2. </span>Maintaining and evolving the Reference Architecture Specification<a class="headerlink" href="#maintaining-and-evolving-the-reference-architecture-specification" title="Link to this heading"></a></h2>
+<p>This documentation constitutes a discrete release component of the Reference
+Architecture, and therefore requires dedicated lifecycle and maintenance
+provisions. The following figure shows the overall evolution logic of
+the Reference Architecture and shows how the evolution of this
+specification is integrated within that lifecycle.</p>
+<figure class="align-center" id="id2">
+<a class="reference internal image-reference" href="_images/specification-lifecycle-timeline.png"><img alt="_images/specification-lifecycle-timeline.png" src="_images/specification-lifecycle-timeline.png" style="width: 100%;" />
+</a>
+<figcaption>
+<p><span class="caption-number">Figure 26 </span><span class="caption-text">Specification Lifecycle timeline</span><a class="headerlink" href="#id2" title="Link to this image"></a></p>
+</figcaption>
+</figure>
+<p>The specification is designed to support a sustainable lifecycle while
+remaining aligned with the latest changes to the Reference Architecture.
+To achieve this, the documentation deliberately minimises dependencies on
+volatile elements, such as exhaustive lists of <a class="reference internal" href="appendices.html#glossary-of-abbs"><span class="std std-ref">Architecture Building
+Blocks (ABBs)</span></a> or Solution Building Blocks (SBBs). These elements are
+instead maintained as living resources in GitHub and on the
+Interoperable Europe Portal.</p>
+<p>Following the image above, a new refactored documentation will be
+created to ensure the alignment with major changes (a major version) as
+defined above in section <a class="reference external" href="#semantic-versioning-scheme">Semantic versioning
+Scheme</a>.</p>
+<p>In addition, the specification is published and maintained online to
+support reuse and consultation.</p>
+</section>
+<section id="community-feedback-mechanisms">
+<h2><span class="section-number">7.3. </span>Community feedback mechanisms<a class="headerlink" href="#community-feedback-mechanisms" title="Link to this heading"></a></h2>
+<p>This section describes the mechanisms and channels through which
+stakeholders and users can provide feedback and propose changes to the
+Reference Architecture. Community input plays a key role in ensuring
+that the Reference Architecture remains relevant, practical, and aligned
+with real interoperability needs. Feedback can be submitted through the
+following channels.</p>
+<section id="the-interoperable-europe-portal-collection">
+<h3><span class="section-number">7.3.1. </span>The Interoperable Europe Portal Collection<a class="headerlink" href="#the-interoperable-europe-portal-collection" title="Link to this heading"></a></h3>
+<p>The Reference Architecture is made available through the
+Interoperability Europe Portal, which serves as the European
+Commission’s one-stop shop for the publication of interoperable
+solutions.</p>
+<p>Through the <a class="reference external" href="https://interoperable-europe.ec.europa.eu/collection/interoperability-architecture-solutions">general collection for the action</a> and the specific solution
+for the Reference Architecture, users can contact the EC functional
+mailbox (<a class="reference external" href="mailto:DIGIT-EIRA&#37;&#52;&#48;ec&#46;europa&#46;eu">DIGIT-EIRA<span>&#64;</span>ec<span>&#46;</span>europa<span>&#46;</span>eu</a>)
+to provide feedback. This channel enables users to submit
+comments, suggestions, and requests for improvement related to the
+Reference Architecture and its release components.</p>
+</section>
+<section id="the-interoperable-architecture-solutions-gitlab-space">
+<h3><span class="section-number">7.3.2. </span>The Interoperable Architecture Solutions GitLab Space<a class="headerlink" href="#the-interoperable-architecture-solutions-gitlab-space" title="Link to this heading"></a></h3>
+<p>The action also maintains a <a class="reference external" href="https://code.europa.eu/eira">GitLab space</a> where the different
+architecture solutions are stored, managed, and published. These
+repositories constitute the authoritative source for the content
+published on the Interoperable Europe Portal.</p>
+<p>All release components of EIRA and eGovERA are publicly available. Users
+can therefore provide feedback directly in both the EIRA and the eGovERA
+repositories by creating work items (issues). All feedback received through GitLab
+is processed in accordance with the change management process described
+earlier in this specification. Regardless of the outcome of the analysis
+(whether a change request leads to implementation or is rejected) users
+receive a response explaining the rationale behind the decision.</p>
+</section>
+<section id="how-to-provide-feedback">
+<h3><span class="section-number">7.3.3. </span>How to Provide Feedback<a class="headerlink" href="#how-to-provide-feedback" title="Link to this heading"></a></h3>
+<p>Users are encouraged to share comments, questions, suggestions, and
+change requests on the Reference Architecture and on this specification.
+Changes can be proposed in either of the following ways:</p>
+<ul class="simple">
+<li><p><strong>Creating a work item (issue)</strong> in the GitLab repository that the
+proposal relates to. Users need to sign in to create one.</p>
+<ul>
+<li><p>EIRA: <a class="reference external" href="https://code.europa.eu/eira/eira/-/work_items">EIRA repository</a></p></li>
+<li><p>eGovERA:
+<a class="reference external" href="https://code.europa.eu/eira/egovera-ba/-/work_items">Business Agnostic</a>,
+<a class="reference external" href="https://code.europa.eu/eira/egovera-custom/-/work_items">Customs</a>,
+<a class="reference external" href="https://code.europa.eu/eira/egovera-health/-/work_items">Health</a> and
+<a class="reference external" href="https://code.europa.eu/eira/egovera-tax/-/work_items">Tax</a>
+repositories</p></li>
+</ul>
+</li>
+<li><p><strong>Writing an email</strong> to the functional mailbox
+<a class="reference external" href="mailto:DIGIT-EIRA&#37;&#52;&#48;ec&#46;europa&#46;eu">DIGIT-EIRA<span>&#64;</span>ec<span>&#46;</span>europa<span>&#46;</span>eu</a>.</p></li>
+</ul>
+<p>All feedback received through these channels is analysed in accordance
+with the change management process described in this chapter.</p>
+</section>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="solution-building-blocks-sbbs.html" class="btn btn-neutral float-left" title="6. Solution Building Blocks (SBBs)" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="validation-conformance-compliance-testing.html" class="btn btn-neutral float-right" title="8. Validation, Conformance &amp; Compliance Testing" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>&#169; Copyright 2026, European Commission, DIGIT.</p>
+  </div>
+
+   
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script>
+   
+  <a class="eira-top" href="#" aria-label="Back to top" title="Back to top">&#8593;</a>
+
+</body>
+</html>
