@@ -148,6 +148,8 @@ Three conformance levels are established:
       may be applied to improve performance, usability or domain specificity
 
 
+.. _mandatory-conformance:
+
 Mandatory Conformance
 ~~~~~~~~~~~~~~~~~~~~~
 

@@ -232,8 +232,10 @@ across different architectural contexts.
    ELAP included in EIRA |eira-version|, which may not be the latest version.
 
 When using EIRA or eGovERA for analysis and design use cases, architects
-should systematically consider relevant architecture principles from
-ELAP as they make architectural decisions. During analysis, principles
+must apply the relevant architecture principles from ELAP as they make
+architectural decisions. This is a mandatory requirement for any
+solution that claims alignment with the reference architectures (see
+:ref:`Mandatory Conformance <mandatory-conformance>`). During analysis, principles
 help identify requirements by clarifying what characteristics the
 digital public service must exhibit. For instance, the principle of
 openness might drive requirements for open data publication or open
